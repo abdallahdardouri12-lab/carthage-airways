@@ -1,9 +1,3 @@
-/* callbacks.c : Carthage Airways
- *  - interface de connexion generale (login / deconnexion)
- *  - module 4 : gestion du personnel navigant (Abdallah Dardouri)
- *  Les autres handlers sont laisses vides (generes par Glade) : chaque membre
- *  de l'equipe complete ceux de son module.
- */
 #ifdef HAVE_CONFIG_H
 #  include <config.h>
 #endif
@@ -20,8 +14,6 @@
 #include "utilisateur.h"
 #include "personnel.h"
 
-/* vol lu dans vols.txt (fichier du module "Gestion des vols") pour les affectations :
-   numero depart destination jj/mm/aaaa hh:mm hh:mm duree passagers avion statut */
 typedef struct {
     char numero[10], depart[30], destination[30], avion[15], statut[15];
     int jour, mois, annee, hd, md, ha, ma, duree, passagers;
@@ -44,14 +36,6 @@ static int chercher_vol_personnel(char *numero, VolPersonnel *v)
     return 0;
 }
 
-
-/* ================= CONNEXION ================= */
-
-
-
-
-
-/* ferme l'espace et revient a la fenetre de connexion */
 static void deconnexion(GtkWidget *objet_graphique)
 {
     GtkWidget *fenetre = gtk_widget_get_toplevel(objet_graphique);
@@ -61,24 +45,10 @@ static void deconnexion(GtkWidget *objet_graphique)
     strcpy(role_connecte, "");
     g_signal_connect(G_OBJECT(login_window), "destroy", G_CALLBACK(gtk_main_quit), NULL);
     gtk_widget_show(login_window);
-    /* on enleve le "quitter" avant de detruire, sinon tout le programme s'arrete */
+
     g_signal_handlers_disconnect_by_func(G_OBJECT(fenetre), G_CALLBACK(gtk_main_quit), NULL);
     gtk_widget_destroy(fenetre);
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-/* ================= TABLEAU DE BORD (espace administrateur) ================= */
 
 static void ecrire_stat(GtkWidget *w, const char *nom, int n)
 {
@@ -96,8 +66,6 @@ void actualiser_tableau_de_bord(GtkWidget *w)
     ecrire_stat(w, "window_admin_stat_personnel_navigant", compter_lignes(FICHIER_PERSONNEL));
     ecrire_stat(w, "window_admin_stat_avions", compter_lignes(FICHIER_AVIONS));
 }
-
-/* ================= REMPLISSAGE DES ESPACES A L'OUVERTURE ================= */
 
 void remplir_espace_admin(GtkWidget *fenetre)
 {
@@ -135,7 +103,6 @@ static DatePersonnel aujourdhui(void)
     return d;
 }
 
-/* lecture d'une ligne du fichier personnel (meme format que personnel.c) */
 static int lire_pers(FILE *f, Personnel *p)
 {
     return fscanf(f, " %19[^;];%29[^;];%29[^;];%29[^;];%8[^;];%d;%d;%d;%19[^;];%39[^;];%39[^;];%d;%d;%d;%8[^;];%49[^;];%d;%f",
@@ -146,7 +113,6 @@ static int lire_pers(FILE *f, Personnel *p)
         p->telephone, p->mail, &p->check_disponible, &p->heures_vol) == 18;
 }
 
-/* affiche le fichier dans le tableau ; texte = filtre sur id/nom/prenom/login ("" = tous) */
 static int afficher_personnel(GtkWidget *tv, char *fichier, const char *texte)
 {
     FILE *f = fopen(fichier, "r");
@@ -195,54 +161,6 @@ void personnel_afficher_admin(GtkWidget *w)
     afficher_personnel(tv, FICHIER_PERSONNEL, "");
     statistiques_admin(w);
 }
-
-/* ---------------- administrateur : liste et filtres ---------------- */
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-/* ---------------- formulaire d'ajout (TAF 2) ---------------- */
-
-
-
-
-
-
-
-/* ---------------- fenetre modifier ---------------- */
-
-
-
-
-
-
-
-/* ---------------- fenetre supprimer ---------------- */
-
-
-
-
-
-
-
-/* ================= ESPACE PERSONNEL NAVIGANT ================= */
 
 static int membre_connecte(Personnel *p)
 {
@@ -350,17 +268,6 @@ void personnel_afficher_espace(GtkWidget *w)
     afficher_vols_dispo(w, "", "", "");
 }
 
-
-
-
-
-
-
-
-
-
-
-/* demande d'affectation : le membre choisit un vol de la liste (statut "non confirme") */
 static void demander_affectation(GtkWidget *w)
 {
     Personnel p;
@@ -386,17 +293,6 @@ static void demander_affectation(GtkWidget *w)
     message_info(w, t);
     afficher_planning(w, p);
 }
-
-
-
-
-
-
-
-
-
-
-
 
 void
 on_window_admin_deconnexion_clicked (GtkWidget *objet_graphique, gpointer user_data)
@@ -880,7 +776,7 @@ on_btn_login_connexion_clicked (GtkWidget *objet_graphique, gpointer user_data)
     }
     g_signal_connect(G_OBJECT(fenetre), "destroy", G_CALLBACK(gtk_main_quit), NULL);
     gtk_widget_show(fenetre);
-    /* la fenetre de connexion est fermee sans arreter le programme */
+
     g_signal_handlers_disconnect_by_func(G_OBJECT(login_window), G_CALLBACK(gtk_main_quit), NULL);
     gtk_widget_destroy(login_window);
 }
@@ -969,8 +865,8 @@ on_btn_pers_rechercher_vol_clicked (GtkWidget *objet_graphique, gpointer user_da
     lire_entry(objet_graphique, "entry_pers_aeroport_depart", dep, sizeof(dep));
     lire_entry(objet_graphique, "entry_pers_aeroport_arrivee", arr, sizeof(arr));
     if (lire_toggle(objet_graphique, "radio_pers_ma_base") && membre_connecte(&p))
-        premier_mot(p.base, dep, sizeof(dep));       /* "Tunis-Carthage (TUN)" -> "Tunis-Carthage" */
-    if (strchr(dep, '-') != NULL) *strchr(dep, '-') = '\0';   /* -> "Tunis" */
+        premier_mot(p.base, dep, sizeof(dep));
+    if (strchr(dep, '-') != NULL) *strchr(dep, '-') = '\0';
     afficher_vols_dispo(objet_graphique, dep, arr, numero);
 }
 
