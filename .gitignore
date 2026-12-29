@@ -4,3 +4,17 @@ Makefile
 Makefile.in
 config.*
 autom4te.cache/
+aclocal.m4
+configure
+compile
+depcomp
+install-sh
+missing
+stamp-h*
+src/.deps/
+src/*.o
+integration_finale/
+*.bak
+planning.txt
+personnel_filtre.txt
+aux_affectations.txt

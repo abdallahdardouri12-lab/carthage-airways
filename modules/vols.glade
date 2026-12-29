@@ -3,13 +3,14 @@
 
 <glade-interface><widget class="GtkWindow" id="windowGestionVols">
     <property name="visible">True</property>
-    <property name="title" translatable="yes">Carthage Airways - Gestion des vols</property>
+    <property name="title" translatable="yes">CARTHAGE AIRWAYS | Gestion des vols</property>
     <property name="type">GTK_WINDOW_TOPLEVEL</property>
     <property name="window_position">GTK_WIN_POS_CENTER</property>
     <property name="modal">False</property>
     <property name="default_width">1016</property>
     <property name="default_height">746</property>
     <property name="resizable">False</property>
+    <signal name="destroy" handler="on_windowGestionVols_destroy" last_modification_time="Wed, 02 Dec 2026 12:00:00 GMT" />
     <child>
       <widget class="GtkNotebook" id="notebookVols">
         <property name="visible">True</property>
@@ -46,7 +47,7 @@
                 <property name="visible">True</property>
                 <property name="width_request">700</property>
                 <property name="height_request">32</property>
-                <property name="label" translatable="yes">&lt;span size="x-large" weight="bold" foreground="#0F766E"&gt;Gestion des vols&lt;/span&gt;</property>
+                <property name="label" translatable="yes">&lt;span size="x-large" weight="bold" foreground="#123B5D"&gt;Gestion des vols&lt;/span&gt;</property>
                 <property name="use_markup">True</property>
                 <property name="wrap">False</property>
                 <property name="justify">GTK_JUSTIFY_LEFT</property>
@@ -63,7 +64,7 @@
                 <property name="visible">True</property>
                 <property name="width_request">700</property>
                 <property name="height_request">20</property>
-                <property name="label" translatable="yes">&lt;span foreground="#C2410C"&gt;Administration  •  Carthage Airways&lt;/span&gt;</property>
+                <property name="label" translatable="yes">&lt;span foreground="#0F8B8D"&gt;Administration  •  Carthage Airways&lt;/span&gt;</property>
                 <property name="use_markup">True</property>
                 <property name="wrap">False</property>
                 <property name="justify">GTK_JUSTIFY_LEFT</property>
@@ -94,7 +95,7 @@
                 <property name="can_focus">True</property>
                 <property name="relief">GTK_RELIEF_NORMAL</property>
                 <property name="focus_on_click">True</property>
-                <signal handler="on_buttonVFermer_clicked" last_modification_time="Thu, 22 Oct 2026 12:00:00 GMT" name="clicked" />
+                <signal name="clicked" handler="on_buttonVFermer_clicked" last_modification_time="Thu, 22 Oct 2026 12:00:00 GMT" />
                 <child>
                   <widget class="GtkAlignment" id="alignmentBtnVFermer">
                     <property name="visible">True</property>
@@ -164,7 +165,7 @@
                 <property name="height_request">96</property>
                 <property name="label_xalign">0.02</property>
                 <property name="label_yalign">0.5</property>
-                <property name="shadow_type">GTK_SHADOW_OUT</property>
+                <property name="shadow_type">GTK_SHADOW_ETCHED_IN</property>
                 <child>
                   <widget class="GtkFixed" id="fixedVRecherche">
                     <property name="visible">True</property>
@@ -179,6 +180,7 @@
                         <property name="max_length">30</property>
                         <property name="has_frame">True</property>
                         <property name="invisible_char">*</property>
+                        <signal name="activate" handler="on_entryVRecherche_activate" last_modification_time="Wed, 02 Dec 2026 12:00:00 GMT" />
                       </widget>
                       <packing>
                         <property name="x">12</property>
@@ -193,7 +195,7 @@
                         <property name="can_focus">True</property>
                         <property name="relief">GTK_RELIEF_NORMAL</property>
                         <property name="focus_on_click">True</property>
-                        <signal handler="on_buttonVRechercher_clicked" last_modification_time="Thu, 22 Oct 2026 12:00:00 GMT" name="clicked" />
+                        <signal name="clicked" handler="on_buttonVRechercher_clicked" last_modification_time="Thu, 22 Oct 2026 12:00:00 GMT" />
                         <child>
                           <widget class="GtkAlignment" id="alignmentBtnVRechercher">
                             <property name="visible">True</property>
@@ -264,7 +266,7 @@
                         <property name="can_focus">True</property>
                         <property name="relief">GTK_RELIEF_NORMAL</property>
                         <property name="focus_on_click">True</property>
-                        <signal handler="on_buttonVToutAfficher_clicked" last_modification_time="Thu, 22 Oct 2026 12:00:00 GMT" name="clicked" />
+                        <signal name="clicked" handler="on_buttonVToutAfficher_clicked" last_modification_time="Thu, 22 Oct 2026 12:00:00 GMT" />
                         <child>
                           <widget class="GtkAlignment" id="alignmentBtnVToutAfficher">
                             <property name="visible">True</property>
@@ -340,6 +342,7 @@
                         <property name="active">False</property>
                         <property name="inconsistent">False</property>
                         <property name="draw_indicator">True</property>
+                        <signal name="toggled" handler="on_checkVFiltreDepart_toggled" last_modification_time="Wed, 02 Dec 2026 12:00:00 GMT" />
                       </widget>
                       <packing>
                         <property name="x">12</property>
@@ -349,7 +352,7 @@
                     <child>
                       <widget class="GtkComboBox" id="comboVFiltreDepart">
                         <property name="visible">True</property>
-                        <property name="width_request">160</property>
+                        <property name="width_request">140</property>
                         <property name="height_request">32</property>
                         <property name="items" translatable="yes">Tunis (TUN)
 Monastir (MIR)
@@ -363,6 +366,7 @@ Rome (FCO)
 Istanbul (IST)</property>
                         <property name="add_tearoffs">False</property>
                         <property name="focus_on_click">True</property>
+                        <property name="sensitive">False</property>
                       </widget>
                       <packing>
                         <property name="x">100</property>
@@ -382,16 +386,17 @@ Istanbul (IST)</property>
                         <property name="active">False</property>
                         <property name="inconsistent">False</property>
                         <property name="draw_indicator">True</property>
+                        <signal name="toggled" handler="on_checkVFiltreDestination_toggled" last_modification_time="Wed, 02 Dec 2026 12:00:00 GMT" />
                       </widget>
                       <packing>
-                        <property name="x">275</property>
+                        <property name="x">250</property>
                         <property name="y">44</property>
                       </packing>
                     </child>
                     <child>
                       <widget class="GtkComboBox" id="comboVFiltreDestination">
                         <property name="visible">True</property>
-                        <property name="width_request">160</property>
+                        <property name="width_request">140</property>
                         <property name="height_request">32</property>
                         <property name="items" translatable="yes">Tunis (TUN)
 Monastir (MIR)
@@ -405,9 +410,10 @@ Rome (FCO)
 Istanbul (IST)</property>
                         <property name="add_tearoffs">False</property>
                         <property name="focus_on_click">True</property>
+                        <property name="sensitive">False</property>
                       </widget>
                       <packing>
-                        <property name="x">388</property>
+                        <property name="x">362</property>
                         <property name="y">44</property>
                       </packing>
                     </child>
@@ -424,26 +430,10 @@ Istanbul (IST)</property>
                         <property name="active">False</property>
                         <property name="inconsistent">False</property>
                         <property name="draw_indicator">True</property>
+                        <signal name="toggled" handler="on_checkVFiltreDate_toggled" last_modification_time="Wed, 02 Dec 2026 12:00:00 GMT" />
                       </widget>
                       <packing>
-                        <property name="x">563</property>
-                        <property name="y">44</property>
-                      </packing>
-                    </child>
-                    <child>
-                      <widget class="GtkEntry" id="entryVFiltreDate">
-                        <property name="visible">True</property>
-                        <property name="width_request">120</property>
-                        <property name="height_request">30</property>
-                        <property name="can_focus">True</property>
-                        <property name="editable">True</property>
-                        <property name="visibility">True</property>
-                        <property name="max_length">10</property>
-                        <property name="has_frame">True</property>
-                        <property name="invisible_char">*</property>
-                      </widget>
-                      <packing>
-                        <property name="x">630</property>
+                        <property name="x">512</property>
                         <property name="y">44</property>
                       </packing>
                     </child>
@@ -455,7 +445,7 @@ Istanbul (IST)</property>
                         <property name="can_focus">True</property>
                         <property name="relief">GTK_RELIEF_NORMAL</property>
                         <property name="focus_on_click">True</property>
-                        <signal handler="on_buttonVFiltrer_clicked" last_modification_time="Thu, 22 Oct 2026 12:00:00 GMT" name="clicked" />
+                        <signal name="clicked" handler="on_buttonVFiltrer_clicked" last_modification_time="Thu, 22 Oct 2026 12:00:00 GMT" />
                         <child>
                           <widget class="GtkAlignment" id="alignmentBtnVFiltrer">
                             <property name="visible">True</property>
@@ -518,12 +508,72 @@ Istanbul (IST)</property>
                         <property name="y">42</property>
                       </packing>
                     </child>
+                    <child>
+                      <widget class="GtkSpinButton" id="spinJourVFiltre">
+                        <property name="visible">True</property>
+                        <property name="width_request">52</property>
+                        <property name="height_request">30</property>
+                        <property name="can_focus">True</property>
+                        <property name="climb_rate">1</property>
+                        <property name="digits">0</property>
+                        <property name="numeric">True</property>
+                        <property name="update_policy">GTK_UPDATE_ALWAYS</property>
+                        <property name="snap_to_ticks">False</property>
+                        <property name="wrap">False</property>
+                        <property name="adjustment">1 1 31 1 10 0</property>
+                        <property name="sensitive">False</property>
+                      </widget>
+                      <packing>
+                        <property name="x">580</property>
+                        <property name="y">44</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <widget class="GtkSpinButton" id="spinMoisVFiltre">
+                        <property name="visible">True</property>
+                        <property name="width_request">52</property>
+                        <property name="height_request">30</property>
+                        <property name="can_focus">True</property>
+                        <property name="climb_rate">1</property>
+                        <property name="digits">0</property>
+                        <property name="numeric">True</property>
+                        <property name="update_policy">GTK_UPDATE_ALWAYS</property>
+                        <property name="snap_to_ticks">False</property>
+                        <property name="wrap">False</property>
+                        <property name="adjustment">1 1 12 1 10 0</property>
+                        <property name="sensitive">False</property>
+                      </widget>
+                      <packing>
+                        <property name="x">636</property>
+                        <property name="y">44</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <widget class="GtkSpinButton" id="spinAnneeVFiltre">
+                        <property name="visible">True</property>
+                        <property name="width_request">80</property>
+                        <property name="height_request">30</property>
+                        <property name="can_focus">True</property>
+                        <property name="climb_rate">1</property>
+                        <property name="digits">0</property>
+                        <property name="numeric">True</property>
+                        <property name="update_policy">GTK_UPDATE_ALWAYS</property>
+                        <property name="snap_to_ticks">False</property>
+                        <property name="wrap">False</property>
+                        <property name="adjustment">2026 2026 2035 1 10 0</property>
+                        <property name="sensitive">False</property>
+                      </widget>
+                      <packing>
+                        <property name="x">692</property>
+                        <property name="y">44</property>
+                      </packing>
+                    </child>
                   </widget>
                 </child>
                 <child>
                   <widget class="GtkLabel" id="labelFrameVRecherche">
                     <property name="visible">True</property>
-                    <property name="label" translatable="yes">&lt;span size="small" weight="bold" foreground="#0F766E"&gt; RECHERCHE ET FILTRES &lt;/span&gt;</property>
+                    <property name="label" translatable="yes">&lt;span size="small" weight="bold" foreground="#123B5D"&gt; RECHERCHE ET FILTRES &lt;/span&gt;</property>
                     <property name="use_markup">True</property>
                   </widget>
                   <packing>
@@ -543,7 +593,7 @@ Istanbul (IST)</property>
                 <property name="height_request">180</property>
                 <property name="label_xalign">0.02</property>
                 <property name="label_yalign">0.5</property>
-                <property name="shadow_type">GTK_SHADOW_OUT</property>
+                <property name="shadow_type">GTK_SHADOW_ETCHED_IN</property>
                 <child>
                   <widget class="GtkFixed" id="fixedVListe">
                     <property name="visible">True</property>
@@ -568,7 +618,7 @@ Istanbul (IST)</property>
                             <property name="fixed_height_mode">False</property>
                             <property name="hover_selection">False</property>
                             <property name="hover_expand">False</property>
-                            <signal handler="on_treeviewVVols_row_activated" last_modification_time="Thu, 22 Oct 2026 12:00:00 GMT" name="row_activated" />
+                            <signal name="cursor_changed" handler="on_treeviewVVols_cursor_changed" last_modification_time="Wed, 02 Dec 2026 12:00:00 GMT" />
                           </widget>
                         </child>
                       </widget>
@@ -582,7 +632,7 @@ Istanbul (IST)</property>
                 <child>
                   <widget class="GtkLabel" id="labelFrameVListe">
                     <property name="visible">True</property>
-                    <property name="label" translatable="yes">&lt;span size="small" weight="bold" foreground="#0F766E"&gt; VOLS PROGRAMMÉS &lt;/span&gt;</property>
+                    <property name="label" translatable="yes">&lt;span size="small" weight="bold" foreground="#123B5D"&gt; VOLS PROGRAMMÉS &lt;/span&gt;</property>
                     <property name="use_markup">True</property>
                   </widget>
                   <packing>
@@ -602,7 +652,7 @@ Istanbul (IST)</property>
                 <property name="height_request">304</property>
                 <property name="label_xalign">0.02</property>
                 <property name="label_yalign">0.5</property>
-                <property name="shadow_type">GTK_SHADOW_OUT</property>
+                <property name="shadow_type">GTK_SHADOW_ETCHED_IN</property>
                 <child>
                   <widget class="GtkFixed" id="fixedVFiche">
                     <property name="visible">True</property>
@@ -611,7 +661,7 @@ Istanbul (IST)</property>
                         <property name="visible">True</property>
                         <property name="width_request">210</property>
                         <property name="height_request">18</property>
-                        <property name="label" translatable="yes">&lt;span size="small" weight="bold" foreground="#57534E"&gt;NUMÉRO DE VOL *&lt;/span&gt;</property>
+                        <property name="label" translatable="yes">&lt;span size="small" weight="bold" foreground="#526273"&gt;NUMÉRO DE VOL *&lt;/span&gt;</property>
                         <property name="use_markup">True</property>
                         <property name="wrap">False</property>
                         <property name="justify">GTK_JUSTIFY_LEFT</property>
@@ -645,7 +695,7 @@ Istanbul (IST)</property>
                         <property name="visible">True</property>
                         <property name="width_request">210</property>
                         <property name="height_request">18</property>
-                        <property name="label" translatable="yes">&lt;span size="small" weight="bold" foreground="#57534E"&gt;PASSAGERS PRÉVUS *&lt;/span&gt;</property>
+                        <property name="label" translatable="yes">&lt;span size="small" weight="bold" foreground="#526273"&gt;PASSAGERS PRÉVUS *&lt;/span&gt;</property>
                         <property name="use_markup">True</property>
                         <property name="wrap">False</property>
                         <property name="justify">GTK_JUSTIFY_LEFT</property>
@@ -670,6 +720,7 @@ Istanbul (IST)</property>
                         <property name="snap_to_ticks">False</property>
                         <property name="wrap">False</property>
                         <property name="adjustment">0 0 600 1 10 0</property>
+                        <signal name="value_changed" handler="on_spinVPassagers_value_changed" last_modification_time="Wed, 02 Dec 2026 12:00:00 GMT" />
                       </widget>
                       <packing>
                         <property name="x">240</property>
@@ -681,7 +732,7 @@ Istanbul (IST)</property>
                         <property name="visible">True</property>
                         <property name="width_request">210</property>
                         <property name="height_request">18</property>
-                        <property name="label" translatable="yes">&lt;span size="small" weight="bold" foreground="#57534E"&gt;VILLE DE DÉPART *&lt;/span&gt;</property>
+                        <property name="label" translatable="yes">&lt;span size="small" weight="bold" foreground="#526273"&gt;VILLE DE DÉPART *&lt;/span&gt;</property>
                         <property name="use_markup">True</property>
                         <property name="wrap">False</property>
                         <property name="justify">GTK_JUSTIFY_LEFT</property>
@@ -710,6 +761,7 @@ Rome (FCO)
 Istanbul (IST)</property>
                         <property name="add_tearoffs">False</property>
                         <property name="focus_on_click">True</property>
+                        <signal name="changed" handler="on_comboVVilles_changed" last_modification_time="Wed, 02 Dec 2026 12:00:00 GMT" />
                       </widget>
                       <packing>
                         <property name="x">15</property>
@@ -721,7 +773,7 @@ Istanbul (IST)</property>
                         <property name="visible">True</property>
                         <property name="width_request">210</property>
                         <property name="height_request">18</property>
-                        <property name="label" translatable="yes">&lt;span size="small" weight="bold" foreground="#57534E"&gt;DESTINATION *&lt;/span&gt;</property>
+                        <property name="label" translatable="yes">&lt;span size="small" weight="bold" foreground="#526273"&gt;DESTINATION *&lt;/span&gt;</property>
                         <property name="use_markup">True</property>
                         <property name="wrap">False</property>
                         <property name="justify">GTK_JUSTIFY_LEFT</property>
@@ -750,6 +802,7 @@ Rome (FCO)
 Istanbul (IST)</property>
                         <property name="add_tearoffs">False</property>
                         <property name="focus_on_click">True</property>
+                        <signal name="changed" handler="on_comboVVilles_changed" last_modification_time="Wed, 02 Dec 2026 12:00:00 GMT" />
                       </widget>
                       <packing>
                         <property name="x">240</property>
@@ -761,7 +814,7 @@ Istanbul (IST)</property>
                         <property name="visible">True</property>
                         <property name="width_request">210</property>
                         <property name="height_request">18</property>
-                        <property name="label" translatable="yes">&lt;span size="small" weight="bold" foreground="#57534E"&gt;HEURE DE DÉPART *&lt;/span&gt;</property>
+                        <property name="label" translatable="yes">&lt;span size="small" weight="bold" foreground="#526273"&gt;HEURE DE DÉPART *&lt;/span&gt;</property>
                         <property name="use_markup">True</property>
                         <property name="wrap">False</property>
                         <property name="justify">GTK_JUSTIFY_LEFT</property>
@@ -786,6 +839,7 @@ Istanbul (IST)</property>
                         <property name="snap_to_ticks">False</property>
                         <property name="wrap">False</property>
                         <property name="adjustment">0 0 23 1 10 0</property>
+                        <signal name="value_changed" handler="on_spinHoraireV_value_changed" last_modification_time="Wed, 02 Dec 2026 12:00:00 GMT" />
                       </widget>
                       <packing>
                         <property name="x">15</property>
@@ -822,6 +876,7 @@ Istanbul (IST)</property>
                         <property name="snap_to_ticks">False</property>
                         <property name="wrap">False</property>
                         <property name="adjustment">0 0 59 1 10 0</property>
+                        <signal name="value_changed" handler="on_spinHoraireV_value_changed" last_modification_time="Wed, 02 Dec 2026 12:00:00 GMT" />
                       </widget>
                       <packing>
                         <property name="x">99</property>
@@ -850,7 +905,7 @@ Istanbul (IST)</property>
                         <property name="visible">True</property>
                         <property name="width_request">210</property>
                         <property name="height_request">18</property>
-                        <property name="label" translatable="yes">&lt;span size="small" weight="bold" foreground="#57534E"&gt;HEURE D'ARRIVÉE *&lt;/span&gt;</property>
+                        <property name="label" translatable="yes">&lt;span size="small" weight="bold" foreground="#526273"&gt;HEURE D'ARRIVÉE *&lt;/span&gt;</property>
                         <property name="use_markup">True</property>
                         <property name="wrap">False</property>
                         <property name="justify">GTK_JUSTIFY_LEFT</property>
@@ -875,6 +930,7 @@ Istanbul (IST)</property>
                         <property name="snap_to_ticks">False</property>
                         <property name="wrap">False</property>
                         <property name="adjustment">0 0 23 1 10 0</property>
+                        <signal name="value_changed" handler="on_spinHoraireV_value_changed" last_modification_time="Wed, 02 Dec 2026 12:00:00 GMT" />
                       </widget>
                       <packing>
                         <property name="x">240</property>
@@ -911,6 +967,7 @@ Istanbul (IST)</property>
                         <property name="snap_to_ticks">False</property>
                         <property name="wrap">False</property>
                         <property name="adjustment">0 0 59 1 10 0</property>
+                        <signal name="value_changed" handler="on_spinHoraireV_value_changed" last_modification_time="Wed, 02 Dec 2026 12:00:00 GMT" />
                       </widget>
                       <packing>
                         <property name="x">324</property>
@@ -939,7 +996,7 @@ Istanbul (IST)</property>
                         <property name="visible">True</property>
                         <property name="width_request">210</property>
                         <property name="height_request">18</property>
-                        <property name="label" translatable="yes">&lt;span size="small" weight="bold" foreground="#57534E"&gt;DATE DU VOL *&lt;/span&gt;</property>
+                        <property name="label" translatable="yes">&lt;span size="small" weight="bold" foreground="#526273"&gt;DATE DU VOL *&lt;/span&gt;</property>
                         <property name="use_markup">True</property>
                         <property name="wrap">False</property>
                         <property name="justify">GTK_JUSTIFY_LEFT</property>
@@ -964,6 +1021,7 @@ Istanbul (IST)</property>
                         <property name="snap_to_ticks">False</property>
                         <property name="wrap">False</property>
                         <property name="adjustment">1 1 31 1 10 0</property>
+                        <signal name="value_changed" handler="on_spinDateV_value_changed" last_modification_time="Wed, 02 Dec 2026 12:00:00 GMT" />
                       </widget>
                       <packing>
                         <property name="x">15</property>
@@ -983,6 +1041,7 @@ Istanbul (IST)</property>
                         <property name="snap_to_ticks">False</property>
                         <property name="wrap">False</property>
                         <property name="adjustment">1 1 12 1 10 0</property>
+                        <signal name="value_changed" handler="on_spinDateV_value_changed" last_modification_time="Wed, 02 Dec 2026 12:00:00 GMT" />
                       </widget>
                       <packing>
                         <property name="x">77</property>
@@ -1002,6 +1061,7 @@ Istanbul (IST)</property>
                         <property name="snap_to_ticks">False</property>
                         <property name="wrap">False</property>
                         <property name="adjustment">2026 2026 2035 1 10 0</property>
+                        <signal name="value_changed" handler="on_spinDateV_value_changed" last_modification_time="Wed, 02 Dec 2026 12:00:00 GMT" />
                       </widget>
                       <packing>
                         <property name="x">139</property>
@@ -1013,7 +1073,7 @@ Istanbul (IST)</property>
                         <property name="visible">True</property>
                         <property name="width_request">210</property>
                         <property name="height_request">18</property>
-                        <property name="label" translatable="yes">&lt;span size="small" weight="bold" foreground="#57534E"&gt;DURÉE (AUTOMATIQUE)&lt;/span&gt;</property>
+                        <property name="label" translatable="yes">&lt;span size="small" weight="bold" foreground="#526273"&gt;DURÉE (AUTOMATIQUE)&lt;/span&gt;</property>
                         <property name="use_markup">True</property>
                         <property name="wrap">False</property>
                         <property name="justify">GTK_JUSTIFY_LEFT</property>
@@ -1030,7 +1090,7 @@ Istanbul (IST)</property>
                         <property name="visible">True</property>
                         <property name="width_request">210</property>
                         <property name="height_request">30</property>
-                        <property name="label" translatable="yes">&lt;span size="large" weight="bold" foreground="#C2410C"&gt;-- h --&lt;/span&gt;</property>
+                        <property name="label" translatable="yes">&lt;span size="large" weight="bold" foreground="#0F8B8D"&gt;-- h --&lt;/span&gt;</property>
                         <property name="use_markup">True</property>
                         <property name="wrap">False</property>
                         <property name="justify">GTK_JUSTIFY_LEFT</property>
@@ -1045,12 +1105,12 @@ Istanbul (IST)</property>
                     <child>
                       <widget class="GtkButton" id="buttonVAjouter">
                         <property name="visible">True</property>
-                        <property name="width_request">140</property>
+                        <property name="width_request">105</property>
                         <property name="height_request">36</property>
                         <property name="can_focus">True</property>
                         <property name="relief">GTK_RELIEF_NORMAL</property>
                         <property name="focus_on_click">True</property>
-                        <signal handler="on_buttonVAjouter_clicked" last_modification_time="Thu, 22 Oct 2026 12:00:00 GMT" name="clicked" />
+                        <signal name="clicked" handler="on_buttonVAjouter_clicked" last_modification_time="Thu, 22 Oct 2026 12:00:00 GMT" />
                         <child>
                           <widget class="GtkAlignment" id="alignmentBtnVAjouter">
                             <property name="visible">True</property>
@@ -1116,12 +1176,12 @@ Istanbul (IST)</property>
                     <child>
                       <widget class="GtkButton" id="buttonVModifier">
                         <property name="visible">True</property>
-                        <property name="width_request">140</property>
+                        <property name="width_request">105</property>
                         <property name="height_request">36</property>
                         <property name="can_focus">True</property>
                         <property name="relief">GTK_RELIEF_NORMAL</property>
                         <property name="focus_on_click">True</property>
-                        <signal handler="on_buttonVModifier_clicked" last_modification_time="Thu, 22 Oct 2026 12:00:00 GMT" name="clicked" />
+                        <signal name="clicked" handler="on_buttonVModifier_clicked" last_modification_time="Thu, 22 Oct 2026 12:00:00 GMT" />
                         <child>
                           <widget class="GtkAlignment" id="alignmentBtnVModifier">
                             <property name="visible">True</property>
@@ -1180,19 +1240,19 @@ Istanbul (IST)</property>
                         </child>
                       </widget>
                       <packing>
-                        <property name="x">160</property>
+                        <property name="x">125</property>
                         <property name="y">238</property>
                       </packing>
                     </child>
                     <child>
                       <widget class="GtkButton" id="buttonVSupprimer">
                         <property name="visible">True</property>
-                        <property name="width_request">145</property>
+                        <property name="width_request">105</property>
                         <property name="height_request">36</property>
                         <property name="can_focus">True</property>
                         <property name="relief">GTK_RELIEF_NORMAL</property>
                         <property name="focus_on_click">True</property>
-                        <signal handler="on_buttonVSupprimer_clicked" last_modification_time="Thu, 22 Oct 2026 12:00:00 GMT" name="clicked" />
+                        <signal name="clicked" handler="on_buttonVSupprimer_clicked" last_modification_time="Thu, 22 Oct 2026 12:00:00 GMT" />
                         <child>
                           <widget class="GtkAlignment" id="alignmentBtnVSupprimer">
                             <property name="visible">True</property>
@@ -1251,7 +1311,7 @@ Istanbul (IST)</property>
                         </child>
                       </widget>
                       <packing>
-                        <property name="x">305</property>
+                        <property name="x">235</property>
                         <property name="y">238</property>
                       </packing>
                     </child>
@@ -1260,7 +1320,7 @@ Istanbul (IST)</property>
                         <property name="visible">True</property>
                         <property name="width_request">430</property>
                         <property name="height_request">20</property>
-                        <property name="label" translatable="yes">&lt;span size="small" foreground="#57534E"&gt;* obligatoire  •  numéro de vol unique&lt;/span&gt;</property>
+                        <property name="label" translatable="yes">&lt;span size="small" foreground="#526273"&gt;* obligatoire  •  numéro de vol unique&lt;/span&gt;</property>
                         <property name="use_markup">True</property>
                         <property name="wrap">True</property>
                         <property name="justify">GTK_JUSTIFY_LEFT</property>
@@ -1272,12 +1332,83 @@ Istanbul (IST)</property>
                         <property name="y">276</property>
                       </packing>
                     </child>
+                    <child>
+                      <widget class="GtkButton" id="buttonVAnnulerVol">
+                        <property name="visible">True</property>
+                        <property name="width_request">105</property>
+                        <property name="height_request">36</property>
+                        <property name="can_focus">True</property>
+                        <property name="relief">GTK_RELIEF_NORMAL</property>
+                        <property name="focus_on_click">True</property>
+                        <signal name="clicked" handler="on_buttonVAnnulerVol_clicked" last_modification_time="Thu, 22 Oct 2026 12:00:00 GMT" />
+                        <child>
+                          <widget class="GtkAlignment" id="alignmentBtnVAnnulerVol">
+                            <property name="visible">True</property>
+                            <property name="xalign">0.5</property>
+                            <property name="yalign">0.5</property>
+                            <property name="xscale">0</property>
+                            <property name="yscale">0</property>
+                            <property name="top_padding">0</property>
+                            <property name="bottom_padding">0</property>
+                            <property name="left_padding">0</property>
+                            <property name="right_padding">0</property>
+                            <child>
+                              <widget class="GtkHBox" id="hboxBtnVAnnulerVol">
+                                <property name="visible">True</property>
+                                <property name="homogeneous">False</property>
+                                <property name="spacing">6</property>
+                                <child>
+                                  <widget class="GtkImage" id="imageBtnVAnnulerVol">
+                                    <property name="visible">True</property>
+                                    <property name="stock">gtk-cancel</property>
+                                    <property name="icon_size">4</property>
+                                    <property name="xalign">0.5</property>
+                                    <property name="yalign">0.5</property>
+                                    <property name="xpad">0</property>
+                                    <property name="ypad">0</property>
+                                  </widget>
+                                  <packing>
+                                    <property name="padding">0</property>
+                                    <property name="expand">False</property>
+                                    <property name="fill">False</property>
+                                  </packing>
+                                </child>
+                                <child>
+                                  <widget class="GtkLabel" id="labelBtnVAnnulerVol">
+                                    <property name="visible">True</property>
+                                    <property name="label" translatable="yes">Annuler le vol</property>
+                                    <property name="use_underline">True</property>
+                                    <property name="use_markup">False</property>
+                                    <property name="justify">GTK_JUSTIFY_LEFT</property>
+                                    <property name="wrap">False</property>
+                                    <property name="selectable">False</property>
+                                    <property name="xalign">0.5</property>
+                                    <property name="yalign">0.5</property>
+                                    <property name="xpad">0</property>
+                                    <property name="ypad">0</property>
+                                  </widget>
+                                  <packing>
+                                    <property name="padding">0</property>
+                                    <property name="expand">False</property>
+                                    <property name="fill">False</property>
+                                  </packing>
+                                </child>
+                              </widget>
+                            </child>
+                          </widget>
+                        </child>
+                      </widget>
+                      <packing>
+                        <property name="x">345</property>
+                        <property name="y">238</property>
+                      </packing>
+                    </child>
                   </widget>
                 </child>
                 <child>
                   <widget class="GtkLabel" id="labelFrameVFiche">
                     <property name="visible">True</property>
-                    <property name="label" translatable="yes">&lt;span size="small" weight="bold" foreground="#0F766E"&gt; FICHE DU VOL &lt;/span&gt;</property>
+                    <property name="label" translatable="yes">&lt;span size="small" weight="bold" foreground="#123B5D"&gt; FICHE DU VOL &lt;/span&gt;</property>
                     <property name="use_markup">True</property>
                   </widget>
                   <packing>
@@ -1297,7 +1428,7 @@ Istanbul (IST)</property>
                 <property name="height_request">304</property>
                 <property name="label_xalign">0.02</property>
                 <property name="label_yalign">0.5</property>
-                <property name="shadow_type">GTK_SHADOW_OUT</property>
+                <property name="shadow_type">GTK_SHADOW_ETCHED_IN</property>
                 <child>
                   <widget class="GtkFixed" id="fixedVAffectation">
                     <property name="visible">True</property>
@@ -1306,7 +1437,7 @@ Istanbul (IST)</property>
                         <property name="visible">True</property>
                         <property name="width_request">200</property>
                         <property name="height_request">18</property>
-                        <property name="label" translatable="yes">&lt;span size="small" weight="bold" foreground="#57534E"&gt;AVION DISPONIBLE&lt;/span&gt;</property>
+                        <property name="label" translatable="yes">&lt;span size="small" weight="bold" foreground="#526273"&gt;AVION DISPONIBLE&lt;/span&gt;</property>
                         <property name="use_markup">True</property>
                         <property name="wrap">False</property>
                         <property name="justify">GTK_JUSTIFY_LEFT</property>
@@ -1328,6 +1459,7 @@ TS-IMB - Boeing 737-800 (189 places)
 TS-IMC - ATR 72-600 (70 places)</property>
                         <property name="add_tearoffs">False</property>
                         <property name="focus_on_click">True</property>
+                        <signal name="changed" handler="on_comboVAvion_changed" last_modification_time="Wed, 02 Dec 2026 12:00:00 GMT" />
                       </widget>
                       <packing>
                         <property name="x">12</property>
@@ -1339,7 +1471,7 @@ TS-IMC - ATR 72-600 (70 places)</property>
                         <property name="visible">True</property>
                         <property name="width_request">200</property>
                         <property name="height_request">18</property>
-                        <property name="label" translatable="yes">&lt;span size="small" weight="bold" foreground="#57534E"&gt;CAPACITÉ DE L'AVION&lt;/span&gt;</property>
+                        <property name="label" translatable="yes">&lt;span size="small" weight="bold" foreground="#526273"&gt;CAPACITÉ DE L'AVION&lt;/span&gt;</property>
                         <property name="use_markup">True</property>
                         <property name="wrap">False</property>
                         <property name="justify">GTK_JUSTIFY_LEFT</property>
@@ -1356,7 +1488,7 @@ TS-IMC - ATR 72-600 (70 places)</property>
                         <property name="visible">True</property>
                         <property name="width_request">200</property>
                         <property name="height_request">30</property>
-                        <property name="label" translatable="yes">&lt;span size="large" weight="bold" foreground="#0F766E"&gt;-- places&lt;/span&gt;</property>
+                        <property name="label" translatable="yes">&lt;span size="large" weight="bold" foreground="#123B5D"&gt;-- places&lt;/span&gt;</property>
                         <property name="use_markup">True</property>
                         <property name="wrap">False</property>
                         <property name="justify">GTK_JUSTIFY_LEFT</property>
@@ -1373,7 +1505,7 @@ TS-IMC - ATR 72-600 (70 places)</property>
                         <property name="visible">True</property>
                         <property name="width_request">200</property>
                         <property name="height_request">18</property>
-                        <property name="label" translatable="yes">&lt;span size="small" weight="bold" foreground="#57534E"&gt;PASSAGERS PRÉVUS&lt;/span&gt;</property>
+                        <property name="label" translatable="yes">&lt;span size="small" weight="bold" foreground="#526273"&gt;PASSAGERS PRÉVUS&lt;/span&gt;</property>
                         <property name="use_markup">True</property>
                         <property name="wrap">False</property>
                         <property name="justify">GTK_JUSTIFY_LEFT</property>
@@ -1390,7 +1522,7 @@ TS-IMC - ATR 72-600 (70 places)</property>
                         <property name="visible">True</property>
                         <property name="width_request">200</property>
                         <property name="height_request">30</property>
-                        <property name="label" translatable="yes">&lt;span size="large" weight="bold" foreground="#0F766E"&gt;--&lt;/span&gt;</property>
+                        <property name="label" translatable="yes">&lt;span size="large" weight="bold" foreground="#123B5D"&gt;--&lt;/span&gt;</property>
                         <property name="use_markup">True</property>
                         <property name="wrap">False</property>
                         <property name="justify">GTK_JUSTIFY_LEFT</property>
@@ -1407,7 +1539,7 @@ TS-IMC - ATR 72-600 (70 places)</property>
                         <property name="visible">True</property>
                         <property name="width_request">200</property>
                         <property name="height_request">40</property>
-                        <property name="label" translatable="yes">&lt;span size="small" foreground="#57534E"&gt;Vérification de capacité : en attente&lt;/span&gt;</property>
+                        <property name="label" translatable="yes">&lt;span size="small" foreground="#526273"&gt;Vérification de capacité : en attente&lt;/span&gt;</property>
                         <property name="use_markup">True</property>
                         <property name="wrap">True</property>
                         <property name="justify">GTK_JUSTIFY_LEFT</property>
@@ -1427,7 +1559,7 @@ TS-IMC - ATR 72-600 (70 places)</property>
                         <property name="can_focus">True</property>
                         <property name="relief">GTK_RELIEF_NORMAL</property>
                         <property name="focus_on_click">True</property>
-                        <signal handler="on_buttonVAffecter_clicked" last_modification_time="Thu, 22 Oct 2026 12:00:00 GMT" name="clicked" />
+                        <signal name="clicked" handler="on_buttonVAffecter_clicked" last_modification_time="Thu, 22 Oct 2026 12:00:00 GMT" />
                         <child>
                           <widget class="GtkAlignment" id="alignmentBtnVAffecter">
                             <property name="visible">True</property>
@@ -1495,7 +1627,7 @@ TS-IMC - ATR 72-600 (70 places)</property>
                 <child>
                   <widget class="GtkLabel" id="labelFrameVAffectation">
                     <property name="visible">True</property>
-                    <property name="label" translatable="yes">&lt;span size="small" weight="bold" foreground="#0F766E"&gt; AFFECTATION D'UN AVION &lt;/span&gt;</property>
+                    <property name="label" translatable="yes">&lt;span size="small" weight="bold" foreground="#123B5D"&gt; AFFECTATION D'UN AVION &lt;/span&gt;</property>
                     <property name="use_markup">True</property>
                   </widget>
                   <packing>
@@ -1515,7 +1647,7 @@ TS-IMC - ATR 72-600 (70 places)</property>
                 <property name="height_request">304</property>
                 <property name="label_xalign">0.02</property>
                 <property name="label_yalign">0.5</property>
-                <property name="shadow_type">GTK_SHADOW_OUT</property>
+                <property name="shadow_type">GTK_SHADOW_ETCHED_IN</property>
                 <child>
                   <widget class="GtkFixed" id="fixedVCoherence">
                     <property name="visible">True</property>
@@ -1541,7 +1673,7 @@ TS-IMC - ATR 72-600 (70 places)</property>
                         <property name="visible">True</property>
                         <property name="width_request">185</property>
                         <property name="height_request">40</property>
-                        <property name="label" translatable="yes">&lt;span size="small" foreground="#57534E"&gt;Ville de départ différente de la destination&lt;/span&gt;</property>
+                        <property name="label" translatable="yes">&lt;span size="small" foreground="#526273"&gt;Ville de départ différente de la destination&lt;/span&gt;</property>
                         <property name="use_markup">True</property>
                         <property name="wrap">True</property>
                         <property name="justify">GTK_JUSTIFY_LEFT</property>
@@ -1575,7 +1707,7 @@ TS-IMC - ATR 72-600 (70 places)</property>
                         <property name="visible">True</property>
                         <property name="width_request">185</property>
                         <property name="height_request">40</property>
-                        <property name="label" translatable="yes">&lt;span size="small" foreground="#57534E"&gt;Heure d'arrivée postérieure à l'heure de départ&lt;/span&gt;</property>
+                        <property name="label" translatable="yes">&lt;span size="small" foreground="#526273"&gt;Heure d'arrivée postérieure à l'heure de départ&lt;/span&gt;</property>
                         <property name="use_markup">True</property>
                         <property name="wrap">True</property>
                         <property name="justify">GTK_JUSTIFY_LEFT</property>
@@ -1609,7 +1741,7 @@ TS-IMC - ATR 72-600 (70 places)</property>
                         <property name="visible">True</property>
                         <property name="width_request">185</property>
                         <property name="height_request">40</property>
-                        <property name="label" translatable="yes">&lt;span size="small" foreground="#57534E"&gt;Aéroports de départ et d'arrivée ouverts&lt;/span&gt;</property>
+                        <property name="label" translatable="yes">&lt;span size="small" foreground="#526273"&gt;Aéroports de départ et d'arrivée ouverts&lt;/span&gt;</property>
                         <property name="use_markup">True</property>
                         <property name="wrap">True</property>
                         <property name="justify">GTK_JUSTIFY_LEFT</property>
@@ -1643,7 +1775,7 @@ TS-IMC - ATR 72-600 (70 places)</property>
                         <property name="visible">True</property>
                         <property name="width_request">185</property>
                         <property name="height_request">40</property>
-                        <property name="label" translatable="yes">&lt;span size="small" foreground="#57534E"&gt;Durée calculée à partir des horaires&lt;/span&gt;</property>
+                        <property name="label" translatable="yes">&lt;span size="small" foreground="#526273"&gt;Durée calculée à partir des horaires&lt;/span&gt;</property>
                         <property name="use_markup">True</property>
                         <property name="wrap">True</property>
                         <property name="justify">GTK_JUSTIFY_LEFT</property>
@@ -1656,74 +1788,20 @@ TS-IMC - ATR 72-600 (70 places)</property>
                       </packing>
                     </child>
                     <child>
-                      <widget class="GtkButton" id="buttonVAnnulerVol">
+                      <widget class="GtkLabel" id="labelVCohResultat">
                         <property name="visible">True</property>
                         <property name="width_request">215</property>
-                        <property name="height_request">36</property>
-                        <property name="can_focus">True</property>
-                        <property name="relief">GTK_RELIEF_NORMAL</property>
-                        <property name="focus_on_click">True</property>
-                        <signal handler="on_buttonVAnnulerVol_clicked" last_modification_time="Thu, 22 Oct 2026 12:00:00 GMT" name="clicked" />
-                        <child>
-                          <widget class="GtkAlignment" id="alignmentBtnVAnnulerVol">
-                            <property name="visible">True</property>
-                            <property name="xalign">0.5</property>
-                            <property name="yalign">0.5</property>
-                            <property name="xscale">0</property>
-                            <property name="yscale">0</property>
-                            <property name="top_padding">0</property>
-                            <property name="bottom_padding">0</property>
-                            <property name="left_padding">0</property>
-                            <property name="right_padding">0</property>
-                            <child>
-                              <widget class="GtkHBox" id="hboxBtnVAnnulerVol">
-                                <property name="visible">True</property>
-                                <property name="homogeneous">False</property>
-                                <property name="spacing">6</property>
-                                <child>
-                                  <widget class="GtkImage" id="imageBtnVAnnulerVol">
-                                    <property name="visible">True</property>
-                                    <property name="stock">gtk-cancel</property>
-                                    <property name="icon_size">4</property>
-                                    <property name="xalign">0.5</property>
-                                    <property name="yalign">0.5</property>
-                                    <property name="xpad">0</property>
-                                    <property name="ypad">0</property>
-                                  </widget>
-                                  <packing>
-                                    <property name="padding">0</property>
-                                    <property name="expand">False</property>
-                                    <property name="fill">False</property>
-                                  </packing>
-                                </child>
-                                <child>
-                                  <widget class="GtkLabel" id="labelBtnVAnnulerVol">
-                                    <property name="visible">True</property>
-                                    <property name="label" translatable="yes">Annuler le vol</property>
-                                    <property name="use_underline">True</property>
-                                    <property name="use_markup">False</property>
-                                    <property name="justify">GTK_JUSTIFY_LEFT</property>
-                                    <property name="wrap">False</property>
-                                    <property name="selectable">False</property>
-                                    <property name="xalign">0.5</property>
-                                    <property name="yalign">0.5</property>
-                                    <property name="xpad">0</property>
-                                    <property name="ypad">0</property>
-                                  </widget>
-                                  <packing>
-                                    <property name="padding">0</property>
-                                    <property name="expand">False</property>
-                                    <property name="fill">False</property>
-                                  </packing>
-                                </child>
-                              </widget>
-                            </child>
-                          </widget>
-                        </child>
+                        <property name="height_request">40</property>
+                        <property name="label" translatable="yes">&lt;span weight="bold" foreground="#526273"&gt;Fiche : en attente de saisie&lt;/span&gt;</property>
+                        <property name="use_markup">True</property>
+                        <property name="wrap">True</property>
+                        <property name="justify">GTK_JUSTIFY_LEFT</property>
+                        <property name="xalign">0</property>
+                        <property name="yalign">0</property>
                       </widget>
                       <packing>
                         <property name="x">10</property>
-                        <property name="y">238</property>
+                        <property name="y">222</property>
                       </packing>
                     </child>
                   </widget>
@@ -1731,7 +1809,7 @@ TS-IMC - ATR 72-600 (70 places)</property>
                 <child>
                   <widget class="GtkLabel" id="labelFrameVCoherence">
                     <property name="visible">True</property>
-                    <property name="label" translatable="yes">&lt;span size="small" weight="bold" foreground="#0F766E"&gt; CONTRÔLES DE COHÉRENCE &lt;/span&gt;</property>
+                    <property name="label" translatable="yes">&lt;span size="small" weight="bold" foreground="#123B5D"&gt; CONTRÔLES DE COHÉRENCE &lt;/span&gt;</property>
                     <property name="use_markup">True</property>
                   </widget>
                   <packing>
@@ -1750,362 +1828,6 @@ TS-IMC - ATR 72-600 (70 places)</property>
           <widget class="GtkLabel" id="labelTabVolsAdmin">
             <property name="visible">True</property>
             <property name="label" translatable="yes">Administration des vols</property>
-            <property name="use_underline">False</property>
-            <property name="use_markup">False</property>
-            <property name="wrap">False</property>
-            <property name="justify">GTK_JUSTIFY_CENTER</property>
-            <property name="xalign">0.5</property>
-            <property name="yalign">0.5</property>
-          </widget>
-          <packing>
-            <property name="type">tab</property>
-          </packing>
-        </child>
-        <child>
-          <widget class="GtkFixed" id="fixedVolsAnnulation">
-            <property name="visible">True</property>
-            <property name="width_request">1000</property>
-            <property name="height_request">700</property>
-            <child>
-              <widget class="GtkImage" id="imageBannerAnnul">
-                <property name="visible">True</property>
-                <property name="width_request">48</property>
-                <property name="height_request">48</property>
-                <property name="stock">gtk-dialog-warning</property>
-                <property name="icon_size">6</property>
-                <property name="xalign">0.5</property>
-                <property name="yalign">0.5</property>
-                <property name="xpad">0</property>
-                <property name="ypad">0</property>
-              </widget>
-              <packing>
-                <property name="x">290</property>
-                <property name="y">214</property>
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkLabel" id="labelBannerTitreAnnul">
-                <property name="visible">True</property>
-                <property name="width_request">160</property>
-                <property name="height_request">32</property>
-                <property name="label" translatable="yes">&lt;span size="x-large" weight="bold" foreground="#0F766E"&gt;Annuler le vol&lt;/span&gt;</property>
-                <property name="use_markup">True</property>
-                <property name="wrap">False</property>
-                <property name="justify">GTK_JUSTIFY_LEFT</property>
-                <property name="xalign">0</property>
-                <property name="yalign">0.5</property>
-              </widget>
-              <packing>
-                <property name="x">350</property>
-                <property name="y">212</property>
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkLabel" id="labelBannerSousAnnul">
-                <property name="visible">True</property>
-                <property name="width_request">160</property>
-                <property name="height_request">20</property>
-                <property name="label" translatable="yes">&lt;span foreground="#C2410C"&gt;Annulation en cascade&lt;/span&gt;</property>
-                <property name="use_markup">True</property>
-                <property name="wrap">False</property>
-                <property name="justify">GTK_JUSTIFY_LEFT</property>
-                <property name="xalign">0</property>
-                <property name="yalign">0.5</property>
-              </widget>
-              <packing>
-                <property name="x">350</property>
-                <property name="y">244</property>
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkHSeparator" id="hseparatorBannerAnnul">
-                <property name="visible">True</property>
-                <property name="width_request">420</property>
-                <property name="height_request">8</property>
-              </widget>
-              <packing>
-                <property name="x">290</property>
-                <property name="y">270</property>
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkLabel" id="labelVAnnulVol">
-                <property name="visible">True</property>
-                <property name="width_request">420</property>
-                <property name="height_request">24</property>
-                <property name="label" translatable="yes">&lt;span weight="bold" foreground="#C2410C"&gt;Vol : --&lt;/span&gt;</property>
-                <property name="use_markup">True</property>
-                <property name="wrap">False</property>
-                <property name="justify">GTK_JUSTIFY_LEFT</property>
-                <property name="xalign">0</property>
-                <property name="yalign">0.5</property>
-              </widget>
-              <packing>
-                <property name="x">290</property>
-                <property name="y">284</property>
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkImage" id="imageVEtapeReservations">
-                <property name="visible">True</property>
-                <property name="width_request">24</property>
-                <property name="height_request">24</property>
-                <property name="stock">gtk-delete</property>
-                <property name="icon_size">4</property>
-                <property name="xalign">0.5</property>
-                <property name="yalign">0.5</property>
-                <property name="xpad">0</property>
-                <property name="ypad">0</property>
-              </widget>
-              <packing>
-                <property name="x">300</property>
-                <property name="y">316</property>
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkLabel" id="labelVEtapeReservations">
-                <property name="visible">True</property>
-                <property name="width_request">360</property>
-                <property name="height_request">24</property>
-                <property name="label" translatable="yes">1. Réservations du vol annulées</property>
-                <property name="use_markup">False</property>
-                <property name="wrap">False</property>
-                <property name="justify">GTK_JUSTIFY_LEFT</property>
-                <property name="xalign">0</property>
-                <property name="yalign">0.5</property>
-              </widget>
-              <packing>
-                <property name="x">334</property>
-                <property name="y">316</property>
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkImage" id="imageVEtapeAvion">
-                <property name="visible">True</property>
-                <property name="width_request">24</property>
-                <property name="height_request">24</property>
-                <property name="stock">gtk-go-forward</property>
-                <property name="icon_size">4</property>
-                <property name="xalign">0.5</property>
-                <property name="yalign">0.5</property>
-                <property name="xpad">0</property>
-                <property name="ypad">0</property>
-              </widget>
-              <packing>
-                <property name="x">300</property>
-                <property name="y">350</property>
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkLabel" id="labelVEtapeAvion">
-                <property name="visible">True</property>
-                <property name="width_request">360</property>
-                <property name="height_request">24</property>
-                <property name="label" translatable="yes">2. Avion affecté libéré</property>
-                <property name="use_markup">False</property>
-                <property name="wrap">False</property>
-                <property name="justify">GTK_JUSTIFY_LEFT</property>
-                <property name="xalign">0</property>
-                <property name="yalign">0.5</property>
-              </widget>
-              <packing>
-                <property name="x">334</property>
-                <property name="y">350</property>
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkImage" id="imageVEtapeEquipage">
-                <property name="visible">True</property>
-                <property name="width_request">24</property>
-                <property name="height_request">24</property>
-                <property name="stock">gtk-dnd-multiple</property>
-                <property name="icon_size">4</property>
-                <property name="xalign">0.5</property>
-                <property name="yalign">0.5</property>
-                <property name="xpad">0</property>
-                <property name="ypad">0</property>
-              </widget>
-              <packing>
-                <property name="x">300</property>
-                <property name="y">384</property>
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkLabel" id="labelVEtapeEquipage">
-                <property name="visible">True</property>
-                <property name="width_request">360</property>
-                <property name="height_request">24</property>
-                <property name="label" translatable="yes">3. Membres d'équipage libérés</property>
-                <property name="use_markup">False</property>
-                <property name="wrap">False</property>
-                <property name="justify">GTK_JUSTIFY_LEFT</property>
-                <property name="xalign">0</property>
-                <property name="yalign">0.5</property>
-              </widget>
-              <packing>
-                <property name="x">334</property>
-                <property name="y">384</property>
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkHSeparator" id="hseparatorVAnnul">
-                <property name="visible">True</property>
-                <property name="width_request">420</property>
-                <property name="height_request">8</property>
-              </widget>
-              <packing>
-                <property name="x">290</property>
-                <property name="y">424</property>
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkButton" id="buttonVConfirmerAnnulation">
-                <property name="visible">True</property>
-                <property name="width_request">135</property>
-                <property name="height_request">36</property>
-                <property name="can_focus">True</property>
-                <property name="relief">GTK_RELIEF_NORMAL</property>
-                <property name="focus_on_click">True</property>
-                <signal handler="on_buttonVConfirmerAnnulation_clicked" last_modification_time="Thu, 22 Oct 2026 12:00:00 GMT" name="clicked" />
-                <child>
-                  <widget class="GtkAlignment" id="alignmentBtnVConfirmerAnnulation">
-                    <property name="visible">True</property>
-                    <property name="xalign">0.5</property>
-                    <property name="yalign">0.5</property>
-                    <property name="xscale">0</property>
-                    <property name="yscale">0</property>
-                    <property name="top_padding">0</property>
-                    <property name="bottom_padding">0</property>
-                    <property name="left_padding">0</property>
-                    <property name="right_padding">0</property>
-                    <child>
-                      <widget class="GtkHBox" id="hboxBtnVConfirmerAnnulation">
-                        <property name="visible">True</property>
-                        <property name="homogeneous">False</property>
-                        <property name="spacing">6</property>
-                        <child>
-                          <widget class="GtkImage" id="imageBtnVConfirmerAnnulation">
-                            <property name="visible">True</property>
-                            <property name="stock">gtk-apply</property>
-                            <property name="icon_size">4</property>
-                            <property name="xalign">0.5</property>
-                            <property name="yalign">0.5</property>
-                            <property name="xpad">0</property>
-                            <property name="ypad">0</property>
-                          </widget>
-                          <packing>
-                            <property name="padding">0</property>
-                            <property name="expand">False</property>
-                            <property name="fill">False</property>
-                          </packing>
-                        </child>
-                        <child>
-                          <widget class="GtkLabel" id="labelBtnVConfirmerAnnulation">
-                            <property name="visible">True</property>
-                            <property name="label" translatable="yes">Confirmer</property>
-                            <property name="use_underline">True</property>
-                            <property name="use_markup">False</property>
-                            <property name="justify">GTK_JUSTIFY_LEFT</property>
-                            <property name="wrap">False</property>
-                            <property name="selectable">False</property>
-                            <property name="xalign">0.5</property>
-                            <property name="yalign">0.5</property>
-                            <property name="xpad">0</property>
-                            <property name="ypad">0</property>
-                          </widget>
-                          <packing>
-                            <property name="padding">0</property>
-                            <property name="expand">False</property>
-                            <property name="fill">False</property>
-                          </packing>
-                        </child>
-                      </widget>
-                    </child>
-                  </widget>
-                </child>
-              </widget>
-              <packing>
-                <property name="x">360</property>
-                <property name="y">444</property>
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkButton" id="buttonVRetourAnnulation">
-                <property name="visible">True</property>
-                <property name="width_request">135</property>
-                <property name="height_request">36</property>
-                <property name="can_focus">True</property>
-                <property name="relief">GTK_RELIEF_NORMAL</property>
-                <property name="focus_on_click">True</property>
-                <signal handler="on_buttonVRetourAnnulation_clicked" last_modification_time="Thu, 22 Oct 2026 12:00:00 GMT" name="clicked" />
-                <child>
-                  <widget class="GtkAlignment" id="alignmentBtnVRetourAnnulation">
-                    <property name="visible">True</property>
-                    <property name="xalign">0.5</property>
-                    <property name="yalign">0.5</property>
-                    <property name="xscale">0</property>
-                    <property name="yscale">0</property>
-                    <property name="top_padding">0</property>
-                    <property name="bottom_padding">0</property>
-                    <property name="left_padding">0</property>
-                    <property name="right_padding">0</property>
-                    <child>
-                      <widget class="GtkHBox" id="hboxBtnVRetourAnnulation">
-                        <property name="visible">True</property>
-                        <property name="homogeneous">False</property>
-                        <property name="spacing">6</property>
-                        <child>
-                          <widget class="GtkImage" id="imageBtnVRetourAnnulation">
-                            <property name="visible">True</property>
-                            <property name="stock">gtk-go-back</property>
-                            <property name="icon_size">4</property>
-                            <property name="xalign">0.5</property>
-                            <property name="yalign">0.5</property>
-                            <property name="xpad">0</property>
-                            <property name="ypad">0</property>
-                          </widget>
-                          <packing>
-                            <property name="padding">0</property>
-                            <property name="expand">False</property>
-                            <property name="fill">False</property>
-                          </packing>
-                        </child>
-                        <child>
-                          <widget class="GtkLabel" id="labelBtnVRetourAnnulation">
-                            <property name="visible">True</property>
-                            <property name="label" translatable="yes">Retour</property>
-                            <property name="use_underline">True</property>
-                            <property name="use_markup">False</property>
-                            <property name="justify">GTK_JUSTIFY_LEFT</property>
-                            <property name="wrap">False</property>
-                            <property name="selectable">False</property>
-                            <property name="xalign">0.5</property>
-                            <property name="yalign">0.5</property>
-                            <property name="xpad">0</property>
-                            <property name="ypad">0</property>
-                          </widget>
-                          <packing>
-                            <property name="padding">0</property>
-                            <property name="expand">False</property>
-                            <property name="fill">False</property>
-                          </packing>
-                        </child>
-                      </widget>
-                    </child>
-                  </widget>
-                </child>
-              </widget>
-              <packing>
-                <property name="x">505</property>
-                <property name="y">444</property>
-              </packing>
-            </child>
-          </widget>
-        </child>
-        <child>
-          <widget class="GtkLabel" id="labelTabVolsAnnulation">
-            <property name="visible">True</property>
-            <property name="label" translatable="yes">Annulation en cascade</property>
             <property name="use_underline">False</property>
             <property name="use_markup">False</property>
             <property name="wrap">False</property>
@@ -2144,7 +1866,7 @@ TS-IMC - ATR 72-600 (70 places)</property>
                 <property name="visible">True</property>
                 <property name="width_request">600</property>
                 <property name="height_request">32</property>
-                <property name="label" translatable="yes">&lt;span size="x-large" weight="bold" foreground="#0F766E"&gt;Trouver un vol&lt;/span&gt;</property>
+                <property name="label" translatable="yes">&lt;span size="x-large" weight="bold" foreground="#123B5D"&gt;Trouver un vol&lt;/span&gt;</property>
                 <property name="use_markup">True</property>
                 <property name="wrap">False</property>
                 <property name="justify">GTK_JUSTIFY_LEFT</property>
@@ -2161,7 +1883,7 @@ TS-IMC - ATR 72-600 (70 places)</property>
                 <property name="visible">True</property>
                 <property name="width_request">600</property>
                 <property name="height_request">20</property>
-                <property name="label" translatable="yes">&lt;span foreground="#C2410C"&gt;Espace passager  •  Carthage Airways&lt;/span&gt;</property>
+                <property name="label" translatable="yes">&lt;span foreground="#0F8B8D"&gt;Espace passager  •  Carthage Airways&lt;/span&gt;</property>
                 <property name="use_markup">True</property>
                 <property name="wrap">False</property>
                 <property name="justify">GTK_JUSTIFY_LEFT</property>
@@ -2189,7 +1911,7 @@ TS-IMC - ATR 72-600 (70 places)</property>
                 <property name="visible">True</property>
                 <property name="width_request">280</property>
                 <property name="height_request">24</property>
-                <property name="label" translatable="yes">&lt;span foreground="#57534E"&gt;Passager : --&lt;/span&gt;</property>
+                <property name="label" translatable="yes">&lt;span foreground="#526273"&gt;Passager : --&lt;/span&gt;</property>
                 <property name="use_markup">True</property>
                 <property name="wrap">False</property>
                 <property name="justify">GTK_JUSTIFY_LEFT</property>
@@ -2208,7 +1930,7 @@ TS-IMC - ATR 72-600 (70 places)</property>
                 <property name="height_request">500</property>
                 <property name="label_xalign">0.02</property>
                 <property name="label_yalign">0.5</property>
-                <property name="shadow_type">GTK_SHADOW_OUT</property>
+                <property name="shadow_type">GTK_SHADOW_ETCHED_IN</property>
                 <child>
                   <widget class="GtkFixed" id="fixedVCriteres">
                     <property name="visible">True</property>
@@ -2225,6 +1947,7 @@ TS-IMC - ATR 72-600 (70 places)</property>
                         <property name="active">False</property>
                         <property name="inconsistent">False</property>
                         <property name="draw_indicator">True</property>
+                        <signal name="toggled" handler="on_checkVPassDepart_toggled" last_modification_time="Wed, 02 Dec 2026 12:00:00 GMT" />
                       </widget>
                       <packing>
                         <property name="x">12</property>
@@ -2248,6 +1971,7 @@ Rome (FCO)
 Istanbul (IST)</property>
                         <property name="add_tearoffs">False</property>
                         <property name="focus_on_click">True</property>
+                        <property name="sensitive">False</property>
                       </widget>
                       <packing>
                         <property name="x">12</property>
@@ -2267,6 +1991,7 @@ Istanbul (IST)</property>
                         <property name="active">False</property>
                         <property name="inconsistent">False</property>
                         <property name="draw_indicator">True</property>
+                        <signal name="toggled" handler="on_checkVPassDestination_toggled" last_modification_time="Wed, 02 Dec 2026 12:00:00 GMT" />
                       </widget>
                       <packing>
                         <property name="x">12</property>
@@ -2290,6 +2015,7 @@ Rome (FCO)
 Istanbul (IST)</property>
                         <property name="add_tearoffs">False</property>
                         <property name="focus_on_click">True</property>
+                        <property name="sensitive">False</property>
                       </widget>
                       <packing>
                         <property name="x">12</property>
@@ -2309,6 +2035,7 @@ Istanbul (IST)</property>
                         <property name="active">False</property>
                         <property name="inconsistent">False</property>
                         <property name="draw_indicator">True</property>
+                        <signal name="toggled" handler="on_checkVPassDate_toggled" last_modification_time="Wed, 02 Dec 2026 12:00:00 GMT" />
                       </widget>
                       <packing>
                         <property name="x">12</property>
@@ -2328,6 +2055,7 @@ Istanbul (IST)</property>
                         <property name="snap_to_ticks">False</property>
                         <property name="wrap">False</property>
                         <property name="adjustment">1 1 31 1 10 0</property>
+                        <property name="sensitive">False</property>
                       </widget>
                       <packing>
                         <property name="x">12</property>
@@ -2347,6 +2075,7 @@ Istanbul (IST)</property>
                         <property name="snap_to_ticks">False</property>
                         <property name="wrap">False</property>
                         <property name="adjustment">1 1 12 1 10 0</property>
+                        <property name="sensitive">False</property>
                       </widget>
                       <packing>
                         <property name="x">74</property>
@@ -2366,6 +2095,7 @@ Istanbul (IST)</property>
                         <property name="snap_to_ticks">False</property>
                         <property name="wrap">False</property>
                         <property name="adjustment">2026 2026 2035 1 10 0</property>
+                        <property name="sensitive">False</property>
                       </widget>
                       <packing>
                         <property name="x">136</property>
@@ -2377,7 +2107,7 @@ Istanbul (IST)</property>
                         <property name="visible">True</property>
                         <property name="width_request">240</property>
                         <property name="height_request">34</property>
-                        <property name="label" translatable="yes">&lt;span size="small" foreground="#57534E"&gt;Cochez un ou plusieurs critères puis lancez la recherche.&lt;/span&gt;</property>
+                        <property name="label" translatable="yes">&lt;span size="small" foreground="#526273"&gt;Cochez un ou plusieurs critères puis lancez la recherche.&lt;/span&gt;</property>
                         <property name="use_markup">True</property>
                         <property name="wrap">True</property>
                         <property name="justify">GTK_JUSTIFY_LEFT</property>
@@ -2397,7 +2127,7 @@ Istanbul (IST)</property>
                         <property name="can_focus">True</property>
                         <property name="relief">GTK_RELIEF_NORMAL</property>
                         <property name="focus_on_click">True</property>
-                        <signal handler="on_buttonVPassRechercher_clicked" last_modification_time="Thu, 22 Oct 2026 12:00:00 GMT" name="clicked" />
+                        <signal name="clicked" handler="on_buttonVPassRechercher_clicked" last_modification_time="Thu, 22 Oct 2026 12:00:00 GMT" />
                         <child>
                           <widget class="GtkAlignment" id="alignmentBtnVPassRechercher">
                             <property name="visible">True</property>
@@ -2465,7 +2195,7 @@ Istanbul (IST)</property>
                 <child>
                   <widget class="GtkLabel" id="labelFrameVCriteres">
                     <property name="visible">True</property>
-                    <property name="label" translatable="yes">&lt;span size="small" weight="bold" foreground="#0F766E"&gt; RECHERCHER PAR &lt;/span&gt;</property>
+                    <property name="label" translatable="yes">&lt;span size="small" weight="bold" foreground="#123B5D"&gt; RECHERCHER PAR &lt;/span&gt;</property>
                     <property name="use_markup">True</property>
                   </widget>
                   <packing>
@@ -2485,7 +2215,7 @@ Istanbul (IST)</property>
                 <property name="height_request">250</property>
                 <property name="label_xalign">0.02</property>
                 <property name="label_yalign">0.5</property>
-                <property name="shadow_type">GTK_SHADOW_OUT</property>
+                <property name="shadow_type">GTK_SHADOW_ETCHED_IN</property>
                 <child>
                   <widget class="GtkFixed" id="fixedVResultats">
                     <property name="visible">True</property>
@@ -2510,7 +2240,7 @@ Istanbul (IST)</property>
                             <property name="fixed_height_mode">False</property>
                             <property name="hover_selection">False</property>
                             <property name="hover_expand">False</property>
-                            <signal handler="on_treeviewVPassVols_cursor_changed" last_modification_time="Thu, 22 Oct 2026 12:00:00 GMT" name="cursor_changed" />
+                            <signal name="cursor_changed" handler="on_treeviewVPassVols_cursor_changed" last_modification_time="Thu, 22 Oct 2026 12:00:00 GMT" />
                           </widget>
                         </child>
                       </widget>
@@ -2524,7 +2254,7 @@ Istanbul (IST)</property>
                 <child>
                   <widget class="GtkLabel" id="labelFrameVResultats">
                     <property name="visible">True</property>
-                    <property name="label" translatable="yes">&lt;span size="small" weight="bold" foreground="#0F766E"&gt; VOLS TROUVÉS &lt;/span&gt;</property>
+                    <property name="label" translatable="yes">&lt;span size="small" weight="bold" foreground="#123B5D"&gt; VOLS TROUVÉS &lt;/span&gt;</property>
                     <property name="use_markup">True</property>
                   </widget>
                   <packing>
@@ -2544,7 +2274,7 @@ Istanbul (IST)</property>
                 <property name="height_request">240</property>
                 <property name="label_xalign">0.02</property>
                 <property name="label_yalign">0.5</property>
-                <property name="shadow_type">GTK_SHADOW_OUT</property>
+                <property name="shadow_type">GTK_SHADOW_ETCHED_IN</property>
                 <child>
                   <widget class="GtkFixed" id="fixedVDetail">
                     <property name="visible">True</property>
@@ -2553,7 +2283,7 @@ Istanbul (IST)</property>
                         <property name="visible">True</property>
                         <property name="width_request">300</property>
                         <property name="height_request">28</property>
-                        <property name="label" translatable="yes">&lt;span size="large" weight="bold" foreground="#0F766E"&gt;Vol --&lt;/span&gt;</property>
+                        <property name="label" translatable="yes">&lt;span size="large" weight="bold" foreground="#123B5D"&gt;Vol --&lt;/span&gt;</property>
                         <property name="use_markup">True</property>
                         <property name="wrap">False</property>
                         <property name="justify">GTK_JUSTIFY_LEFT</property>
@@ -2570,7 +2300,7 @@ Istanbul (IST)</property>
                         <property name="visible">True</property>
                         <property name="width_request">230</property>
                         <property name="height_request">28</property>
-                        <property name="label" translatable="yes">&lt;span foreground="#57534E"&gt;--/--/----&lt;/span&gt;</property>
+                        <property name="label" translatable="yes">&lt;span foreground="#526273"&gt;--/--/----&lt;/span&gt;</property>
                         <property name="use_markup">True</property>
                         <property name="wrap">False</property>
                         <property name="justify">GTK_JUSTIFY_LEFT</property>
@@ -2587,7 +2317,7 @@ Istanbul (IST)</property>
                         <property name="visible">True</property>
                         <property name="width_request">200</property>
                         <property name="height_request">18</property>
-                        <property name="label" translatable="yes">&lt;span size="small" weight="bold" foreground="#57534E"&gt;DÉPART&lt;/span&gt;</property>
+                        <property name="label" translatable="yes">&lt;span size="small" weight="bold" foreground="#526273"&gt;DÉPART&lt;/span&gt;</property>
                         <property name="use_markup">True</property>
                         <property name="wrap">False</property>
                         <property name="justify">GTK_JUSTIFY_LEFT</property>
@@ -2604,7 +2334,7 @@ Istanbul (IST)</property>
                         <property name="visible">True</property>
                         <property name="width_request">200</property>
                         <property name="height_request">18</property>
-                        <property name="label" translatable="yes">&lt;span size="small" weight="bold" foreground="#57534E"&gt;ARRIVÉE&lt;/span&gt;</property>
+                        <property name="label" translatable="yes">&lt;span size="small" weight="bold" foreground="#526273"&gt;ARRIVÉE&lt;/span&gt;</property>
                         <property name="use_markup">True</property>
                         <property name="wrap">False</property>
                         <property name="justify">GTK_JUSTIFY_LEFT</property>
@@ -2621,7 +2351,7 @@ Istanbul (IST)</property>
                         <property name="visible">True</property>
                         <property name="width_request">200</property>
                         <property name="height_request">30</property>
-                        <property name="label" translatable="yes">&lt;span size="x-large" weight="bold" foreground="#0F766E"&gt;--&lt;/span&gt;</property>
+                        <property name="label" translatable="yes">&lt;span size="x-large" weight="bold" foreground="#123B5D"&gt;--&lt;/span&gt;</property>
                         <property name="use_markup">True</property>
                         <property name="wrap">False</property>
                         <property name="justify">GTK_JUSTIFY_LEFT</property>
@@ -2638,7 +2368,7 @@ Istanbul (IST)</property>
                         <property name="visible">True</property>
                         <property name="width_request">200</property>
                         <property name="height_request">30</property>
-                        <property name="label" translatable="yes">&lt;span size="x-large" weight="bold" foreground="#0F766E"&gt;--&lt;/span&gt;</property>
+                        <property name="label" translatable="yes">&lt;span size="x-large" weight="bold" foreground="#123B5D"&gt;--&lt;/span&gt;</property>
                         <property name="use_markup">True</property>
                         <property name="wrap">False</property>
                         <property name="justify">GTK_JUSTIFY_LEFT</property>
@@ -2655,7 +2385,7 @@ Istanbul (IST)</property>
                         <property name="visible">True</property>
                         <property name="width_request">200</property>
                         <property name="height_request">30</property>
-                        <property name="label" translatable="yes">&lt;span size="large" weight="bold" foreground="#C2410C"&gt;--:--&lt;/span&gt;</property>
+                        <property name="label" translatable="yes">&lt;span size="large" weight="bold" foreground="#0F8B8D"&gt;--:--&lt;/span&gt;</property>
                         <property name="use_markup">True</property>
                         <property name="wrap">False</property>
                         <property name="justify">GTK_JUSTIFY_LEFT</property>
@@ -2672,7 +2402,7 @@ Istanbul (IST)</property>
                         <property name="visible">True</property>
                         <property name="width_request">200</property>
                         <property name="height_request">30</property>
-                        <property name="label" translatable="yes">&lt;span size="large" weight="bold" foreground="#C2410C"&gt;--:--&lt;/span&gt;</property>
+                        <property name="label" translatable="yes">&lt;span size="large" weight="bold" foreground="#0F8B8D"&gt;--:--&lt;/span&gt;</property>
                         <property name="use_markup">True</property>
                         <property name="wrap">False</property>
                         <property name="justify">GTK_JUSTIFY_LEFT</property>
@@ -2689,7 +2419,7 @@ Istanbul (IST)</property>
                         <property name="visible">True</property>
                         <property name="width_request">150</property>
                         <property name="height_request">24</property>
-                        <property name="label" translatable="yes">&lt;span foreground="#57534E"&gt;———  ✈  ———&lt;/span&gt;</property>
+                        <property name="label" translatable="yes">&lt;span foreground="#526273"&gt;———  ✈  ———&lt;/span&gt;</property>
                         <property name="use_markup">True</property>
                         <property name="wrap">False</property>
                         <property name="justify">GTK_JUSTIFY_CENTER</property>
@@ -2717,7 +2447,7 @@ Istanbul (IST)</property>
                         <property name="visible">True</property>
                         <property name="width_request">400</property>
                         <property name="height_request">18</property>
-                        <property name="label" translatable="yes">&lt;span size="small" weight="bold" foreground="#57534E"&gt;DURÉE DU VOL (CALCULÉE AUTOMATIQUEMENT)&lt;/span&gt;</property>
+                        <property name="label" translatable="yes">&lt;span size="small" weight="bold" foreground="#526273"&gt;DURÉE DU VOL (CALCULÉE AUTOMATIQUEMENT)&lt;/span&gt;</property>
                         <property name="use_markup">True</property>
                         <property name="wrap">False</property>
                         <property name="justify">GTK_JUSTIFY_LEFT</property>
@@ -2734,7 +2464,7 @@ Istanbul (IST)</property>
                         <property name="visible">True</property>
                         <property name="width_request">300</property>
                         <property name="height_request">30</property>
-                        <property name="label" translatable="yes">&lt;span size="large" weight="bold" foreground="#C2410C"&gt;-- h -- min&lt;/span&gt;</property>
+                        <property name="label" translatable="yes">&lt;span size="large" weight="bold" foreground="#0F8B8D"&gt;-- h -- min&lt;/span&gt;</property>
                         <property name="use_markup">True</property>
                         <property name="wrap">False</property>
                         <property name="justify">GTK_JUSTIFY_LEFT</property>
@@ -2751,7 +2481,7 @@ Istanbul (IST)</property>
                 <child>
                   <widget class="GtkLabel" id="labelFrameVDetail">
                     <property name="visible">True</property>
-                    <property name="label" translatable="yes">&lt;span size="small" weight="bold" foreground="#0F766E"&gt; DÉTAIL DU VOL SÉLECTIONNÉ &lt;/span&gt;</property>
+                    <property name="label" translatable="yes">&lt;span size="small" weight="bold" foreground="#123B5D"&gt; DÉTAIL DU VOL SÉLECTIONNÉ &lt;/span&gt;</property>
                     <property name="use_markup">True</property>
                   </widget>
                   <packing>
@@ -2779,6 +2509,359 @@ Istanbul (IST)</property>
           </widget>
           <packing>
             <property name="type">tab</property>
+          </packing>
+        </child>
+      </widget>
+    </child>
+  </widget>
+  <widget class="GtkWindow" id="windowAnnulationVol">
+    <property name="visible">False</property>
+    <property name="title" translatable="yes">Carthage Airways - Annuler un vol</property>
+    <property name="type">GTK_WINDOW_TOPLEVEL</property>
+    <property name="window_position">GTK_WIN_POS_CENTER_ON_PARENT</property>
+    <property name="modal">True</property>
+    <property name="default_width">450</property>
+    <property name="default_height">300</property>
+    <property name="resizable">False</property>
+    <property name="destroy_with_parent">True</property>
+    <signal name="delete_event" handler="on_windowAnnulationVol_delete_event" last_modification_time="Wed, 02 Dec 2026 12:00:00 GMT" />
+    <child>
+      <widget class="GtkFixed" id="fixedVolsAnnulation">
+        <property name="visible">True</property>
+        <property name="width_request">450</property>
+        <property name="height_request">300</property>
+        <child>
+          <widget class="GtkImage" id="imageBannerAnnul">
+            <property name="visible">True</property>
+            <property name="width_request">48</property>
+            <property name="height_request">48</property>
+            <property name="stock">gtk-dialog-warning</property>
+            <property name="icon_size">6</property>
+            <property name="xalign">0.5</property>
+            <property name="yalign">0.5</property>
+            <property name="xpad">0</property>
+            <property name="ypad">0</property>
+          </widget>
+          <packing>
+            <property name="x">15</property>
+            <property name="y">14</property>
+          </packing>
+        </child>
+        <child>
+          <widget class="GtkLabel" id="labelBannerTitreAnnul">
+            <property name="visible">True</property>
+            <property name="width_request">160</property>
+            <property name="height_request">32</property>
+            <property name="label" translatable="yes">&lt;span size="x-large" weight="bold" foreground="#123B5D"&gt;Annuler le vol&lt;/span&gt;</property>
+            <property name="use_markup">True</property>
+            <property name="wrap">False</property>
+            <property name="justify">GTK_JUSTIFY_LEFT</property>
+            <property name="xalign">0</property>
+            <property name="yalign">0.5</property>
+          </widget>
+          <packing>
+            <property name="x">75</property>
+            <property name="y">12</property>
+          </packing>
+        </child>
+        <child>
+          <widget class="GtkLabel" id="labelBannerSousAnnul">
+            <property name="visible">True</property>
+            <property name="width_request">160</property>
+            <property name="height_request">20</property>
+            <property name="label" translatable="yes">&lt;span foreground="#0F8B8D"&gt;Annulation en cascade&lt;/span&gt;</property>
+            <property name="use_markup">True</property>
+            <property name="wrap">False</property>
+            <property name="justify">GTK_JUSTIFY_LEFT</property>
+            <property name="xalign">0</property>
+            <property name="yalign">0.5</property>
+          </widget>
+          <packing>
+            <property name="x">75</property>
+            <property name="y">44</property>
+          </packing>
+        </child>
+        <child>
+          <widget class="GtkHSeparator" id="hseparatorBannerAnnul">
+            <property name="visible">True</property>
+            <property name="width_request">420</property>
+            <property name="height_request">8</property>
+          </widget>
+          <packing>
+            <property name="x">15</property>
+            <property name="y">70</property>
+          </packing>
+        </child>
+        <child>
+          <widget class="GtkLabel" id="labelVAnnulVol">
+            <property name="visible">True</property>
+            <property name="width_request">420</property>
+            <property name="height_request">24</property>
+            <property name="label" translatable="yes">&lt;span weight="bold" foreground="#0F8B8D"&gt;Vol : --&lt;/span&gt;</property>
+            <property name="use_markup">True</property>
+            <property name="wrap">False</property>
+            <property name="justify">GTK_JUSTIFY_LEFT</property>
+            <property name="xalign">0</property>
+            <property name="yalign">0.5</property>
+          </widget>
+          <packing>
+            <property name="x">15</property>
+            <property name="y">84</property>
+          </packing>
+        </child>
+        <child>
+          <widget class="GtkImage" id="imageVEtapeReservations">
+            <property name="visible">True</property>
+            <property name="width_request">24</property>
+            <property name="height_request">24</property>
+            <property name="stock">gtk-delete</property>
+            <property name="icon_size">4</property>
+            <property name="xalign">0.5</property>
+            <property name="yalign">0.5</property>
+            <property name="xpad">0</property>
+            <property name="ypad">0</property>
+          </widget>
+          <packing>
+            <property name="x">25</property>
+            <property name="y">116</property>
+          </packing>
+        </child>
+        <child>
+          <widget class="GtkLabel" id="labelVEtapeReservations">
+            <property name="visible">True</property>
+            <property name="width_request">360</property>
+            <property name="height_request">24</property>
+            <property name="label" translatable="yes">1. Réservations du vol annulées</property>
+            <property name="use_markup">False</property>
+            <property name="wrap">False</property>
+            <property name="justify">GTK_JUSTIFY_LEFT</property>
+            <property name="xalign">0</property>
+            <property name="yalign">0.5</property>
+          </widget>
+          <packing>
+            <property name="x">59</property>
+            <property name="y">116</property>
+          </packing>
+        </child>
+        <child>
+          <widget class="GtkImage" id="imageVEtapeAvion">
+            <property name="visible">True</property>
+            <property name="width_request">24</property>
+            <property name="height_request">24</property>
+            <property name="stock">gtk-go-forward</property>
+            <property name="icon_size">4</property>
+            <property name="xalign">0.5</property>
+            <property name="yalign">0.5</property>
+            <property name="xpad">0</property>
+            <property name="ypad">0</property>
+          </widget>
+          <packing>
+            <property name="x">25</property>
+            <property name="y">150</property>
+          </packing>
+        </child>
+        <child>
+          <widget class="GtkLabel" id="labelVEtapeAvion">
+            <property name="visible">True</property>
+            <property name="width_request">360</property>
+            <property name="height_request">24</property>
+            <property name="label" translatable="yes">2. Avion affecté libéré</property>
+            <property name="use_markup">False</property>
+            <property name="wrap">False</property>
+            <property name="justify">GTK_JUSTIFY_LEFT</property>
+            <property name="xalign">0</property>
+            <property name="yalign">0.5</property>
+          </widget>
+          <packing>
+            <property name="x">59</property>
+            <property name="y">150</property>
+          </packing>
+        </child>
+        <child>
+          <widget class="GtkImage" id="imageVEtapeEquipage">
+            <property name="visible">True</property>
+            <property name="width_request">24</property>
+            <property name="height_request">24</property>
+            <property name="stock">gtk-dnd-multiple</property>
+            <property name="icon_size">4</property>
+            <property name="xalign">0.5</property>
+            <property name="yalign">0.5</property>
+            <property name="xpad">0</property>
+            <property name="ypad">0</property>
+          </widget>
+          <packing>
+            <property name="x">25</property>
+            <property name="y">184</property>
+          </packing>
+        </child>
+        <child>
+          <widget class="GtkLabel" id="labelVEtapeEquipage">
+            <property name="visible">True</property>
+            <property name="width_request">360</property>
+            <property name="height_request">24</property>
+            <property name="label" translatable="yes">3. Membres d'équipage libérés</property>
+            <property name="use_markup">False</property>
+            <property name="wrap">False</property>
+            <property name="justify">GTK_JUSTIFY_LEFT</property>
+            <property name="xalign">0</property>
+            <property name="yalign">0.5</property>
+          </widget>
+          <packing>
+            <property name="x">59</property>
+            <property name="y">184</property>
+          </packing>
+        </child>
+        <child>
+          <widget class="GtkHSeparator" id="hseparatorVAnnul">
+            <property name="visible">True</property>
+            <property name="width_request">420</property>
+            <property name="height_request">8</property>
+          </widget>
+          <packing>
+            <property name="x">15</property>
+            <property name="y">224</property>
+          </packing>
+        </child>
+        <child>
+          <widget class="GtkButton" id="buttonVConfirmerAnnulation">
+            <property name="visible">True</property>
+            <property name="width_request">135</property>
+            <property name="height_request">36</property>
+            <property name="can_focus">True</property>
+            <property name="relief">GTK_RELIEF_NORMAL</property>
+            <property name="focus_on_click">True</property>
+            <signal name="clicked" handler="on_buttonVConfirmerAnnulation_clicked" last_modification_time="Thu, 22 Oct 2026 12:00:00 GMT" />
+            <child>
+              <widget class="GtkAlignment" id="alignmentBtnVConfirmerAnnulation">
+                <property name="visible">True</property>
+                <property name="xalign">0.5</property>
+                <property name="yalign">0.5</property>
+                <property name="xscale">0</property>
+                <property name="yscale">0</property>
+                <property name="top_padding">0</property>
+                <property name="bottom_padding">0</property>
+                <property name="left_padding">0</property>
+                <property name="right_padding">0</property>
+                <child>
+                  <widget class="GtkHBox" id="hboxBtnVConfirmerAnnulation">
+                    <property name="visible">True</property>
+                    <property name="homogeneous">False</property>
+                    <property name="spacing">6</property>
+                    <child>
+                      <widget class="GtkImage" id="imageBtnVConfirmerAnnulation">
+                        <property name="visible">True</property>
+                        <property name="stock">gtk-apply</property>
+                        <property name="icon_size">4</property>
+                        <property name="xalign">0.5</property>
+                        <property name="yalign">0.5</property>
+                        <property name="xpad">0</property>
+                        <property name="ypad">0</property>
+                      </widget>
+                      <packing>
+                        <property name="padding">0</property>
+                        <property name="expand">False</property>
+                        <property name="fill">False</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <widget class="GtkLabel" id="labelBtnVConfirmerAnnulation">
+                        <property name="visible">True</property>
+                        <property name="label" translatable="yes">Confirmer</property>
+                        <property name="use_underline">True</property>
+                        <property name="use_markup">False</property>
+                        <property name="justify">GTK_JUSTIFY_LEFT</property>
+                        <property name="wrap">False</property>
+                        <property name="selectable">False</property>
+                        <property name="xalign">0.5</property>
+                        <property name="yalign">0.5</property>
+                        <property name="xpad">0</property>
+                        <property name="ypad">0</property>
+                      </widget>
+                      <packing>
+                        <property name="padding">0</property>
+                        <property name="expand">False</property>
+                        <property name="fill">False</property>
+                      </packing>
+                    </child>
+                  </widget>
+                </child>
+              </widget>
+            </child>
+          </widget>
+          <packing>
+            <property name="x">85</property>
+            <property name="y">244</property>
+          </packing>
+        </child>
+        <child>
+          <widget class="GtkButton" id="buttonVRetourAnnulation">
+            <property name="visible">True</property>
+            <property name="width_request">135</property>
+            <property name="height_request">36</property>
+            <property name="can_focus">True</property>
+            <property name="relief">GTK_RELIEF_NORMAL</property>
+            <property name="focus_on_click">True</property>
+            <signal name="clicked" handler="on_buttonVRetourAnnulation_clicked" last_modification_time="Thu, 22 Oct 2026 12:00:00 GMT" />
+            <child>
+              <widget class="GtkAlignment" id="alignmentBtnVRetourAnnulation">
+                <property name="visible">True</property>
+                <property name="xalign">0.5</property>
+                <property name="yalign">0.5</property>
+                <property name="xscale">0</property>
+                <property name="yscale">0</property>
+                <property name="top_padding">0</property>
+                <property name="bottom_padding">0</property>
+                <property name="left_padding">0</property>
+                <property name="right_padding">0</property>
+                <child>
+                  <widget class="GtkHBox" id="hboxBtnVRetourAnnulation">
+                    <property name="visible">True</property>
+                    <property name="homogeneous">False</property>
+                    <property name="spacing">6</property>
+                    <child>
+                      <widget class="GtkImage" id="imageBtnVRetourAnnulation">
+                        <property name="visible">True</property>
+                        <property name="stock">gtk-go-back</property>
+                        <property name="icon_size">4</property>
+                        <property name="xalign">0.5</property>
+                        <property name="yalign">0.5</property>
+                        <property name="xpad">0</property>
+                        <property name="ypad">0</property>
+                      </widget>
+                      <packing>
+                        <property name="padding">0</property>
+                        <property name="expand">False</property>
+                        <property name="fill">False</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <widget class="GtkLabel" id="labelBtnVRetourAnnulation">
+                        <property name="visible">True</property>
+                        <property name="label" translatable="yes">Retour</property>
+                        <property name="use_underline">True</property>
+                        <property name="use_markup">False</property>
+                        <property name="justify">GTK_JUSTIFY_LEFT</property>
+                        <property name="wrap">False</property>
+                        <property name="selectable">False</property>
+                        <property name="xalign">0.5</property>
+                        <property name="yalign">0.5</property>
+                        <property name="xpad">0</property>
+                        <property name="ypad">0</property>
+                      </widget>
+                      <packing>
+                        <property name="padding">0</property>
+                        <property name="expand">False</property>
+                        <property name="fill">False</property>
+                      </packing>
+                    </child>
+                  </widget>
+                </child>
+              </widget>
+            </child>
+          </widget>
+          <packing>
+            <property name="x">230</property>
+            <property name="y">244</property>
           </packing>
         </child>
       </widget>

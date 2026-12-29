@@ -1,0 +1,9 @@
+<?xml version="1.0" standalone="no"?> <!--*- mode: xml -*-->
+<!DOCTYPE glade-project SYSTEM "http://glade.gnome.org/glade-project-2.0.dtd">
+
+<glade-project>
+  <name>Carthage</name>
+  <program_name>carthage</program_name>
+  <gnome_support>FALSE</gnome_support>
+  <gettext_support>TRUE</gettext_support>
+</glade-project>
