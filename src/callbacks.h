@@ -1,5 +1,3 @@
-/* callbacks.h : fonctions de traitement des signaux (une par handler de carthage.glade)
-   Entete modifiee comme dans l'atelier : GtkWidget *objet_graphique */
 #include <gtk/gtk.h>
 
 void
@@ -144,6 +142,42 @@ void
 on_padm_tb_disponibles_toggled (GtkWidget *objet_graphique, gpointer user_data);
 
 void
+on_av_places_changed (GtkWidget *objet_graphique, gpointer user_data);
+
+void
+on_av_but1_clicked (GtkWidget *objet_graphique, gpointer user_data);
+
+void
+on_av_but5_clicked (GtkWidget *objet_graphique, gpointer user_data);
+
+void
+on_av_but6_clicked (GtkWidget *objet_graphique, gpointer user_data);
+
+void
+on_av_tv1_row_activated (GtkWidget *objet_graphique, GtkTreePath *path, GtkTreeViewColumn *column, gpointer user_data);
+
+void
+on_av_tv1_cursor_changed (GtkWidget *objet_graphique, gpointer user_data);
+
+void
+on_av_but2_clicked (GtkWidget *objet_graphique, gpointer user_data);
+
+void
+on_av_but3_clicked (GtkWidget *objet_graphique, gpointer user_data);
+
+void
+on_av_but4_clicked (GtkWidget *objet_graphique, gpointer user_data);
+
+void
+on_av_dbut_chercher_clicked (GtkWidget *objet_graphique, gpointer user_data);
+
+void
+on_av_dbut1_clicked (GtkWidget *objet_graphique, gpointer user_data);
+
+void
+on_av_mbut1_clicked (GtkWidget *objet_graphique, gpointer user_data);
+
+void
 on_window_espace_passager_deconnexion_clicked (GtkWidget *objet_graphique, gpointer user_data);
 
 void
@@ -198,6 +232,15 @@ void
 on_btn_login_connexion_clicked (GtkWidget *objet_graphique, gpointer user_data);
 
 void
+on_avmod_btn_charger_clicked (GtkWidget *objet_graphique, gpointer user_data);
+
+void
+on_avmod_btn_annuler_clicked (GtkWidget *objet_graphique, gpointer user_data);
+
+void
+on_avmod_btn_valider_clicked (GtkWidget *objet_graphique, gpointer user_data);
+
+void
 on_pform_calendar_embauche_day_selected (GtkWidget *objet_graphique, gpointer user_data);
 
 void
@@ -244,6 +287,9 @@ on_btn_pers_demande_modification_clicked (GtkWidget *objet_graphique, gpointer u
 
 void
 on_btn_pers_confirmer_vol_clicked (GtkWidget *objet_graphique, gpointer user_data);
+
+void
+on_btn_pers_tous_vols_clicked (GtkWidget *objet_graphique, gpointer user_data);
 
 void
 on_avc_btn_rechercher_clicked (GtkWidget *objet_graphique, gpointer user_data);

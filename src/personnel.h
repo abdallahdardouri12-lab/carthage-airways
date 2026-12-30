@@ -62,4 +62,7 @@ void temps_de_vol_personnel(char *fichier, char *id_personnel, DatePersonnel auj
 void statistiques_personnel(char *fichier, int *total, int *pilotes,
                             int *copilotes, int *cabine, int *disponibles);
 
+int deja_affecte_vol(char *fichier, char *id_personnel, char *numero_vol);
+int places_poste_vol(char *fonction);
+int nombre_affectes_vol(char *fichier_affectations, char *fichier_personnel, char *numero_vol, char *fonction);
 #endif

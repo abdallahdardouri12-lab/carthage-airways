@@ -51,5 +51,8 @@ void  remplir_espace_passager(GtkWidget *fenetre);
 void  remplir_espace_personnel(GtkWidget *fenetre);
 void  personnel_afficher_admin(GtkWidget *w);
 void  personnel_afficher_espace(GtkWidget *w);
+void  avions_afficher_admin(GtkWidget *w);
+void  initialiser_admin(GtkWidget *fenetre);
+void  initialiser_passager(GtkWidget *fenetre, char *id_passager);
 
 #endif

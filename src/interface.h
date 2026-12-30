@@ -5,6 +5,7 @@
 GtkWidget* create_window_admin (void);
 GtkWidget* create_window_espace_passager (void);
 GtkWidget* create_login_window (void);
+GtkWidget* create_av_win_modifier (void);
 GtkWidget* create_win_form_personnel (void);
 GtkWidget* create_win_pers_espace (void);
 GtkWidget* create_dlg_pers_licences (void);

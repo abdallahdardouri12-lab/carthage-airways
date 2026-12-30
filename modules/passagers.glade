@@ -8,7 +8,7 @@
     <property name="window_position">GTK_WIN_POS_CENTER</property>
     <property name="modal">False</property>
     <property name="default_width">1000</property>
-    <property name="default_height">650</property>
+    <property name="default_height">760</property>
     <property name="resizable">True</property>
     <property name="destroy_with_parent">False</property>
     <property name="decorated">True</property>
@@ -19,45 +19,7 @@
     <property name="focus_on_map">True</property>
     <property name="urgency_hint">False</property>
     <signal handler="on_WWwindowAdminPassagers_destroy" last_modification_time="Thu, 22 Oct 2026 20:00:00 GMT" name="destroy" />
-    <child>
-      <widget class="GtkVBox" id="WWvboxGestionPassagers">
-        <property name="border_width">8</property>
-        <property name="visible">True</property>
-        <property name="homogeneous">False</property>
-        <property name="spacing">8</property>
-        <child>
-          <widget class="GtkTable" id="WWtableFormulaire">
-            <property name="visible">True</property>
-            <property name="n_rows">4</property>
-            <property name="n_columns">6</property>
-            <property name="homogeneous">False</property>
-            <property name="row_spacing">6</property>
-            <property name="column_spacing">8</property>
-            <child>
-              <widget class="GtkLabel" id="WWlabelTitre">
-                <property name="visible">True</property>
-                <property name="label" translatable="yes">Informations du passager</property>
-                <property name="use_underline">False</property>
-                <property name="use_markup">False</property>
-                <property name="justify">GTK_JUSTIFY_LEFT</property>
-                <property name="wrap">False</property>
-                <property name="selectable">False</property>
-                <property name="xalign">0.0</property>
-                <property name="yalign">0.5</property>
-                <property name="xpad">0</property>
-                <property name="ypad">0</property>
-              </widget>
-              <packing>
-                <property name="left_attach">0</property>
-                <property name="right_attach">6</property>
-                <property name="top_attach">0</property>
-                <property name="bottom_attach">1</property>
-                <property name="x_options">fill</property>
-                <property name="y_options" />
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkLabel" id="WWlabelCIN">
+    <child><widget class="GtkVBox" id="WWvboxGestionPassagers"><property name="visible">True</property><property name="homogeneous">False</property><property name="spacing">8</property><property name="border_width">10</property><child><widget class="GtkHBox" id="WWadm_entete"><property name="visible">True</property><property name="homogeneous">False</property><property name="spacing">12</property><child><widget class="GtkImage" id="WWadm_logo"><property name="visible">True</property><property name="stock">gtk-orientation-portrait</property><property name="icon_size">6</property><property name="xalign">0.5</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child><child><widget class="GtkVBox" id="WWadm_titres"><property name="visible">True</property><property name="homogeneous">False</property><property name="spacing">2</property><child><widget class="GtkLabel" id="WWadm_titre"><property name="visible">True</property><property name="label" translatable="yes">&lt;span size="x-large" weight="bold" foreground="#1F4E79"&gt;Gestion des passagers&lt;/span&gt;</property><property name="use_underline">False</property><property name="use_markup">True</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child><child><widget class="GtkLabel" id="WWadm_sous_titre"><property name="visible">True</property><property name="label" translatable="yes">&lt;span foreground="#C0504D"&gt;Gestion des passagers • Carthage Airways&lt;/span&gt;</property><property name="use_underline">False</property><property name="use_markup">True</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child></widget><packing><property name="padding">0</property><property name="expand">True</property><property name="fill">True</property></packing></child><child><widget class="GtkLabel" id="WWadm_droite"><property name="visible">True</property><property name="label" translatable="yes">Ajout, recherche et fidélité</property><property name="use_underline">False</property><property name="use_markup">False</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child><child><widget class="GtkHSeparator" id="WWadm_sep"><property name="visible">True</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child><child><widget class="GtkFrame" id="WWframeFormulaire"><property name="visible">True</property><property name="label_xalign">0</property><property name="label_yalign">0.5</property><property name="shadow_type">GTK_SHADOW_ETCHED_IN</property><child><widget class="GtkTable" id="WWtableFormulaire"><property name="visible">True</property><property name="n_rows">5</property><property name="n_columns">4</property><property name="homogeneous">False</property><property name="row_spacing">6</property><property name="column_spacing">10</property><property name="border_width">6</property><child><widget class="GtkLabel" id="WWlabelCIN">
                 <property name="visible">True</property>
                 <property name="label" translatable="yes">CIN :</property>
                 <property name="use_underline">False</property>
@@ -65,22 +27,12 @@
                 <property name="justify">GTK_JUSTIFY_LEFT</property>
                 <property name="wrap">False</property>
                 <property name="selectable">False</property>
-                <property name="xalign">1.0</property>
+                <property name="xalign">0</property>
                 <property name="yalign">0.5</property>
                 <property name="xpad">0</property>
                 <property name="ypad">0</property>
               </widget>
-              <packing>
-                <property name="left_attach">0</property>
-                <property name="right_attach">1</property>
-                <property name="top_attach">1</property>
-                <property name="bottom_attach">2</property>
-                <property name="x_options">fill</property>
-                <property name="y_options" />
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkEntry" id="WWtextCIN">
+              <packing><property name="left_attach">0</property><property name="right_attach">1</property><property name="top_attach">0</property><property name="bottom_attach">1</property><property name="x_options">fill</property><property name="y_options" /></packing></child><child><widget class="GtkEntry" id="WWtextCIN">
                 <property name="visible">True</property>
                 <property name="can_focus">True</property>
                 <property name="editable">True</property>
@@ -90,17 +42,7 @@
                 <property name="has_frame">True</property>
                 <property name="activates_default">False</property>
               </widget>
-              <packing>
-                <property name="left_attach">1</property>
-                <property name="right_attach">2</property>
-                <property name="top_attach">1</property>
-                <property name="bottom_attach">2</property>
-                <property name="x_options">expand|fill</property>
-                <property name="y_options" />
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkLabel" id="WWlabelNom">
+              <packing><property name="left_attach">1</property><property name="right_attach">2</property><property name="top_attach">0</property><property name="bottom_attach">1</property><property name="x_options">expand|fill</property><property name="y_options" /></packing></child><child><widget class="GtkLabel" id="WWlabelNom">
                 <property name="visible">True</property>
                 <property name="label" translatable="yes">Nom :</property>
                 <property name="use_underline">False</property>
@@ -108,22 +50,12 @@
                 <property name="justify">GTK_JUSTIFY_LEFT</property>
                 <property name="wrap">False</property>
                 <property name="selectable">False</property>
-                <property name="xalign">1.0</property>
+                <property name="xalign">0</property>
                 <property name="yalign">0.5</property>
                 <property name="xpad">0</property>
                 <property name="ypad">0</property>
               </widget>
-              <packing>
-                <property name="left_attach">2</property>
-                <property name="right_attach">3</property>
-                <property name="top_attach">1</property>
-                <property name="bottom_attach">2</property>
-                <property name="x_options">fill</property>
-                <property name="y_options" />
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkEntry" id="WWtextNom">
+              <packing><property name="left_attach">2</property><property name="right_attach">3</property><property name="top_attach">0</property><property name="bottom_attach">1</property><property name="x_options">fill</property><property name="y_options" /></packing></child><child><widget class="GtkEntry" id="WWtextNom">
                 <property name="visible">True</property>
                 <property name="can_focus">True</property>
                 <property name="editable">True</property>
@@ -133,17 +65,7 @@
                 <property name="has_frame">True</property>
                 <property name="activates_default">False</property>
               </widget>
-              <packing>
-                <property name="left_attach">3</property>
-                <property name="right_attach">4</property>
-                <property name="top_attach">1</property>
-                <property name="bottom_attach">2</property>
-                <property name="x_options">expand|fill</property>
-                <property name="y_options" />
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkLabel" id="WWlabelPrenom">
+              <packing><property name="left_attach">3</property><property name="right_attach">4</property><property name="top_attach">0</property><property name="bottom_attach">1</property><property name="x_options">expand|fill</property><property name="y_options" /></packing></child><child><widget class="GtkLabel" id="WWlabelPrenom">
                 <property name="visible">True</property>
                 <property name="label" translatable="yes">Prénom :</property>
                 <property name="use_underline">False</property>
@@ -151,22 +73,12 @@
                 <property name="justify">GTK_JUSTIFY_LEFT</property>
                 <property name="wrap">False</property>
                 <property name="selectable">False</property>
-                <property name="xalign">1.0</property>
+                <property name="xalign">0</property>
                 <property name="yalign">0.5</property>
                 <property name="xpad">0</property>
                 <property name="ypad">0</property>
               </widget>
-              <packing>
-                <property name="left_attach">4</property>
-                <property name="right_attach">5</property>
-                <property name="top_attach">1</property>
-                <property name="bottom_attach">2</property>
-                <property name="x_options">fill</property>
-                <property name="y_options" />
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkEntry" id="WWtextPrenom">
+              <packing><property name="left_attach">0</property><property name="right_attach">1</property><property name="top_attach">1</property><property name="bottom_attach">2</property><property name="x_options">fill</property><property name="y_options" /></packing></child><child><widget class="GtkEntry" id="WWtextPrenom">
                 <property name="visible">True</property>
                 <property name="can_focus">True</property>
                 <property name="editable">True</property>
@@ -176,17 +88,7 @@
                 <property name="has_frame">True</property>
                 <property name="activates_default">False</property>
               </widget>
-              <packing>
-                <property name="left_attach">5</property>
-                <property name="right_attach">6</property>
-                <property name="top_attach">1</property>
-                <property name="bottom_attach">2</property>
-                <property name="x_options">expand|fill</property>
-                <property name="y_options" />
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkLabel" id="WWlabelNaissance">
+              <packing><property name="left_attach">1</property><property name="right_attach">2</property><property name="top_attach">1</property><property name="bottom_attach">2</property><property name="x_options">expand|fill</property><property name="y_options" /></packing></child><child><widget class="GtkLabel" id="WWlabelNaissance">
                 <property name="visible">True</property>
                 <property name="label" translatable="yes">Naissance :</property>
                 <property name="use_underline">False</property>
@@ -194,22 +96,12 @@
                 <property name="justify">GTK_JUSTIFY_LEFT</property>
                 <property name="wrap">False</property>
                 <property name="selectable">False</property>
-                <property name="xalign">1.0</property>
+                <property name="xalign">0</property>
                 <property name="yalign">0.5</property>
                 <property name="xpad">0</property>
                 <property name="ypad">0</property>
               </widget>
-              <packing>
-                <property name="left_attach">0</property>
-                <property name="right_attach">1</property>
-                <property name="top_attach">2</property>
-                <property name="bottom_attach">3</property>
-                <property name="x_options">fill</property>
-                <property name="y_options" />
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkHBox" id="WWhboxNaissance">
+              <packing><property name="left_attach">2</property><property name="right_attach">3</property><property name="top_attach">1</property><property name="bottom_attach">2</property><property name="x_options">fill</property><property name="y_options" /></packing></child><child><widget class="GtkHBox" id="WWhboxNaissance">
                 <property name="visible">True</property>
                 <property name="homogeneous">False</property>
                 <property name="spacing">4</property>
@@ -219,7 +111,7 @@
                     <property name="can_focus">True</property>
                     <property name="climb_rate">1</property>
                     <property name="digits">0</property>
-                    <property name="numeric">False</property>
+                    <property name="numeric">True</property>
                     <property name="update_policy">GTK_UPDATE_ALWAYS</property>
                     <property name="snap_to_ticks">False</property>
                     <property name="wrap">False</property>
@@ -237,11 +129,11 @@
                     <property name="can_focus">True</property>
                     <property name="climb_rate">1</property>
                     <property name="digits">0</property>
-                    <property name="numeric">False</property>
+                    <property name="numeric">True</property>
                     <property name="update_policy">GTK_UPDATE_ALWAYS</property>
                     <property name="snap_to_ticks">False</property>
                     <property name="wrap">False</property>
-                    <property name="adjustment">1 1 12 1 3 0</property>
+                    <property name="adjustment">1 1 12 1 10 0</property>
                   </widget>
                   <packing>
                     <property name="padding">0</property>
@@ -255,7 +147,7 @@
                     <property name="can_focus">True</property>
                     <property name="climb_rate">1</property>
                     <property name="digits">0</property>
-                    <property name="numeric">False</property>
+                    <property name="numeric">True</property>
                     <property name="update_policy">GTK_UPDATE_ALWAYS</property>
                     <property name="snap_to_ticks">False</property>
                     <property name="wrap">False</property>
@@ -268,17 +160,7 @@
                   </packing>
                 </child>
               </widget>
-              <packing>
-                <property name="left_attach">1</property>
-                <property name="right_attach">2</property>
-                <property name="top_attach">2</property>
-                <property name="bottom_attach">3</property>
-                <property name="x_options">expand|fill</property>
-                <property name="y_options" />
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkLabel" id="WWlabelSexe">
+              <packing><property name="left_attach">3</property><property name="right_attach">4</property><property name="top_attach">1</property><property name="bottom_attach">2</property><property name="x_options">fill</property><property name="y_options" /></packing></child><child><widget class="GtkLabel" id="WWlabelSexe">
                 <property name="visible">True</property>
                 <property name="label" translatable="yes">Sexe :</property>
                 <property name="use_underline">False</property>
@@ -286,22 +168,12 @@
                 <property name="justify">GTK_JUSTIFY_LEFT</property>
                 <property name="wrap">False</property>
                 <property name="selectable">False</property>
-                <property name="xalign">1.0</property>
+                <property name="xalign">0</property>
                 <property name="yalign">0.5</property>
                 <property name="xpad">0</property>
                 <property name="ypad">0</property>
               </widget>
-              <packing>
-                <property name="left_attach">2</property>
-                <property name="right_attach">3</property>
-                <property name="top_attach">2</property>
-                <property name="bottom_attach">3</property>
-                <property name="x_options">fill</property>
-                <property name="y_options" />
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkHBox" id="WWhboxSexe">
+              <packing><property name="left_attach">0</property><property name="right_attach">1</property><property name="top_attach">2</property><property name="bottom_attach">3</property><property name="x_options">fill</property><property name="y_options" /></packing></child><child><widget class="GtkHBox" id="WWhboxSexe">
                 <property name="visible">True</property>
                 <property name="homogeneous">False</property>
                 <property name="spacing">10</property>
@@ -343,17 +215,7 @@
                   </packing>
                 </child>
               </widget>
-              <packing>
-                <property name="left_attach">3</property>
-                <property name="right_attach">4</property>
-                <property name="top_attach">2</property>
-                <property name="bottom_attach">3</property>
-                <property name="x_options">expand|fill</property>
-                <property name="y_options" />
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkLabel" id="WWlabelVille">
+              <packing><property name="left_attach">1</property><property name="right_attach">2</property><property name="top_attach">2</property><property name="bottom_attach">3</property><property name="x_options">fill</property><property name="y_options" /></packing></child><child><widget class="GtkLabel" id="WWlabelVille">
                 <property name="visible">True</property>
                 <property name="label" translatable="yes">Ville :</property>
                 <property name="use_underline">False</property>
@@ -361,22 +223,12 @@
                 <property name="justify">GTK_JUSTIFY_LEFT</property>
                 <property name="wrap">False</property>
                 <property name="selectable">False</property>
-                <property name="xalign">1.0</property>
+                <property name="xalign">0</property>
                 <property name="yalign">0.5</property>
                 <property name="xpad">0</property>
                 <property name="ypad">0</property>
               </widget>
-              <packing>
-                <property name="left_attach">4</property>
-                <property name="right_attach">5</property>
-                <property name="top_attach">2</property>
-                <property name="bottom_attach">3</property>
-                <property name="x_options">fill</property>
-                <property name="y_options" />
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkComboBox" id="WWcomboVille">
+              <packing><property name="left_attach">2</property><property name="right_attach">3</property><property name="top_attach">2</property><property name="bottom_attach">3</property><property name="x_options">fill</property><property name="y_options" /></packing></child><child><widget class="GtkComboBox" id="WWcomboVille">
                 <property name="visible">True</property>
                 <property name="items" translatable="yes">Tunis
 Sfax
@@ -388,17 +240,7 @@ Autre</property>
                 <property name="add_tearoffs">False</property>
                 <property name="focus_on_click">True</property>
               </widget>
-              <packing>
-                <property name="left_attach">5</property>
-                <property name="right_attach">6</property>
-                <property name="top_attach">2</property>
-                <property name="bottom_attach">3</property>
-                <property name="x_options">expand|fill</property>
-                <property name="y_options" />
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkLabel" id="WWlabelEmail">
+              <packing><property name="left_attach">3</property><property name="right_attach">4</property><property name="top_attach">2</property><property name="bottom_attach">3</property><property name="x_options">expand|fill</property><property name="y_options" /></packing></child><child><widget class="GtkLabel" id="WWlabelEmail">
                 <property name="visible">True</property>
                 <property name="label" translatable="yes">Email :</property>
                 <property name="use_underline">False</property>
@@ -406,22 +248,12 @@ Autre</property>
                 <property name="justify">GTK_JUSTIFY_LEFT</property>
                 <property name="wrap">False</property>
                 <property name="selectable">False</property>
-                <property name="xalign">1.0</property>
+                <property name="xalign">0</property>
                 <property name="yalign">0.5</property>
                 <property name="xpad">0</property>
                 <property name="ypad">0</property>
               </widget>
-              <packing>
-                <property name="left_attach">0</property>
-                <property name="right_attach">1</property>
-                <property name="top_attach">3</property>
-                <property name="bottom_attach">4</property>
-                <property name="x_options">fill</property>
-                <property name="y_options" />
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkEntry" id="WWtextEmail">
+              <packing><property name="left_attach">0</property><property name="right_attach">1</property><property name="top_attach">3</property><property name="bottom_attach">4</property><property name="x_options">fill</property><property name="y_options" /></packing></child><child><widget class="GtkEntry" id="WWtextEmail">
                 <property name="visible">True</property>
                 <property name="can_focus">True</property>
                 <property name="editable">True</property>
@@ -431,17 +263,7 @@ Autre</property>
                 <property name="has_frame">True</property>
                 <property name="activates_default">False</property>
               </widget>
-              <packing>
-                <property name="left_attach">1</property>
-                <property name="right_attach">2</property>
-                <property name="top_attach">3</property>
-                <property name="bottom_attach">4</property>
-                <property name="x_options">expand|fill</property>
-                <property name="y_options" />
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkLabel" id="WWlabelTelephone">
+              <packing><property name="left_attach">1</property><property name="right_attach">2</property><property name="top_attach">3</property><property name="bottom_attach">4</property><property name="x_options">expand|fill</property><property name="y_options" /></packing></child><child><widget class="GtkLabel" id="WWlabelTelephone">
                 <property name="visible">True</property>
                 <property name="label" translatable="yes">Téléphone :</property>
                 <property name="use_underline">False</property>
@@ -449,22 +271,12 @@ Autre</property>
                 <property name="justify">GTK_JUSTIFY_LEFT</property>
                 <property name="wrap">False</property>
                 <property name="selectable">False</property>
-                <property name="xalign">1.0</property>
+                <property name="xalign">0</property>
                 <property name="yalign">0.5</property>
                 <property name="xpad">0</property>
                 <property name="ypad">0</property>
               </widget>
-              <packing>
-                <property name="left_attach">2</property>
-                <property name="right_attach">3</property>
-                <property name="top_attach">3</property>
-                <property name="bottom_attach">4</property>
-                <property name="x_options">fill</property>
-                <property name="y_options" />
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkEntry" id="WWtextTelephone">
+              <packing><property name="left_attach">2</property><property name="right_attach">3</property><property name="top_attach">3</property><property name="bottom_attach">4</property><property name="x_options">fill</property><property name="y_options" /></packing></child><child><widget class="GtkEntry" id="WWtextTelephone">
                 <property name="visible">True</property>
                 <property name="can_focus">True</property>
                 <property name="editable">True</property>
@@ -474,17 +286,7 @@ Autre</property>
                 <property name="has_frame">True</property>
                 <property name="activates_default">False</property>
               </widget>
-              <packing>
-                <property name="left_attach">3</property>
-                <property name="right_attach">4</property>
-                <property name="top_attach">3</property>
-                <property name="bottom_attach">4</property>
-                <property name="x_options">expand|fill</property>
-                <property name="y_options" />
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkLabel" id="WWlabelOptions">
+              <packing><property name="left_attach">3</property><property name="right_attach">4</property><property name="top_attach">3</property><property name="bottom_attach">4</property><property name="x_options">expand|fill</property><property name="y_options" /></packing></child><child><widget class="GtkLabel" id="WWlabelOptions">
                 <property name="visible">True</property>
                 <property name="label" translatable="yes">Préférences :</property>
                 <property name="use_underline">False</property>
@@ -492,22 +294,12 @@ Autre</property>
                 <property name="justify">GTK_JUSTIFY_LEFT</property>
                 <property name="wrap">False</property>
                 <property name="selectable">False</property>
-                <property name="xalign">1.0</property>
+                <property name="xalign">0</property>
                 <property name="yalign">0.5</property>
                 <property name="xpad">0</property>
                 <property name="ypad">0</property>
               </widget>
-              <packing>
-                <property name="left_attach">4</property>
-                <property name="right_attach">5</property>
-                <property name="top_attach">3</property>
-                <property name="bottom_attach">4</property>
-                <property name="x_options">fill</property>
-                <property name="y_options" />
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkHBox" id="WWhboxOptions">
+              <packing><property name="left_attach">0</property><property name="right_attach">1</property><property name="top_attach">4</property><property name="bottom_attach">5</property><property name="x_options">fill</property><property name="y_options" /></packing></child><child><widget class="GtkHBox" id="WWhboxOptions">
                 <property name="visible">True</property>
                 <property name="homogeneous">False</property>
                 <property name="spacing">10</property>
@@ -548,29 +340,20 @@ Autre</property>
                   </packing>
                 </child>
               </widget>
-              <packing>
-                <property name="left_attach">5</property>
-                <property name="right_attach">6</property>
-                <property name="top_attach">3</property>
-                <property name="bottom_attach">4</property>
-                <property name="x_options">expand|fill</property>
-                <property name="y_options" />
-              </packing>
-            </child>
-          </widget>
-          <packing>
-            <property name="padding">0</property>
-            <property name="expand">False</property>
-            <property name="fill">True</property>
-          </packing>
-        </child>
-        <child>
-          <widget class="GtkHBox" id="WWhboxRecherche">
-            <property name="visible">True</property>
-            <property name="homogeneous">False</property>
-            <property name="spacing">8</property>
-            <child>
-              <widget class="GtkEntry" id="WWtextRecherche">
+              <packing><property name="left_attach">1</property><property name="right_attach">4</property><property name="top_attach">4</property><property name="bottom_attach">5</property><property name="x_options">fill</property><property name="y_options" /></packing></child></widget></child><child><widget class="GtkLabel" id="WWlabelTitre">
+                <property name="visible">True</property>
+                <property name="label" translatable="yes">&lt;b&gt;&lt;span foreground="#1F4E79"&gt;Informations du passager&lt;/span&gt;&lt;/b&gt;</property>
+                <property name="use_underline">False</property>
+                <property name="use_markup">True</property>
+                <property name="justify">GTK_JUSTIFY_LEFT</property>
+                <property name="wrap">False</property>
+                <property name="selectable">False</property>
+                <property name="xalign">0.0</property>
+                <property name="yalign">0.5</property>
+                <property name="xpad">0</property>
+                <property name="ypad">0</property>
+              </widget>
+              <packing><property name="type">label_item</property></packing></child></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child><child><widget class="GtkFrame" id="WWframeRecherche"><property name="visible">True</property><property name="label_xalign">0</property><property name="label_yalign">0.5</property><property name="shadow_type">GTK_SHADOW_ETCHED_IN</property><child><widget class="GtkTable" id="WWtableRecherche"><property name="visible">True</property><property name="n_rows">2</property><property name="n_columns">6</property><property name="homogeneous">False</property><property name="row_spacing">6</property><property name="column_spacing">10</property><property name="border_width">6</property><child><widget class="GtkLabel" id="WWlabelRecherche"><property name="visible">True</property><property name="label" translatable="yes">Recherche</property><property name="use_underline">False</property><property name="use_markup">False</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="left_attach">0</property><property name="right_attach">1</property><property name="top_attach">0</property><property name="bottom_attach">1</property><property name="x_options">fill</property><property name="y_options" /></packing></child><child><widget class="GtkEntry" id="WWtextRecherche">
                 <property name="visible">True</property>
                 <property name="can_focus">True</property>
                 <property name="editable">True</property>
@@ -580,30 +363,7 @@ Autre</property>
                 <property name="has_frame">True</property>
                 <property name="activates_default">False</property>
               </widget>
-              <packing>
-                <property name="padding">0</property>
-                <property name="expand">True</property>
-                <property name="fill">True</property>
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkButton" id="WWboutonRechercher">
-                <property name="visible">True</property>
-                <property name="can_focus">True</property>
-                <property name="label" translatable="yes">Rechercher</property>
-                <property name="use_underline">True</property>
-                <property name="relief">GTK_RELIEF_NORMAL</property>
-                <property name="focus_on_click">True</property>
-                <signal handler="on_WWboutonRechercher_clicked" last_modification_time="Thu, 22 Oct 2026 20:00:00 GMT" name="clicked" />
-              </widget>
-              <packing>
-                <property name="padding">0</property>
-                <property name="expand">False</property>
-                <property name="fill">False</property>
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkLabel" id="WWlabelNiveauFiltre">
+              <packing><property name="left_attach">1</property><property name="right_attach">5</property><property name="top_attach">0</property><property name="bottom_attach">1</property><property name="x_options">expand|fill</property><property name="y_options" /></packing></child><child><widget class="GtkButton" id="WWboutonRechercher"><property name="visible">True</property><property name="can_focus">True</property><property name="relief">GTK_RELIEF_NORMAL</property><property name="focus_on_click">True</property><signal name="clicked" handler="on_WWboutonRechercher_clicked" last_modification_time="Wed, 30 Dec 2026 09:00:00 GMT" /><child><widget class="GtkAlignment" id="WWboutonRechercher_al"><property name="visible">True</property><property name="xalign">0.5</property><property name="yalign">0.5</property><property name="xscale">0</property><property name="yscale">0</property><property name="top_padding">0</property><property name="bottom_padding">0</property><property name="left_padding">0</property><property name="right_padding">0</property><child><widget class="GtkHBox" id="WWboutonRechercher_hb"><property name="visible">True</property><property name="homogeneous">False</property><property name="spacing">4</property><child><widget class="GtkImage" id="WWboutonRechercher_img"><property name="visible">True</property><property name="stock">gtk-find</property><property name="icon_size">4</property><property name="xalign">0.5</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child><child><widget class="GtkLabel" id="WWboutonRechercher_lab"><property name="visible">True</property><property name="label" translatable="yes">Rechercher</property><property name="use_underline">False</property><property name="use_markup">False</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child></widget></child></widget></child></widget><packing><property name="left_attach">5</property><property name="right_attach">6</property><property name="top_attach">0</property><property name="bottom_attach">1</property><property name="x_options">fill</property><property name="y_options" /></packing></child><child><widget class="GtkLabel" id="WWlabelNiveauFiltre">
                 <property name="visible">True</property>
                 <property name="label" translatable="yes">Niveau de fidélité :</property>
                 <property name="use_underline">False</property>
@@ -611,19 +371,12 @@ Autre</property>
                 <property name="justify">GTK_JUSTIFY_LEFT</property>
                 <property name="wrap">False</property>
                 <property name="selectable">False</property>
-                <property name="xalign">0.5</property>
+                <property name="xalign">0</property>
                 <property name="yalign">0.5</property>
                 <property name="xpad">0</property>
                 <property name="ypad">0</property>
               </widget>
-              <packing>
-                <property name="padding">0</property>
-                <property name="expand">False</property>
-                <property name="fill">False</property>
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkComboBox" id="WWcomboNiveau">
+              <packing><property name="left_attach">0</property><property name="right_attach">1</property><property name="top_attach">1</property><property name="bottom_attach">2</property><property name="x_options">fill</property><property name="y_options" /></packing></child><child><widget class="GtkComboBox" id="WWcomboNiveau">
                 <property name="visible">True</property>
                 <property name="items" translatable="yes">Tous
 Standard
@@ -633,14 +386,7 @@ Platinum</property>
                 <property name="add_tearoffs">False</property>
                 <property name="focus_on_click">True</property>
               </widget>
-              <packing>
-                <property name="padding">0</property>
-                <property name="expand">False</property>
-                <property name="fill">False</property>
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkRadioButton" id="WWradioTriCroissant">
+              <packing><property name="left_attach">1</property><property name="right_attach">2</property><property name="top_attach">1</property><property name="bottom_attach">2</property><property name="x_options">expand|fill</property><property name="y_options" /></packing></child><child><widget class="GtkLabel" id="WWlabelTri"><property name="visible">True</property><property name="label" translatable="yes">Tri :</property><property name="use_underline">False</property><property name="use_markup">False</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="left_attach">2</property><property name="right_attach">3</property><property name="top_attach">1</property><property name="bottom_attach">2</property><property name="x_options">fill</property><property name="y_options" /></packing></child><child><widget class="GtkHBox" id="WWhboxTri"><property name="visible">True</property><property name="homogeneous">False</property><property name="spacing">12</property><child><widget class="GtkRadioButton" id="WWradioTriCroissant">
                 <property name="visible">True</property>
                 <property name="can_focus">True</property>
                 <property name="label" translatable="yes">Nom A-Z</property>
@@ -651,14 +397,7 @@ Platinum</property>
                 <property name="inconsistent">False</property>
                 <property name="draw_indicator">True</property>
               </widget>
-              <packing>
-                <property name="padding">0</property>
-                <property name="expand">False</property>
-                <property name="fill">False</property>
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkRadioButton" id="WWradioTriDecroissant">
+              <packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child><child><widget class="GtkRadioButton" id="WWradioTriDecroissant">
                 <property name="visible">True</property>
                 <property name="can_focus">True</property>
                 <property name="label" translatable="yes">Nom Z-A</property>
@@ -670,37 +409,7 @@ Platinum</property>
                 <property name="draw_indicator">True</property>
                 <property name="group">WWradioTriCroissant</property>
               </widget>
-              <packing>
-                <property name="padding">0</property>
-                <property name="expand">False</property>
-                <property name="fill">False</property>
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkButton" id="WWboutonTrier">
-                <property name="visible">True</property>
-                <property name="can_focus">True</property>
-                <property name="label" translatable="yes">Trier</property>
-                <property name="use_underline">True</property>
-                <property name="relief">GTK_RELIEF_NORMAL</property>
-                <property name="focus_on_click">True</property>
-                <signal handler="on_WWboutonTrier_clicked" last_modification_time="Thu, 22 Oct 2026 20:00:00 GMT" name="clicked" />
-              </widget>
-              <packing>
-                <property name="padding">0</property>
-                <property name="expand">False</property>
-                <property name="fill">False</property>
-              </packing>
-            </child>
-          </widget>
-          <packing>
-            <property name="padding">0</property>
-            <property name="expand">False</property>
-            <property name="fill">True</property>
-          </packing>
-        </child>
-        <child>
-          <widget class="GtkScrolledWindow" id="WWscrolledPassagers">
+              <packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child></widget><packing><property name="left_attach">3</property><property name="right_attach">5</property><property name="top_attach">1</property><property name="bottom_attach">2</property><property name="x_options">fill</property><property name="y_options" /></packing></child><child><widget class="GtkButton" id="WWboutonTrier"><property name="visible">True</property><property name="can_focus">True</property><property name="relief">GTK_RELIEF_NORMAL</property><property name="focus_on_click">True</property><signal name="clicked" handler="on_WWboutonTrier_clicked" last_modification_time="Wed, 30 Dec 2026 09:00:00 GMT" /><child><widget class="GtkAlignment" id="WWboutonTrier_al"><property name="visible">True</property><property name="xalign">0.5</property><property name="yalign">0.5</property><property name="xscale">0</property><property name="yscale">0</property><property name="top_padding">0</property><property name="bottom_padding">0</property><property name="left_padding">0</property><property name="right_padding">0</property><child><widget class="GtkHBox" id="WWboutonTrier_hb"><property name="visible">True</property><property name="homogeneous">False</property><property name="spacing">4</property><child><widget class="GtkImage" id="WWboutonTrier_img"><property name="visible">True</property><property name="stock">gtk-sort-ascending</property><property name="icon_size">4</property><property name="xalign">0.5</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child><child><widget class="GtkLabel" id="WWboutonTrier_lab"><property name="visible">True</property><property name="label" translatable="yes">Trier</property><property name="use_underline">False</property><property name="use_markup">False</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child></widget></child></widget></child></widget><packing><property name="left_attach">5</property><property name="right_attach">6</property><property name="top_attach">1</property><property name="bottom_attach">2</property><property name="x_options">fill</property><property name="y_options" /></packing></child></widget></child><child><widget class="GtkLabel" id="WWframeRecherche_titre"><property name="visible">True</property><property name="label" translatable="yes">&lt;b&gt;&lt;span foreground="#1F4E79"&gt;Recherche / Tri&lt;/span&gt;&lt;/b&gt;</property><property name="use_underline">False</property><property name="use_markup">True</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="type">label_item</property></packing></child></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child><child><widget class="GtkFrame" id="WWframeListe"><property name="visible">True</property><property name="label_xalign">0</property><property name="label_yalign">0.5</property><property name="shadow_type">GTK_SHADOW_ETCHED_IN</property><child><widget class="GtkVBox" id="WWvboxListe"><property name="visible">True</property><property name="homogeneous">False</property><property name="spacing">6</property><property name="border_width">6</property><child><widget class="GtkScrolledWindow" id="WWscrolledPassagers">
             <property name="visible">True</property>
             <property name="can_focus">True</property>
             <property name="hscrollbar_policy">GTK_POLICY_AUTOMATIC</property>
@@ -722,71 +431,7 @@ Platinum</property>
               </widget>
             </child>
           </widget>
-          <packing>
-            <property name="padding">0</property>
-            <property name="expand">True</property>
-            <property name="fill">True</property>
-          </packing>
-        </child>
-        <child>
-          <widget class="GtkHButtonBox" id="WWhboxBoutons">
-            <property name="visible">True</property>
-            <property name="spacing">10</property>
-            <property name="layout_style">GTK_BUTTONBOX_SPREAD</property>
-            <child>
-              <widget class="GtkButton" id="WWboutonAjouter">
-                <property name="visible">True</property>
-                <property name="can_focus">True</property>
-                <property name="label" translatable="yes">Ajouter</property>
-                <property name="use_underline">True</property>
-                <property name="relief">GTK_RELIEF_NORMAL</property>
-                <property name="focus_on_click">True</property>
-                <signal handler="on_WWboutonAjouter_clicked" last_modification_time="Thu, 22 Oct 2026 20:00:00 GMT" name="clicked" />
-              </widget>
-            </child>
-            <child>
-              <widget class="GtkButton" id="WWboutonModifier">
-                <property name="visible">True</property>
-                <property name="can_focus">True</property>
-                <property name="label" translatable="yes">Modifier</property>
-                <property name="use_underline">True</property>
-                <property name="relief">GTK_RELIEF_NORMAL</property>
-                <property name="focus_on_click">True</property>
-                <signal handler="on_WWboutonModifier_clicked" last_modification_time="Thu, 22 Oct 2026 20:00:00 GMT" name="clicked" />
-              </widget>
-            </child>
-            <child>
-              <widget class="GtkButton" id="WWboutonSupprimer">
-                <property name="visible">True</property>
-                <property name="can_focus">True</property>
-                <property name="label" translatable="yes">Supprimer</property>
-                <property name="use_underline">True</property>
-                <property name="relief">GTK_RELIEF_NORMAL</property>
-                <property name="focus_on_click">True</property>
-                <signal handler="on_WWboutonSupprimer_clicked" last_modification_time="Thu, 22 Oct 2026 20:00:00 GMT" name="clicked" />
-              </widget>
-            </child>
-            <child>
-              <widget class="GtkButton" id="WWboutonQuitter">
-                <property name="visible">True</property>
-                <property name="can_focus">True</property>
-                <property name="label" translatable="yes">Quitter</property>
-                <property name="use_underline">True</property>
-                <property name="relief">GTK_RELIEF_NORMAL</property>
-                <property name="focus_on_click">True</property>
-                <signal handler="on_WWboutonQuitter_clicked" last_modification_time="Thu, 22 Oct 2026 20:00:00 GMT" name="clicked" />
-              </widget>
-            </child>
-          </widget>
-          <packing>
-            <property name="padding">0</property>
-            <property name="expand">False</property>
-            <property name="fill">True</property>
-          </packing>
-        </child>
-      </widget>
-    </child>
-  </widget>
+          <packing><property name="padding">0</property><property name="expand">True</property><property name="fill">True</property></packing></child><child><widget class="GtkLabel" id="WWlabelNbPassagers"><property name="visible">True</property><property name="label" translatable="yes">0 passager(s) trouvé(s)</property><property name="use_underline">False</property><property name="use_markup">False</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child></widget></child><child><widget class="GtkLabel" id="WWframeListe_titre"><property name="visible">True</property><property name="label" translatable="yes">&lt;b&gt;&lt;span foreground="#1F4E79"&gt;Liste des passagers&lt;/span&gt;&lt;/b&gt;</property><property name="use_underline">False</property><property name="use_markup">True</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="type">label_item</property></packing></child></widget><packing><property name="padding">0</property><property name="expand">True</property><property name="fill">True</property></packing></child><child><widget class="GtkLabel" id="WWlabelMessage"><property name="visible">True</property><property name="label" translatable="yes" /><property name="use_underline">False</property><property name="use_markup">True</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0.5</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child><child><widget class="GtkHBox" id="WWhboxBoutons"><property name="visible">True</property><property name="homogeneous">True</property><property name="spacing">12</property><child><widget class="GtkButton" id="WWboutonAjouter"><property name="visible">True</property><property name="can_focus">True</property><property name="relief">GTK_RELIEF_NORMAL</property><property name="focus_on_click">True</property><signal name="clicked" handler="on_WWboutonAjouter_clicked" last_modification_time="Wed, 30 Dec 2026 09:00:00 GMT" /><child><widget class="GtkAlignment" id="WWboutonAjouter_al"><property name="visible">True</property><property name="xalign">0.5</property><property name="yalign">0.5</property><property name="xscale">0</property><property name="yscale">0</property><property name="top_padding">0</property><property name="bottom_padding">0</property><property name="left_padding">0</property><property name="right_padding">0</property><child><widget class="GtkHBox" id="WWboutonAjouter_hb"><property name="visible">True</property><property name="homogeneous">False</property><property name="spacing">4</property><child><widget class="GtkImage" id="WWboutonAjouter_img"><property name="visible">True</property><property name="stock">gtk-add</property><property name="icon_size">4</property><property name="xalign">0.5</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child><child><widget class="GtkLabel" id="WWboutonAjouter_lab"><property name="visible">True</property><property name="label" translatable="yes">Ajouter</property><property name="use_underline">False</property><property name="use_markup">False</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child></widget></child></widget></child></widget><packing><property name="padding">0</property><property name="expand">True</property><property name="fill">True</property></packing></child><child><widget class="GtkButton" id="WWboutonModifier"><property name="visible">True</property><property name="can_focus">True</property><property name="relief">GTK_RELIEF_NORMAL</property><property name="focus_on_click">True</property><signal name="clicked" handler="on_WWboutonModifier_clicked" last_modification_time="Wed, 30 Dec 2026 09:00:00 GMT" /><child><widget class="GtkAlignment" id="WWboutonModifier_al"><property name="visible">True</property><property name="xalign">0.5</property><property name="yalign">0.5</property><property name="xscale">0</property><property name="yscale">0</property><property name="top_padding">0</property><property name="bottom_padding">0</property><property name="left_padding">0</property><property name="right_padding">0</property><child><widget class="GtkHBox" id="WWboutonModifier_hb"><property name="visible">True</property><property name="homogeneous">False</property><property name="spacing">4</property><child><widget class="GtkImage" id="WWboutonModifier_img"><property name="visible">True</property><property name="stock">gtk-edit</property><property name="icon_size">4</property><property name="xalign">0.5</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child><child><widget class="GtkLabel" id="WWboutonModifier_lab"><property name="visible">True</property><property name="label" translatable="yes">Modifier</property><property name="use_underline">False</property><property name="use_markup">False</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child></widget></child></widget></child></widget><packing><property name="padding">0</property><property name="expand">True</property><property name="fill">True</property></packing></child><child><widget class="GtkButton" id="WWboutonSupprimer"><property name="visible">True</property><property name="can_focus">True</property><property name="relief">GTK_RELIEF_NORMAL</property><property name="focus_on_click">True</property><signal name="clicked" handler="on_WWboutonSupprimer_clicked" last_modification_time="Wed, 30 Dec 2026 09:00:00 GMT" /><child><widget class="GtkAlignment" id="WWboutonSupprimer_al"><property name="visible">True</property><property name="xalign">0.5</property><property name="yalign">0.5</property><property name="xscale">0</property><property name="yscale">0</property><property name="top_padding">0</property><property name="bottom_padding">0</property><property name="left_padding">0</property><property name="right_padding">0</property><child><widget class="GtkHBox" id="WWboutonSupprimer_hb"><property name="visible">True</property><property name="homogeneous">False</property><property name="spacing">4</property><child><widget class="GtkImage" id="WWboutonSupprimer_img"><property name="visible">True</property><property name="stock">gtk-delete</property><property name="icon_size">4</property><property name="xalign">0.5</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child><child><widget class="GtkLabel" id="WWboutonSupprimer_lab"><property name="visible">True</property><property name="label" translatable="yes">Supprimer</property><property name="use_underline">False</property><property name="use_markup">False</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child></widget></child></widget></child></widget><packing><property name="padding">0</property><property name="expand">True</property><property name="fill">True</property></packing></child><child><widget class="GtkButton" id="WWboutonQuitter"><property name="visible">True</property><property name="can_focus">True</property><property name="relief">GTK_RELIEF_NORMAL</property><property name="focus_on_click">True</property><signal name="clicked" handler="on_WWboutonQuitter_clicked" last_modification_time="Wed, 30 Dec 2026 09:00:00 GMT" /><child><widget class="GtkAlignment" id="WWboutonQuitter_al"><property name="visible">True</property><property name="xalign">0.5</property><property name="yalign">0.5</property><property name="xscale">0</property><property name="yscale">0</property><property name="top_padding">0</property><property name="bottom_padding">0</property><property name="left_padding">0</property><property name="right_padding">0</property><child><widget class="GtkHBox" id="WWboutonQuitter_hb"><property name="visible">True</property><property name="homogeneous">False</property><property name="spacing">4</property><child><widget class="GtkImage" id="WWboutonQuitter_img"><property name="visible">True</property><property name="stock">gtk-quit</property><property name="icon_size">4</property><property name="xalign">0.5</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child><child><widget class="GtkLabel" id="WWboutonQuitter_lab"><property name="visible">True</property><property name="label" translatable="yes">Quitter</property><property name="use_underline">False</property><property name="use_markup">False</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child></widget></child></widget></child></widget><packing><property name="padding">0</property><property name="expand">True</property><property name="fill">True</property></packing></child></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child></widget></child></widget>
 
   <widget class="GtkWindow" id="WWwindowEspacePassager">
     <property name="visible">True</property>
@@ -795,7 +440,7 @@ Platinum</property>
     <property name="window_position">GTK_WIN_POS_CENTER</property>
     <property name="modal">False</property>
     <property name="default_width">1000</property>
-    <property name="default_height">420</property>
+    <property name="default_height">760</property>
     <property name="resizable">True</property>
     <property name="destroy_with_parent">False</property>
     <property name="decorated">True</property>
@@ -806,45 +451,7 @@ Platinum</property>
     <property name="focus_on_map">True</property>
     <property name="urgency_hint">False</property>
     <signal handler="on_WWwindowEspacePassager_destroy" last_modification_time="Thu, 22 Oct 2026 20:00:00 GMT" name="destroy" />
-    <child>
-      <widget class="GtkVBox" id="WWvboxEspacePassager">
-        <property name="border_width">8</property>
-        <property name="visible">True</property>
-        <property name="homogeneous">False</property>
-        <property name="spacing">8</property>
-        <child>
-          <widget class="GtkTable" id="WWtableInfos">
-            <property name="visible">True</property>
-            <property name="n_rows">5</property>
-            <property name="n_columns">4</property>
-            <property name="homogeneous">False</property>
-            <property name="row_spacing">6</property>
-            <property name="column_spacing">8</property>
-            <child>
-              <widget class="GtkLabel" id="WWlabelTitreInfos">
-                <property name="visible">True</property>
-                <property name="label" translatable="yes">Mes informations personnelles</property>
-                <property name="use_underline">False</property>
-                <property name="use_markup">False</property>
-                <property name="justify">GTK_JUSTIFY_LEFT</property>
-                <property name="wrap">False</property>
-                <property name="selectable">False</property>
-                <property name="xalign">0.0</property>
-                <property name="yalign">0.5</property>
-                <property name="xpad">0</property>
-                <property name="ypad">0</property>
-              </widget>
-              <packing>
-                <property name="left_attach">0</property>
-                <property name="right_attach">4</property>
-                <property name="top_attach">0</property>
-                <property name="bottom_attach">1</property>
-                <property name="x_options">fill</property>
-                <property name="y_options" />
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkLabel" id="WWlabelCINEsp">
+    <child><widget class="GtkVBox" id="WWvboxEspacePassager"><property name="visible">True</property><property name="homogeneous">False</property><property name="spacing">8</property><property name="border_width">10</property><child><widget class="GtkHBox" id="WWesp_entete"><property name="visible">True</property><property name="homogeneous">False</property><property name="spacing">12</property><child><widget class="GtkImage" id="WWesp_logo"><property name="visible">True</property><property name="stock">gtk-orientation-portrait</property><property name="icon_size">6</property><property name="xalign">0.5</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child><child><widget class="GtkVBox" id="WWesp_titres"><property name="visible">True</property><property name="homogeneous">False</property><property name="spacing">2</property><child><widget class="GtkLabel" id="WWesp_titre"><property name="visible">True</property><property name="label" translatable="yes">&lt;span size="x-large" weight="bold" foreground="#1F4E79"&gt;Mon profil et fidélité&lt;/span&gt;</property><property name="use_underline">False</property><property name="use_markup">True</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child><child><widget class="GtkLabel" id="WWesp_sous_titre"><property name="visible">True</property><property name="label" translatable="yes">&lt;span foreground="#C0504D"&gt;Espace passager • Carthage Airways&lt;/span&gt;</property><property name="use_underline">False</property><property name="use_markup">True</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child></widget><packing><property name="padding">0</property><property name="expand">True</property><property name="fill">True</property></packing></child><child><widget class="GtkLabel" id="WWesp_droite"><property name="visible">True</property><property name="label" translatable="yes">Informations et programme de fidélité</property><property name="use_underline">False</property><property name="use_markup">False</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child><child><widget class="GtkHSeparator" id="WWesp_sep"><property name="visible">True</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child><child><widget class="GtkFrame" id="WWframeInfos"><property name="visible">True</property><property name="label_xalign">0</property><property name="label_yalign">0.5</property><property name="shadow_type">GTK_SHADOW_ETCHED_IN</property><child><widget class="GtkVBox" id="WWvboxInfos"><property name="visible">True</property><property name="homogeneous">False</property><property name="spacing">8</property><property name="border_width">6</property><child><widget class="GtkTable" id="WWtableInfos"><property name="visible">True</property><property name="n_rows">5</property><property name="n_columns">4</property><property name="homogeneous">False</property><property name="row_spacing">6</property><property name="column_spacing">10</property><child><widget class="GtkLabel" id="WWlabelCINEsp">
                 <property name="visible">True</property>
                 <property name="label" translatable="yes">CIN :</property>
                 <property name="use_underline">False</property>
@@ -852,22 +459,12 @@ Platinum</property>
                 <property name="justify">GTK_JUSTIFY_LEFT</property>
                 <property name="wrap">False</property>
                 <property name="selectable">False</property>
-                <property name="xalign">1.0</property>
+                <property name="xalign">0</property>
                 <property name="yalign">0.5</property>
                 <property name="xpad">0</property>
                 <property name="ypad">0</property>
               </widget>
-              <packing>
-                <property name="left_attach">0</property>
-                <property name="right_attach">1</property>
-                <property name="top_attach">1</property>
-                <property name="bottom_attach">2</property>
-                <property name="x_options">fill</property>
-                <property name="y_options" />
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkEntry" id="WWtextCINEsp">
+              <packing><property name="left_attach">0</property><property name="right_attach">1</property><property name="top_attach">0</property><property name="bottom_attach">1</property><property name="x_options">fill</property><property name="y_options" /></packing></child><child><widget class="GtkEntry" id="WWtextCINEsp">
                 <property name="visible">True</property>
                 <property name="can_focus">True</property>
                 <property name="editable">True</property>
@@ -877,17 +474,7 @@ Platinum</property>
                 <property name="has_frame">True</property>
                 <property name="activates_default">False</property>
               </widget>
-              <packing>
-                <property name="left_attach">1</property>
-                <property name="right_attach">2</property>
-                <property name="top_attach">1</property>
-                <property name="bottom_attach">2</property>
-                <property name="x_options">expand|fill</property>
-                <property name="y_options" />
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkLabel" id="WWlabelVilleEsp">
+              <packing><property name="left_attach">1</property><property name="right_attach">2</property><property name="top_attach">0</property><property name="bottom_attach">1</property><property name="x_options">expand|fill</property><property name="y_options" /></packing></child><child><widget class="GtkLabel" id="WWlabelVilleEsp">
                 <property name="visible">True</property>
                 <property name="label" translatable="yes">Ville :</property>
                 <property name="use_underline">False</property>
@@ -895,22 +482,12 @@ Platinum</property>
                 <property name="justify">GTK_JUSTIFY_LEFT</property>
                 <property name="wrap">False</property>
                 <property name="selectable">False</property>
-                <property name="xalign">1.0</property>
+                <property name="xalign">0</property>
                 <property name="yalign">0.5</property>
                 <property name="xpad">0</property>
                 <property name="ypad">0</property>
               </widget>
-              <packing>
-                <property name="left_attach">2</property>
-                <property name="right_attach">3</property>
-                <property name="top_attach">1</property>
-                <property name="bottom_attach">2</property>
-                <property name="x_options">fill</property>
-                <property name="y_options" />
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkComboBox" id="WWcomboVilleEsp">
+              <packing><property name="left_attach">2</property><property name="right_attach">3</property><property name="top_attach">0</property><property name="bottom_attach">1</property><property name="x_options">fill</property><property name="y_options" /></packing></child><child><widget class="GtkComboBox" id="WWcomboVilleEsp">
                 <property name="visible">True</property>
                 <property name="items" translatable="yes">Tunis
 Sfax
@@ -922,17 +499,7 @@ Autre</property>
                 <property name="add_tearoffs">False</property>
                 <property name="focus_on_click">True</property>
               </widget>
-              <packing>
-                <property name="left_attach">3</property>
-                <property name="right_attach">4</property>
-                <property name="top_attach">1</property>
-                <property name="bottom_attach">2</property>
-                <property name="x_options">expand|fill</property>
-                <property name="y_options" />
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkLabel" id="WWlabelNomEsp">
+              <packing><property name="left_attach">3</property><property name="right_attach">4</property><property name="top_attach">0</property><property name="bottom_attach">1</property><property name="x_options">expand|fill</property><property name="y_options" /></packing></child><child><widget class="GtkLabel" id="WWlabelNomEsp">
                 <property name="visible">True</property>
                 <property name="label" translatable="yes">Nom :</property>
                 <property name="use_underline">False</property>
@@ -940,22 +507,12 @@ Autre</property>
                 <property name="justify">GTK_JUSTIFY_LEFT</property>
                 <property name="wrap">False</property>
                 <property name="selectable">False</property>
-                <property name="xalign">1.0</property>
+                <property name="xalign">0</property>
                 <property name="yalign">0.5</property>
                 <property name="xpad">0</property>
                 <property name="ypad">0</property>
               </widget>
-              <packing>
-                <property name="left_attach">0</property>
-                <property name="right_attach">1</property>
-                <property name="top_attach">2</property>
-                <property name="bottom_attach">3</property>
-                <property name="x_options">fill</property>
-                <property name="y_options" />
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkEntry" id="WWtextNomEsp">
+              <packing><property name="left_attach">0</property><property name="right_attach">1</property><property name="top_attach">1</property><property name="bottom_attach">2</property><property name="x_options">fill</property><property name="y_options" /></packing></child><child><widget class="GtkEntry" id="WWtextNomEsp">
                 <property name="visible">True</property>
                 <property name="can_focus">True</property>
                 <property name="editable">True</property>
@@ -965,17 +522,7 @@ Autre</property>
                 <property name="has_frame">True</property>
                 <property name="activates_default">False</property>
               </widget>
-              <packing>
-                <property name="left_attach">1</property>
-                <property name="right_attach">2</property>
-                <property name="top_attach">2</property>
-                <property name="bottom_attach">3</property>
-                <property name="x_options">expand|fill</property>
-                <property name="y_options" />
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkLabel" id="WWlabelPrenomEsp">
+              <packing><property name="left_attach">1</property><property name="right_attach">2</property><property name="top_attach">1</property><property name="bottom_attach">2</property><property name="x_options">expand|fill</property><property name="y_options" /></packing></child><child><widget class="GtkLabel" id="WWlabelPrenomEsp">
                 <property name="visible">True</property>
                 <property name="label" translatable="yes">Prénom :</property>
                 <property name="use_underline">False</property>
@@ -983,22 +530,12 @@ Autre</property>
                 <property name="justify">GTK_JUSTIFY_LEFT</property>
                 <property name="wrap">False</property>
                 <property name="selectable">False</property>
-                <property name="xalign">1.0</property>
+                <property name="xalign">0</property>
                 <property name="yalign">0.5</property>
                 <property name="xpad">0</property>
                 <property name="ypad">0</property>
               </widget>
-              <packing>
-                <property name="left_attach">2</property>
-                <property name="right_attach">3</property>
-                <property name="top_attach">2</property>
-                <property name="bottom_attach">3</property>
-                <property name="x_options">fill</property>
-                <property name="y_options" />
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkEntry" id="WWtextPrenomEsp">
+              <packing><property name="left_attach">2</property><property name="right_attach">3</property><property name="top_attach">1</property><property name="bottom_attach">2</property><property name="x_options">fill</property><property name="y_options" /></packing></child><child><widget class="GtkEntry" id="WWtextPrenomEsp">
                 <property name="visible">True</property>
                 <property name="can_focus">True</property>
                 <property name="editable">True</property>
@@ -1008,17 +545,7 @@ Autre</property>
                 <property name="has_frame">True</property>
                 <property name="activates_default">False</property>
               </widget>
-              <packing>
-                <property name="left_attach">3</property>
-                <property name="right_attach">4</property>
-                <property name="top_attach">2</property>
-                <property name="bottom_attach">3</property>
-                <property name="x_options">expand|fill</property>
-                <property name="y_options" />
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkLabel" id="WWlabelEmailEsp">
+              <packing><property name="left_attach">3</property><property name="right_attach">4</property><property name="top_attach">1</property><property name="bottom_attach">2</property><property name="x_options">expand|fill</property><property name="y_options" /></packing></child><child><widget class="GtkLabel" id="WWlabelEmailEsp">
                 <property name="visible">True</property>
                 <property name="label" translatable="yes">Email :</property>
                 <property name="use_underline">False</property>
@@ -1026,22 +553,12 @@ Autre</property>
                 <property name="justify">GTK_JUSTIFY_LEFT</property>
                 <property name="wrap">False</property>
                 <property name="selectable">False</property>
-                <property name="xalign">1.0</property>
+                <property name="xalign">0</property>
                 <property name="yalign">0.5</property>
                 <property name="xpad">0</property>
                 <property name="ypad">0</property>
               </widget>
-              <packing>
-                <property name="left_attach">0</property>
-                <property name="right_attach">1</property>
-                <property name="top_attach">3</property>
-                <property name="bottom_attach">4</property>
-                <property name="x_options">fill</property>
-                <property name="y_options" />
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkEntry" id="WWtextEmailEsp">
+              <packing><property name="left_attach">0</property><property name="right_attach">1</property><property name="top_attach">2</property><property name="bottom_attach">3</property><property name="x_options">fill</property><property name="y_options" /></packing></child><child><widget class="GtkEntry" id="WWtextEmailEsp">
                 <property name="visible">True</property>
                 <property name="can_focus">True</property>
                 <property name="editable">True</property>
@@ -1051,17 +568,7 @@ Autre</property>
                 <property name="has_frame">True</property>
                 <property name="activates_default">False</property>
               </widget>
-              <packing>
-                <property name="left_attach">1</property>
-                <property name="right_attach">2</property>
-                <property name="top_attach">3</property>
-                <property name="bottom_attach">4</property>
-                <property name="x_options">expand|fill</property>
-                <property name="y_options" />
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkLabel" id="WWlabelTelephoneEsp">
+              <packing><property name="left_attach">1</property><property name="right_attach">2</property><property name="top_attach">2</property><property name="bottom_attach">3</property><property name="x_options">expand|fill</property><property name="y_options" /></packing></child><child><widget class="GtkLabel" id="WWlabelTelephoneEsp">
                 <property name="visible">True</property>
                 <property name="label" translatable="yes">Téléphone :</property>
                 <property name="use_underline">False</property>
@@ -1069,22 +576,12 @@ Autre</property>
                 <property name="justify">GTK_JUSTIFY_LEFT</property>
                 <property name="wrap">False</property>
                 <property name="selectable">False</property>
-                <property name="xalign">1.0</property>
+                <property name="xalign">0</property>
                 <property name="yalign">0.5</property>
                 <property name="xpad">0</property>
                 <property name="ypad">0</property>
               </widget>
-              <packing>
-                <property name="left_attach">2</property>
-                <property name="right_attach">3</property>
-                <property name="top_attach">3</property>
-                <property name="bottom_attach">4</property>
-                <property name="x_options">fill</property>
-                <property name="y_options" />
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkEntry" id="WWtextTelephoneEsp">
+              <packing><property name="left_attach">2</property><property name="right_attach">3</property><property name="top_attach">2</property><property name="bottom_attach">3</property><property name="x_options">fill</property><property name="y_options" /></packing></child><child><widget class="GtkEntry" id="WWtextTelephoneEsp">
                 <property name="visible">True</property>
                 <property name="can_focus">True</property>
                 <property name="editable">True</property>
@@ -1094,17 +591,7 @@ Autre</property>
                 <property name="has_frame">True</property>
                 <property name="activates_default">False</property>
               </widget>
-              <packing>
-                <property name="left_attach">3</property>
-                <property name="right_attach">4</property>
-                <property name="top_attach">3</property>
-                <property name="bottom_attach">4</property>
-                <property name="x_options">expand|fill</property>
-                <property name="y_options" />
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkLabel" id="WWlabelContact">
+              <packing><property name="left_attach">3</property><property name="right_attach">4</property><property name="top_attach">2</property><property name="bottom_attach">3</property><property name="x_options">expand|fill</property><property name="y_options" /></packing></child><child><widget class="GtkLabel" id="WWlabelContact">
                 <property name="visible">True</property>
                 <property name="label" translatable="yes">Contact préféré :</property>
                 <property name="use_underline">False</property>
@@ -1112,22 +599,12 @@ Autre</property>
                 <property name="justify">GTK_JUSTIFY_LEFT</property>
                 <property name="wrap">False</property>
                 <property name="selectable">False</property>
-                <property name="xalign">1.0</property>
+                <property name="xalign">0</property>
                 <property name="yalign">0.5</property>
                 <property name="xpad">0</property>
                 <property name="ypad">0</property>
               </widget>
-              <packing>
-                <property name="left_attach">0</property>
-                <property name="right_attach">1</property>
-                <property name="top_attach">4</property>
-                <property name="bottom_attach">5</property>
-                <property name="x_options">fill</property>
-                <property name="y_options" />
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkHBox" id="WWhboxContact">
+              <packing><property name="left_attach">0</property><property name="right_attach">1</property><property name="top_attach">3</property><property name="bottom_attach">4</property><property name="x_options">fill</property><property name="y_options" /></packing></child><child><widget class="GtkHBox" id="WWhboxContact">
                 <property name="visible">True</property>
                 <property name="homogeneous">False</property>
                 <property name="spacing">10</property>
@@ -1169,17 +646,7 @@ Autre</property>
                   </packing>
                 </child>
               </widget>
-              <packing>
-                <property name="left_attach">1</property>
-                <property name="right_attach">2</property>
-                <property name="top_attach">4</property>
-                <property name="bottom_attach">5</property>
-                <property name="x_options">expand|fill</property>
-                <property name="y_options" />
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkLabel" id="WWlabelOptionsEsp">
+              <packing><property name="left_attach">1</property><property name="right_attach">2</property><property name="top_attach">3</property><property name="bottom_attach">4</property><property name="x_options">fill</property><property name="y_options" /></packing></child><child><widget class="GtkLabel" id="WWlabelOptionsEsp">
                 <property name="visible">True</property>
                 <property name="label" translatable="yes">Préférences :</property>
                 <property name="use_underline">False</property>
@@ -1187,22 +654,12 @@ Autre</property>
                 <property name="justify">GTK_JUSTIFY_LEFT</property>
                 <property name="wrap">False</property>
                 <property name="selectable">False</property>
-                <property name="xalign">1.0</property>
+                <property name="xalign">0</property>
                 <property name="yalign">0.5</property>
                 <property name="xpad">0</property>
                 <property name="ypad">0</property>
               </widget>
-              <packing>
-                <property name="left_attach">2</property>
-                <property name="right_attach">3</property>
-                <property name="top_attach">4</property>
-                <property name="bottom_attach">5</property>
-                <property name="x_options">fill</property>
-                <property name="y_options" />
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkHBox" id="WWhboxOptionsEsp">
+              <packing><property name="left_attach">0</property><property name="right_attach">1</property><property name="top_attach">4</property><property name="bottom_attach">5</property><property name="x_options">fill</property><property name="y_options" /></packing></child><child><widget class="GtkHBox" id="WWhboxOptionsEsp">
                 <property name="visible">True</property>
                 <property name="homogeneous">False</property>
                 <property name="spacing">10</property>
@@ -1243,51 +700,102 @@ Autre</property>
                   </packing>
                 </child>
               </widget>
-              <packing>
-                <property name="left_attach">3</property>
-                <property name="right_attach">4</property>
-                <property name="top_attach">4</property>
-                <property name="bottom_attach">5</property>
-                <property name="x_options">expand|fill</property>
-                <property name="y_options" />
-              </packing>
-            </child>
-          </widget>
-          <packing>
-            <property name="padding">0</property>
-            <property name="expand">False</property>
-            <property name="fill">True</property>
-          </packing>
-        </child>
-        <child>
-          <widget class="GtkHButtonBox" id="WWhboxBoutonsInfos">
-            <property name="visible">True</property>
-            <property name="spacing">10</property>
-            <property name="layout_style">GTK_BUTTONBOX_END</property>
-            <child>
-              <widget class="GtkButton" id="WWboutonMettreAJour">
+              <packing><property name="left_attach">1</property><property name="right_attach">4</property><property name="top_attach">4</property><property name="bottom_attach">5</property><property name="x_options">fill</property><property name="y_options" /></packing></child></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child><child><widget class="GtkHBox" id="WWhboxBoutonsInfos"><property name="visible">True</property><property name="homogeneous">False</property><property name="spacing">10</property><child><widget class="GtkLabel" id="WWlabelMessageEsp"><property name="visible">True</property><property name="label" translatable="yes" /><property name="use_underline">False</property><property name="use_markup">True</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">True</property><property name="fill">True</property></packing></child><child><widget class="GtkButton" id="WWboutonMettreAJour"><property name="visible">True</property><property name="can_focus">True</property><property name="relief">GTK_RELIEF_NORMAL</property><property name="focus_on_click">True</property><signal name="clicked" handler="on_WWboutonMettreAJour_clicked" last_modification_time="Wed, 30 Dec 2026 09:00:00 GMT" /><child><widget class="GtkAlignment" id="WWboutonMettreAJour_al"><property name="visible">True</property><property name="xalign">0.5</property><property name="yalign">0.5</property><property name="xscale">0</property><property name="yscale">0</property><property name="top_padding">0</property><property name="bottom_padding">0</property><property name="left_padding">0</property><property name="right_padding">0</property><child><widget class="GtkHBox" id="WWboutonMettreAJour_hb"><property name="visible">True</property><property name="homogeneous">False</property><property name="spacing">4</property><child><widget class="GtkImage" id="WWboutonMettreAJour_img"><property name="visible">True</property><property name="stock">gtk-save</property><property name="icon_size">4</property><property name="xalign">0.5</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child><child><widget class="GtkLabel" id="WWboutonMettreAJour_lab"><property name="visible">True</property><property name="label" translatable="yes">Mettre à jour</property><property name="use_underline">False</property><property name="use_markup">False</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child></widget></child></widget></child></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child></widget></child><child><widget class="GtkLabel" id="WWlabelTitreInfos">
                 <property name="visible">True</property>
-                <property name="can_focus">True</property>
-                <property name="label" translatable="yes">Mettre à jour</property>
-                <property name="use_underline">True</property>
-                <property name="relief">GTK_RELIEF_NORMAL</property>
-                <property name="focus_on_click">True</property>
-                <signal handler="on_WWboutonMettreAJour_clicked" last_modification_time="Thu, 22 Oct 2026 20:00:00 GMT" name="clicked" />
+                <property name="label" translatable="yes">&lt;b&gt;&lt;span foreground="#1F4E79"&gt;Mes informations personnelles&lt;/span&gt;&lt;/b&gt;</property>
+                <property name="use_underline">False</property>
+                <property name="use_markup">True</property>
+                <property name="justify">GTK_JUSTIFY_LEFT</property>
+                <property name="wrap">False</property>
+                <property name="selectable">False</property>
+                <property name="xalign">0.0</property>
+                <property name="yalign">0.5</property>
+                <property name="xpad">0</property>
+                <property name="ypad">0</property>
               </widget>
-            </child>
-          </widget>
-          <packing>
-            <property name="padding">0</property>
-            <property name="expand">False</property>
-            <property name="fill">True</property>
-          </packing>
-        </child>
-        <child>
-          <widget class="GtkLabel" id="WWlabelTitreFidelite">
+              <packing><property name="type">label_item</property></packing></child></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child><child><widget class="GtkFrame" id="WWframeFidelite"><property name="visible">True</property><property name="label_xalign">0</property><property name="label_yalign">0.5</property><property name="shadow_type">GTK_SHADOW_ETCHED_IN</property><child><widget class="GtkVBox" id="WWvboxFidelite"><property name="visible">True</property><property name="homogeneous">False</property><property name="spacing">8</property><property name="border_width">6</property><child><widget class="GtkHBox" id="WWhboxCarteFidelite"><property name="visible">True</property><property name="homogeneous">False</property><property name="spacing">12</property><child><widget class="GtkImage" id="WWimageFidelite"><property name="visible">True</property><property name="stock">gtk-about</property><property name="icon_size">6</property><property name="xalign">0.5</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child><child><widget class="GtkVBox" id="WWvboxCarteTxt"><property name="visible">True</property><property name="homogeneous">False</property><property name="spacing">2</property><child><widget class="GtkLabel" id="WWlabelCarteTitre"><property name="visible">True</property><property name="label" translatable="yes">&lt;span size="x-large" weight="bold" foreground="#1F4E79"&gt;Carte de fidélité Carthage Airways&lt;/span&gt;</property><property name="use_underline">False</property><property name="use_markup">True</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child><child><widget class="GtkLabel" id="WWlabelCarteSous"><property name="visible">True</property><property name="label" translatable="yes">&lt;span foreground="#666666"&gt;Cumulez des points à chaque vol&lt;/span&gt;</property><property name="use_underline">False</property><property name="use_markup">True</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child></widget><packing><property name="padding">0</property><property name="expand">True</property><property name="fill">True</property></packing></child></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child><child><widget class="GtkHSeparator" id="WWsepFidelite"><property name="visible">True</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child><child><widget class="GtkTable" id="WWtableFidelite"><property name="visible">True</property><property name="n_rows">3</property><property name="n_columns">2</property><property name="homogeneous">False</property><property name="row_spacing">6</property><property name="column_spacing">16</property><child><widget class="GtkLabel" id="WWlabelPointsEsp">
+                <property name="visible">True</property>
+                <property name="label" translatable="yes">Points :</property>
+                <property name="use_underline">False</property>
+                <property name="use_markup">False</property>
+                <property name="justify">GTK_JUSTIFY_LEFT</property>
+                <property name="wrap">False</property>
+                <property name="selectable">False</property>
+                <property name="xalign">0</property>
+                <property name="yalign">0.5</property>
+                <property name="xpad">0</property>
+                <property name="ypad">0</property>
+              </widget>
+              <packing><property name="left_attach">0</property><property name="right_attach">1</property><property name="top_attach">0</property><property name="bottom_attach">1</property><property name="x_options">fill</property><property name="y_options" /></packing></child><child><widget class="GtkLabel" id="WWlabelPointsValeurEsp">
+                <property name="visible">True</property>
+                <property name="label" translatable="yes">&lt;b&gt;520&lt;/b&gt;</property>
+                <property name="use_underline">False</property>
+                <property name="use_markup">True</property>
+                <property name="justify">GTK_JUSTIFY_LEFT</property>
+                <property name="wrap">False</property>
+                <property name="selectable">False</property>
+                <property name="xalign">0</property>
+                <property name="yalign">0.5</property>
+                <property name="xpad">0</property>
+                <property name="ypad">0</property>
+              </widget>
+              <packing><property name="left_attach">1</property><property name="right_attach">2</property><property name="top_attach">0</property><property name="bottom_attach">1</property><property name="x_options">expand|fill</property><property name="y_options" /></packing></child><child><widget class="GtkLabel" id="WWlabelNiveauEsp">
+                <property name="visible">True</property>
+                <property name="label" translatable="yes">Niveau de fidélité :</property>
+                <property name="use_underline">False</property>
+                <property name="use_markup">False</property>
+                <property name="justify">GTK_JUSTIFY_LEFT</property>
+                <property name="wrap">False</property>
+                <property name="selectable">False</property>
+                <property name="xalign">0</property>
+                <property name="yalign">0.5</property>
+                <property name="xpad">0</property>
+                <property name="ypad">0</property>
+              </widget>
+              <packing><property name="left_attach">0</property><property name="right_attach">1</property><property name="top_attach">1</property><property name="bottom_attach">2</property><property name="x_options">fill</property><property name="y_options" /></packing></child><child><widget class="GtkLabel" id="WWlabelNiveauValeurEsp">
+                <property name="visible">True</property>
+                <property name="label" translatable="yes">&lt;b&gt;Gold&lt;/b&gt;</property>
+                <property name="use_underline">False</property>
+                <property name="use_markup">True</property>
+                <property name="justify">GTK_JUSTIFY_LEFT</property>
+                <property name="wrap">False</property>
+                <property name="selectable">False</property>
+                <property name="xalign">0</property>
+                <property name="yalign">0.5</property>
+                <property name="xpad">0</property>
+                <property name="ypad">0</property>
+              </widget>
+              <packing><property name="left_attach">1</property><property name="right_attach">2</property><property name="top_attach">1</property><property name="bottom_attach">2</property><property name="x_options">expand|fill</property><property name="y_options" /></packing></child><child><widget class="GtkLabel" id="WWlabelAvantageEsp">
+                <property name="visible">True</property>
+                <property name="label" translatable="yes">Avantage :</property>
+                <property name="use_underline">False</property>
+                <property name="use_markup">False</property>
+                <property name="justify">GTK_JUSTIFY_LEFT</property>
+                <property name="wrap">False</property>
+                <property name="selectable">False</property>
+                <property name="xalign">0</property>
+                <property name="yalign">0.5</property>
+                <property name="xpad">0</property>
+                <property name="ypad">0</property>
+              </widget>
+              <packing><property name="left_attach">0</property><property name="right_attach">1</property><property name="top_attach">2</property><property name="bottom_attach">3</property><property name="x_options">fill</property><property name="y_options" /></packing></child><child><widget class="GtkLabel" id="WWlabelAvantageValeurEsp">
+                <property name="visible">True</property>
+                <property name="label" translatable="yes">&lt;b&gt;10% de remise sur les prochaines réservations&lt;/b&gt;</property>
+                <property name="use_underline">False</property>
+                <property name="use_markup">True</property>
+                <property name="justify">GTK_JUSTIFY_LEFT</property>
+                <property name="wrap">False</property>
+                <property name="selectable">False</property>
+                <property name="xalign">0</property>
+                <property name="yalign">0.5</property>
+                <property name="xpad">0</property>
+                <property name="ypad">0</property>
+              </widget>
+              <packing><property name="left_attach">1</property><property name="right_attach">2</property><property name="top_attach">2</property><property name="bottom_attach">3</property><property name="x_options">expand|fill</property><property name="y_options" /></packing></child></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child><child><widget class="GtkLabel" id="WWlabelProgression"><property name="visible">True</property><property name="label" translatable="yes">&lt;b&gt;Progression vers le niveau suivant&lt;/b&gt;</property><property name="use_underline">False</property><property name="use_markup">True</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child><child><widget class="GtkProgressBar" id="WWprogressFidelite"><property name="visible">True</property><property name="orientation">GTK_PROGRESS_LEFT_TO_RIGHT</property><property name="fraction">0.52</property><property name="pulse_step">0.1</property><property name="text" translatable="yes">520 / 1000 points</property><property name="ellipsize">PANGO_ELLIPSIZE_NONE</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child><child><widget class="GtkLabel" id="WWlabelBareme"><property name="visible">True</property><property name="label" translatable="yes">&lt;span size="small"&gt;Standard &amp;lt; 200 • Silver &amp;lt; 500 • Gold &amp;lt; 1000 • Platinum ≥ 1000 points&lt;/span&gt;</property><property name="use_underline">False</property><property name="use_markup">True</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child></widget></child><child><widget class="GtkLabel" id="WWlabelTitreFidelite">
             <property name="visible">True</property>
-            <property name="label" translatable="yes">Programme de fidélité</property>
+            <property name="label" translatable="yes">&lt;b&gt;&lt;span foreground="#1F4E79"&gt;Programme de fidélité&lt;/span&gt;&lt;/b&gt;</property>
             <property name="use_underline">False</property>
-            <property name="use_markup">False</property>
+            <property name="use_markup">True</property>
             <property name="justify">GTK_JUSTIFY_LEFT</property>
             <property name="wrap">False</property>
             <property name="selectable">False</property>
@@ -1296,189 +804,5 @@ Autre</property>
             <property name="xpad">0</property>
             <property name="ypad">0</property>
           </widget>
-          <packing>
-            <property name="padding">0</property>
-            <property name="expand">False</property>
-            <property name="fill">True</property>
-          </packing>
-        </child>
-        <child>
-          <widget class="GtkTable" id="WWtableFidelite">
-            <property name="visible">True</property>
-            <property name="n_rows">2</property>
-            <property name="n_columns">4</property>
-            <property name="homogeneous">False</property>
-            <property name="row_spacing">6</property>
-            <property name="column_spacing">8</property>
-            <child>
-              <widget class="GtkLabel" id="WWlabelPointsEsp">
-                <property name="visible">True</property>
-                <property name="label" translatable="yes">Points :</property>
-                <property name="use_underline">False</property>
-                <property name="use_markup">False</property>
-                <property name="justify">GTK_JUSTIFY_LEFT</property>
-                <property name="wrap">False</property>
-                <property name="selectable">False</property>
-                <property name="xalign">1.0</property>
-                <property name="yalign">0.5</property>
-                <property name="xpad">0</property>
-                <property name="ypad">0</property>
-              </widget>
-              <packing>
-                <property name="left_attach">0</property>
-                <property name="right_attach">1</property>
-                <property name="top_attach">0</property>
-                <property name="bottom_attach">1</property>
-                <property name="x_options">fill</property>
-                <property name="y_options" />
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkLabel" id="WWlabelPointsValeurEsp">
-                <property name="visible">True</property>
-                <property name="label" translatable="yes">520</property>
-                <property name="use_underline">False</property>
-                <property name="use_markup">False</property>
-                <property name="justify">GTK_JUSTIFY_LEFT</property>
-                <property name="wrap">False</property>
-                <property name="selectable">False</property>
-                <property name="xalign">0.0</property>
-                <property name="yalign">0.5</property>
-                <property name="xpad">0</property>
-                <property name="ypad">0</property>
-              </widget>
-              <packing>
-                <property name="left_attach">1</property>
-                <property name="right_attach">2</property>
-                <property name="top_attach">0</property>
-                <property name="bottom_attach">1</property>
-                <property name="x_options">expand|fill</property>
-                <property name="y_options" />
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkLabel" id="WWlabelNiveauEsp">
-                <property name="visible">True</property>
-                <property name="label" translatable="yes">Niveau de fidélité :</property>
-                <property name="use_underline">False</property>
-                <property name="use_markup">False</property>
-                <property name="justify">GTK_JUSTIFY_LEFT</property>
-                <property name="wrap">False</property>
-                <property name="selectable">False</property>
-                <property name="xalign">1.0</property>
-                <property name="yalign">0.5</property>
-                <property name="xpad">0</property>
-                <property name="ypad">0</property>
-              </widget>
-              <packing>
-                <property name="left_attach">2</property>
-                <property name="right_attach">3</property>
-                <property name="top_attach">0</property>
-                <property name="bottom_attach">1</property>
-                <property name="x_options">fill</property>
-                <property name="y_options" />
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkLabel" id="WWlabelNiveauValeurEsp">
-                <property name="visible">True</property>
-                <property name="label" translatable="yes">Gold</property>
-                <property name="use_underline">False</property>
-                <property name="use_markup">False</property>
-                <property name="justify">GTK_JUSTIFY_LEFT</property>
-                <property name="wrap">False</property>
-                <property name="selectable">False</property>
-                <property name="xalign">0.0</property>
-                <property name="yalign">0.5</property>
-                <property name="xpad">0</property>
-                <property name="ypad">0</property>
-              </widget>
-              <packing>
-                <property name="left_attach">3</property>
-                <property name="right_attach">4</property>
-                <property name="top_attach">0</property>
-                <property name="bottom_attach">1</property>
-                <property name="x_options">expand|fill</property>
-                <property name="y_options" />
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkLabel" id="WWlabelAvantageEsp">
-                <property name="visible">True</property>
-                <property name="label" translatable="yes">Avantage :</property>
-                <property name="use_underline">False</property>
-                <property name="use_markup">False</property>
-                <property name="justify">GTK_JUSTIFY_LEFT</property>
-                <property name="wrap">False</property>
-                <property name="selectable">False</property>
-                <property name="xalign">1.0</property>
-                <property name="yalign">0.5</property>
-                <property name="xpad">0</property>
-                <property name="ypad">0</property>
-              </widget>
-              <packing>
-                <property name="left_attach">0</property>
-                <property name="right_attach">1</property>
-                <property name="top_attach">1</property>
-                <property name="bottom_attach">2</property>
-                <property name="x_options">fill</property>
-                <property name="y_options" />
-              </packing>
-            </child>
-            <child>
-              <widget class="GtkLabel" id="WWlabelAvantageValeurEsp">
-                <property name="visible">True</property>
-                <property name="label" translatable="yes">10% de remise sur les prochaines réservations</property>
-                <property name="use_underline">False</property>
-                <property name="use_markup">False</property>
-                <property name="justify">GTK_JUSTIFY_LEFT</property>
-                <property name="wrap">False</property>
-                <property name="selectable">False</property>
-                <property name="xalign">0.0</property>
-                <property name="yalign">0.5</property>
-                <property name="xpad">0</property>
-                <property name="ypad">0</property>
-              </widget>
-              <packing>
-                <property name="left_attach">1</property>
-                <property name="right_attach">4</property>
-                <property name="top_attach">1</property>
-                <property name="bottom_attach">2</property>
-                <property name="x_options">expand|fill</property>
-                <property name="y_options" />
-              </packing>
-            </child>
-          </widget>
-          <packing>
-            <property name="padding">0</property>
-            <property name="expand">False</property>
-            <property name="fill">True</property>
-          </packing>
-        </child>
-        <child>
-          <widget class="GtkHButtonBox" id="WWhboxBoutonsBas">
-            <property name="visible">True</property>
-            <property name="spacing">10</property>
-            <property name="layout_style">GTK_BUTTONBOX_END</property>
-            <child>
-              <widget class="GtkButton" id="WWboutonRetour">
-                <property name="visible">True</property>
-                <property name="can_focus">True</property>
-                <property name="label" translatable="yes">Retour</property>
-                <property name="use_underline">True</property>
-                <property name="relief">GTK_RELIEF_NORMAL</property>
-                <property name="focus_on_click">True</property>
-                <signal handler="on_WWboutonRetour_clicked" last_modification_time="Thu, 22 Oct 2026 20:00:00 GMT" name="clicked" />
-              </widget>
-            </child>
-          </widget>
-          <packing>
-            <property name="padding">0</property>
-            <property name="expand">False</property>
-            <property name="fill">True</property>
-          </packing>
-        </child>
-      </widget>
-    </child>
-  </widget>
+          <packing><property name="type">label_item</property></packing></child></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child><child><widget class="GtkHBox" id="WWhboxBoutonsBas"><property name="visible">True</property><property name="homogeneous">False</property><property name="spacing">10</property><child><widget class="GtkLabel" id="WWlabelVideBas"><property name="visible">True</property><property name="label" translatable="yes" /><property name="use_underline">False</property><property name="use_markup">False</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">True</property><property name="fill">True</property></packing></child><child><widget class="GtkButton" id="WWboutonRetour"><property name="visible">True</property><property name="can_focus">True</property><property name="relief">GTK_RELIEF_NORMAL</property><property name="focus_on_click">True</property><signal name="clicked" handler="on_WWboutonRetour_clicked" last_modification_time="Wed, 30 Dec 2026 09:00:00 GMT" /><child><widget class="GtkAlignment" id="WWboutonRetour_al"><property name="visible">True</property><property name="xalign">0.5</property><property name="yalign">0.5</property><property name="xscale">0</property><property name="yscale">0</property><property name="top_padding">0</property><property name="bottom_padding">0</property><property name="left_padding">0</property><property name="right_padding">0</property><child><widget class="GtkHBox" id="WWboutonRetour_hb"><property name="visible">True</property><property name="homogeneous">False</property><property name="spacing">4</property><child><widget class="GtkImage" id="WWboutonRetour_img"><property name="visible">True</property><property name="stock">gtk-go-back</property><property name="icon_size">4</property><property name="xalign">0.5</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child><child><widget class="GtkLabel" id="WWboutonRetour_lab"><property name="visible">True</property><property name="label" translatable="yes">Retour</property><property name="use_underline">False</property><property name="use_markup">False</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child></widget></child></widget></child></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child></widget></child></widget>
 </glade-interface>

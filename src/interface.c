@@ -223,8 +223,15 @@ create_window_admin (void)
   GtkWidget *window_admin_sw3;
   GtkWidget *window_admin_vp3;
   GtkWidget *WWvboxGestionPassagers;
+  GtkWidget *WWadm_entete;
+  GtkWidget *WWadm_logo;
+  GtkWidget *WWadm_titres;
+  GtkWidget *WWadm_titre;
+  GtkWidget *WWadm_sous_titre;
+  GtkWidget *WWadm_droite;
+  GtkWidget *WWadm_sep;
+  GtkWidget *WWframeFormulaire;
   GtkWidget *WWtableFormulaire;
-  GtkWidget *WWlabelTitre;
   GtkWidget *WWlabelCIN;
   GtkWidget *WWtextCIN;
   GtkWidget *WWlabelNom;
@@ -254,22 +261,57 @@ create_window_admin (void)
   GtkWidget *WWhboxOptions;
   GtkWidget *WWcheckPMR;
   GtkWidget *WWcheckNewsletter;
-  GtkWidget *WWhboxRecherche;
+  GtkWidget *WWlabelTitre;
+  GtkWidget *WWframeRecherche;
+  GtkWidget *WWtableRecherche;
+  GtkWidget *WWlabelRecherche;
   GtkWidget *WWtextRecherche;
   GtkWidget *WWboutonRechercher;
+  GtkWidget *WWboutonRechercher_al;
+  GtkWidget *WWboutonRechercher_hb;
+  GtkWidget *WWboutonRechercher_img;
+  GtkWidget *WWboutonRechercher_lab;
   GtkWidget *WWlabelNiveauFiltre;
   GtkWidget *WWcomboNiveau;
+  GtkWidget *WWlabelTri;
+  GtkWidget *WWhboxTri;
   GtkWidget *WWradioTriCroissant;
   GSList *WWradioTriCroissant_group = NULL;
   GtkWidget *WWradioTriDecroissant;
   GtkWidget *WWboutonTrier;
+  GtkWidget *WWboutonTrier_al;
+  GtkWidget *WWboutonTrier_hb;
+  GtkWidget *WWboutonTrier_img;
+  GtkWidget *WWboutonTrier_lab;
+  GtkWidget *WWframeRecherche_titre;
+  GtkWidget *WWframeListe;
+  GtkWidget *WWvboxListe;
   GtkWidget *WWscrolledPassagers;
   GtkWidget *WWtreeviewPassagers;
+  GtkWidget *WWlabelNbPassagers;
+  GtkWidget *WWframeListe_titre;
+  GtkWidget *WWlabelMessage;
   GtkWidget *WWhboxBoutons;
   GtkWidget *WWboutonAjouter;
+  GtkWidget *WWboutonAjouter_al;
+  GtkWidget *WWboutonAjouter_hb;
+  GtkWidget *WWboutonAjouter_img;
+  GtkWidget *WWboutonAjouter_lab;
   GtkWidget *WWboutonModifier;
+  GtkWidget *WWboutonModifier_al;
+  GtkWidget *WWboutonModifier_hb;
+  GtkWidget *WWboutonModifier_img;
+  GtkWidget *WWboutonModifier_lab;
   GtkWidget *WWboutonSupprimer;
+  GtkWidget *WWboutonSupprimer_al;
+  GtkWidget *WWboutonSupprimer_hb;
+  GtkWidget *WWboutonSupprimer_img;
+  GtkWidget *WWboutonSupprimer_lab;
   GtkWidget *WWboutonQuitter;
+  GtkWidget *WWboutonQuitter_al;
+  GtkWidget *WWboutonQuitter_hb;
+  GtkWidget *WWboutonQuitter_img;
+  GtkWidget *WWboutonQuitter_lab;
   GtkWidget *window_admin_onglet3;
   GtkWidget *window_admin_onglet3_img;
   GtkWidget *window_admin_onglet3_lbl;
@@ -460,23 +502,39 @@ create_window_admin (void)
   GtkWidget *window_admin_vp6;
   GtkWidget *av_not1;
   GtkWidget *av_vbox1;
+  GtkWidget *av_p1_entete;
+  GtkWidget *av_p1_logo;
+  GtkWidget *av_p1_titres;
+  GtkWidget *av_p1_titre;
+  GtkWidget *av_p1_sous_titre;
+  GtkWidget *av_p1_droite;
+  GtkWidget *av_p1_sep;
   GtkWidget *av_frame1;
-  GtkWidget *av_tab1;
   GtkWidget *avion_table1;
   GtkWidget *av_lab5;
-  GtkWidget *av_lab6;
-  GtkWidget *av_lab7;
-  GtkWidget *av_lab8;
-  GtkWidget *av_lab9;
-  GtkWidget *av_lab10;
-  GtkWidget *av_lab11;
-  GtkWidget *av_lab12;
-  GtkWidget *av_lab13;
-  GtkWidget *av_lab14;
   GtkWidget *av_ent1;
+  GtkWidget *av_lab6;
   GtkWidget *av_ent2;
+  GtkWidget *av_lab7;
   GtkObject *av_sb1_adj;
   GtkWidget *av_sb1;
+  GtkWidget *av_lab10;
+  GtkWidget *av_ent3;
+  GtkWidget *av_lab11;
+  GtkObject *av_sb_capacite_adj;
+  GtkWidget *av_sb_capacite;
+  GtkWidget *av_lab12;
+  GtkWidget *av_lab_dispo;
+  GtkWidget *av_lab8;
+  GtkWidget *av_hboxrb;
+  GtkWidget *av_rb1;
+  GSList *av_rb1_group = NULL;
+  GtkWidget *av_rb2;
+  GtkWidget *av_rb3;
+  GtkWidget *av_lab13;
+  GtkObject *av_sb6_adj;
+  GtkWidget *av_sb6;
+  GtkWidget *av_lab9;
   GtkWidget *av_hbox1;
   GtkObject *av_sb2_adj;
   GtkWidget *av_sb2;
@@ -484,12 +542,7 @@ create_window_admin (void)
   GtkWidget *av_sb3;
   GtkObject *av_sb4_adj;
   GtkWidget *av_sb4;
-  GtkWidget *av_ent3;
-  GtkWidget *av_lab15;
-  GtkObject *av_sb5_adj;
-  GtkWidget *av_sb5;
-  GtkObject *av_sb6_adj;
-  GtkWidget *av_sb6;
+  GtkWidget *av_lab14;
   GtkWidget *av_hbox2;
   GtkObject *av_sb7_adj;
   GtkWidget *av_sb7;
@@ -497,25 +550,23 @@ create_window_admin (void)
   GtkWidget *av_sb8;
   GtkObject *av_sb9_adj;
   GtkWidget *av_sb9;
-  GtkWidget *av_hboxrb;
-  GtkWidget *av_rb1;
-  GSList *av_rb1_group = NULL;
-  GtkWidget *av_rb2;
-  GtkWidget *av_rb3;
-  GtkWidget *av_lab4;
+  GtkWidget *av_hbox_ajout;
+  GtkWidget *av_lab_message;
   GtkWidget *av_but1;
-  GtkWidget *avion_alignment11;
-  GtkWidget *avion_hbox19;
-  GtkWidget *avion_image8;
-  GtkWidget *avion_label54;
+  GtkWidget *av_but1_al;
+  GtkWidget *av_but1_hb;
+  GtkWidget *av_but1_img;
+  GtkWidget *av_but1_lab;
+  GtkWidget *av_frame1_titre;
   GtkWidget *av_frame2;
-  GtkWidget *av_tab2;
-  GtkWidget *av_vbox2;
-  GtkWidget *av_hbox8;
+  GtkWidget *av_t_recherche;
   GtkWidget *av_lab17;
   GtkWidget *av_ent4;
   GtkWidget *av_but5;
-  GtkWidget *av_hbox9;
+  GtkWidget *av_but5_al;
+  GtkWidget *av_but5_hb;
+  GtkWidget *av_but5_img;
+  GtkWidget *av_but5_lab;
   GtkWidget *av_lab18;
   GtkWidget *av_ent5;
   GtkWidget *av_lab19;
@@ -524,84 +575,149 @@ create_window_admin (void)
   GtkWidget *av_lab20;
   GtkWidget *av_cb2;
   GtkWidget *av_but6;
-  GtkWidget *av_lab16;
-  GtkWidget *av_sw1;
+  GtkWidget *av_but6_al;
+  GtkWidget *av_but6_hb;
+  GtkWidget *av_but6_img;
+  GtkWidget *av_but6_lab;
+  GtkWidget *av_frame2_titre;
+  GtkWidget *av_paned;
+  GtkWidget *av_f_liste;
+  GtkWidget *av_v_liste;
+  GtkWidget *av_tv1_sw;
   GtkWidget *av_tv1;
+  GtkWidget *av_lab_nb;
+  GtkWidget *av_f_liste_titre;
+  GtkWidget *av_f_details;
+  GtkWidget *av_v_details;
+  GtkWidget *av_carte;
+  GtkWidget *av_image_etat;
+  GtkWidget *av_carte_txt;
+  GtkWidget *av_val_titre;
+  GtkWidget *av_val_resume;
+  GtkWidget *av_sep_det;
+  GtkWidget *av_t_details;
+  GtkWidget *av_l_id;
+  GtkWidget *av_val_id;
+  GtkWidget *av_l_immat;
+  GtkWidget *av_val_immat;
+  GtkWidget *av_l_modele;
+  GtkWidget *av_val_modele;
+  GtkWidget *av_l_capacite;
+  GtkWidget *av_val_capacite;
+  GtkWidget *av_l_reservees;
+  GtkWidget *av_val_reservees;
+  GtkWidget *av_l_disponibles;
+  GtkWidget *av_val_disponibles;
+  GtkWidget *av_l_etat;
+  GtkWidget *av_val_etat;
+  GtkWidget *av_l_heures;
+  GtkWidget *av_val_heures;
+  GtkWidget *av_l_revision;
+  GtkWidget *av_val_revision;
+  GtkWidget *av_l_echeance;
+  GtkWidget *av_val_echeance;
+  GtkWidget *av_l_remplissage;
+  GtkWidget *av_progress;
+  GtkWidget *av_formule;
+  GtkWidget *av_f_details_titre;
   GtkWidget *av_vbox3;
   GtkWidget *av_but2;
-  GtkWidget *avion_alignment12;
-  GtkWidget *avion_hbox20;
-  GtkWidget *avion_image9;
-  GtkWidget *avion_label55;
+  GtkWidget *av_but2_al;
+  GtkWidget *av_but2_hb;
+  GtkWidget *av_but2_img;
+  GtkWidget *av_but2_lab;
   GtkWidget *av_but3;
-  GtkWidget *avion_alignment13;
-  GtkWidget *avion_hbox21;
-  GtkWidget *avion_image10;
-  GtkWidget *avion_label56;
+  GtkWidget *av_but3_al;
+  GtkWidget *av_but3_hb;
+  GtkWidget *av_but3_img;
+  GtkWidget *av_but3_lab;
   GtkWidget *av_but4;
-  GtkWidget *avion_alignment15;
-  GtkWidget *avion_hbox23;
-  GtkWidget *avion_image12;
-  GtkWidget *avion_label58;
-  GtkWidget *av_but5_2;
-  GtkWidget *avion_alignment14;
-  GtkWidget *avion_hbox22;
-  GtkWidget *avion_image11;
-  GtkWidget *avion_label57;
+  GtkWidget *av_but4_al;
+  GtkWidget *av_but4_hb;
+  GtkWidget *av_but4_img;
+  GtkWidget *av_but4_lab;
   GtkWidget *av_lab1;
   GtkWidget *av_dvbox1;
+  GtkWidget *av_p2_entete;
+  GtkWidget *av_p2_logo;
+  GtkWidget *av_p2_titres;
+  GtkWidget *av_p2_titre;
+  GtkWidget *av_p2_sous_titre;
+  GtkWidget *av_p2_droite;
+  GtkWidget *av_p2_sep;
   GtkWidget *av_dframe1;
-  GtkWidget *av_dtab1;
-  GtkWidget *av_dtable2;
+  GtkWidget *av_dcreneau;
+  GtkWidget *av_dcols;
+  GtkWidget *av_ddebut;
+  GtkWidget *av_dlab_debut;
+  GtkWidget *av_cal1;
+  GtkWidget *av_dheure_debut;
+  GtkWidget *av_dheure_debut_l;
+  GtkObject *av_dsb5_adj;
+  GtkWidget *av_dsb5;
+  GtkWidget *av_dheure_debut_dp;
+  GtkObject *av_dsb6_adj;
+  GtkWidget *av_dsb6;
+  GtkWidget *av_dvsep;
+  GtkWidget *av_dfin;
+  GtkWidget *av_dlab_fin;
+  GtkWidget *av_dcal2;
+  GtkWidget *av_dheure_fin;
+  GtkWidget *av_dheure_fin_l;
+  GtkObject *av_dsb10_adj;
+  GtkWidget *av_dsb10;
+  GtkWidget *av_dheure_fin_dp;
+  GtkObject *av_dsb11_adj;
+  GtkWidget *av_dsb11;
   GtkWidget *av_dhbox1;
   GtkWidget *av_dlab2;
   GtkObject *av_dsb1_adj;
   GtkWidget *av_dsb1;
+  GtkWidget *av_dlab_vol;
   GtkWidget *av_dent1;
-  GtkWidget *av_dhbox2;
-  GtkWidget *av_dlab3;
-  GtkWidget *av_dspace1;
-  GtkWidget *av_cal1;
-  GtkWidget *av_dspace2;
-  GtkObject *av_dsb5_adj;
-  GtkWidget *av_dsb5;
-  GtkWidget *av_dspace4;
-  GtkWidget *av_dlab6;
-  GtkObject *av_dsb6_adj;
-  GtkWidget *av_dsb6;
-  GtkWidget *av_dspace9;
-  GtkWidget *av_dhbox3;
-  GtkWidget *av_dlab7;
-  GtkWidget *av_dspace5;
-  GtkWidget *av_dcal2;
-  GtkWidget *av_dspace6;
-  GtkWidget *av_dspace7;
-  GtkWidget *av_dspace8;
-  GtkObject *av_dsb10_adj;
-  GtkWidget *av_dsb10;
-  GtkWidget *av_dlab10;
-  GtkObject *av_dsb11_adj;
-  GtkWidget *av_dsb11;
-  GtkWidget *av_dlab1;
+  GtkWidget *av_dbut_chercher;
+  GtkWidget *av_dbut_chercher_al;
+  GtkWidget *av_dbut_chercher_hb;
+  GtkWidget *av_dbut_chercher_img;
+  GtkWidget *av_dbut_chercher_lab;
+  GtkWidget *av_dframe1_titre;
+  GtkWidget *av_dframe2;
   GtkWidget *av_dvbox2;
-  GtkWidget *av_dlab12;
-  GtkWidget *avion_scrolledwindow1;
+  GtkWidget *av_dtv1_sw;
   GtkWidget *av_dtv1;
+  GtkWidget *av_dlab_nb;
+  GtkWidget *av_dframe2_titre;
+  GtkWidget *av_dhbox_choix;
+  GtkWidget *av_dlab_message;
   GtkWidget *av_dbut1;
-  GtkWidget *avion_alignment7;
-  GtkWidget *avion_hbox12;
-  GtkWidget *avion_image5;
-  GtkWidget *avion_label38;
+  GtkWidget *av_dbut1_al;
+  GtkWidget *av_dbut1_hb;
+  GtkWidget *av_dbut1_img;
+  GtkWidget *av_dbut1_lab;
   GtkWidget *av_lab2;
   GtkWidget *av_mvbox1;
+  GtkWidget *av_p3_entete;
+  GtkWidget *av_p3_logo;
+  GtkWidget *av_p3_titres;
+  GtkWidget *av_p3_titre;
+  GtkWidget *av_p3_sous_titre;
+  GtkWidget *av_p3_droite;
+  GtkWidget *av_p3_sep;
+  GtkWidget *av_mframe1;
+  GtkWidget *av_mcontrole;
   GtkWidget *av_mbut1;
-  GtkWidget *avion_alignment8;
-  GtkWidget *avion_hbox13;
-  GtkWidget *avion_image6;
-  GtkWidget *avion_label40;
-  GtkWidget *avion_scrolledwindow2;
-  GtkWidget *avion_treeview2;
+  GtkWidget *av_mbut1_al;
+  GtkWidget *av_mbut1_hb;
+  GtkWidget *av_mbut1_img;
+  GtkWidget *av_mbut1_lab;
+  GtkWidget *av_mlab_message;
+  GtkWidget *av_mframe1_titre;
+  GtkWidget *av_mframe2;
+  GtkWidget *av_mvbox2;
+  GtkWidget *av_mtv1_sw;
+  GtkWidget *av_mtv1;
   GtkWidget *av_mlab1;
+  GtkWidget *av_mframe2_titre;
   GtkWidget *av_lab3;
   GtkWidget *window_admin_onglet6;
   GtkWidget *window_admin_onglet6_img;
@@ -1669,102 +1785,136 @@ create_window_admin (void)
   WWvboxGestionPassagers = gtk_vbox_new (FALSE, 8);
   gtk_widget_show (WWvboxGestionPassagers);
   gtk_container_add (GTK_CONTAINER (window_admin_vp3), WWvboxGestionPassagers);
-  gtk_container_set_border_width (GTK_CONTAINER (WWvboxGestionPassagers), 8);
+  gtk_container_set_border_width (GTK_CONTAINER (WWvboxGestionPassagers), 10);
 
-  WWtableFormulaire = gtk_table_new (4, 6, FALSE);
+  WWadm_entete = gtk_hbox_new (FALSE, 12);
+  gtk_widget_show (WWadm_entete);
+  gtk_box_pack_start (GTK_BOX (WWvboxGestionPassagers), WWadm_entete, FALSE, TRUE, 0);
+
+  WWadm_logo = gtk_image_new_from_stock ("gtk-orientation-portrait", GTK_ICON_SIZE_DIALOG);
+  gtk_widget_show (WWadm_logo);
+  gtk_box_pack_start (GTK_BOX (WWadm_entete), WWadm_logo, FALSE, TRUE, 0);
+
+  WWadm_titres = gtk_vbox_new (FALSE, 2);
+  gtk_widget_show (WWadm_titres);
+  gtk_box_pack_start (GTK_BOX (WWadm_entete), WWadm_titres, TRUE, TRUE, 0);
+
+  WWadm_titre = gtk_label_new (_("<span size=\"x-large\" weight=\"bold\" foreground=\"#1F4E79\">Gestion des passagers</span>"));
+  gtk_widget_show (WWadm_titre);
+  gtk_box_pack_start (GTK_BOX (WWadm_titres), WWadm_titre, FALSE, TRUE, 0);
+  gtk_label_set_use_markup (GTK_LABEL (WWadm_titre), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (WWadm_titre), 0, 0.5);
+
+  WWadm_sous_titre = gtk_label_new (_("<span foreground=\"#C0504D\">Gestion des passagers \342\200\242 Carthage Airways</span>"));
+  gtk_widget_show (WWadm_sous_titre);
+  gtk_box_pack_start (GTK_BOX (WWadm_titres), WWadm_sous_titre, FALSE, TRUE, 0);
+  gtk_label_set_use_markup (GTK_LABEL (WWadm_sous_titre), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (WWadm_sous_titre), 0, 0.5);
+
+  WWadm_droite = gtk_label_new (_("Ajout, recherche et fid\303\251lit\303\251"));
+  gtk_widget_show (WWadm_droite);
+  gtk_box_pack_start (GTK_BOX (WWadm_entete), WWadm_droite, FALSE, TRUE, 0);
+  gtk_misc_set_alignment (GTK_MISC (WWadm_droite), 0, 0.5);
+
+  WWadm_sep = gtk_hseparator_new ();
+  gtk_widget_show (WWadm_sep);
+  gtk_box_pack_start (GTK_BOX (WWvboxGestionPassagers), WWadm_sep, FALSE, TRUE, 0);
+
+  WWframeFormulaire = gtk_frame_new (NULL);
+  gtk_widget_show (WWframeFormulaire);
+  gtk_box_pack_start (GTK_BOX (WWvboxGestionPassagers), WWframeFormulaire, FALSE, TRUE, 0);
+
+  WWtableFormulaire = gtk_table_new (5, 4, FALSE);
   gtk_widget_show (WWtableFormulaire);
-  gtk_box_pack_start (GTK_BOX (WWvboxGestionPassagers), WWtableFormulaire, FALSE, TRUE, 0);
+  gtk_container_add (GTK_CONTAINER (WWframeFormulaire), WWtableFormulaire);
+  gtk_container_set_border_width (GTK_CONTAINER (WWtableFormulaire), 6);
   gtk_table_set_row_spacings (GTK_TABLE (WWtableFormulaire), 6);
-  gtk_table_set_col_spacings (GTK_TABLE (WWtableFormulaire), 8);
-
-  WWlabelTitre = gtk_label_new (_("Informations du passager"));
-  gtk_widget_show (WWlabelTitre);
-  gtk_table_attach (GTK_TABLE (WWtableFormulaire), WWlabelTitre, 0, 6, 0, 1,
-                    (GtkAttachOptions) (GTK_FILL),
-                    (GtkAttachOptions) (0), 0, 0);
-  gtk_misc_set_alignment (GTK_MISC (WWlabelTitre), 0, 0.5);
+  gtk_table_set_col_spacings (GTK_TABLE (WWtableFormulaire), 10);
 
   WWlabelCIN = gtk_label_new (_("CIN :"));
   gtk_widget_show (WWlabelCIN);
-  gtk_table_attach (GTK_TABLE (WWtableFormulaire), WWlabelCIN, 0, 1, 1, 2,
+  gtk_table_attach (GTK_TABLE (WWtableFormulaire), WWlabelCIN, 0, 1, 0, 1,
                     (GtkAttachOptions) (GTK_FILL),
                     (GtkAttachOptions) (0), 0, 0);
-  gtk_misc_set_alignment (GTK_MISC (WWlabelCIN), 1, 0.5);
+  gtk_misc_set_alignment (GTK_MISC (WWlabelCIN), 0, 0.5);
 
   WWtextCIN = gtk_entry_new ();
   gtk_widget_show (WWtextCIN);
-  gtk_table_attach (GTK_TABLE (WWtableFormulaire), WWtextCIN, 1, 2, 1, 2,
+  gtk_table_attach (GTK_TABLE (WWtableFormulaire), WWtextCIN, 1, 2, 0, 1,
                     (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
                     (GtkAttachOptions) (0), 0, 0);
   gtk_entry_set_invisible_char (GTK_ENTRY (WWtextCIN), 8226);
 
   WWlabelNom = gtk_label_new (_("Nom :"));
   gtk_widget_show (WWlabelNom);
-  gtk_table_attach (GTK_TABLE (WWtableFormulaire), WWlabelNom, 2, 3, 1, 2,
+  gtk_table_attach (GTK_TABLE (WWtableFormulaire), WWlabelNom, 2, 3, 0, 1,
                     (GtkAttachOptions) (GTK_FILL),
                     (GtkAttachOptions) (0), 0, 0);
-  gtk_misc_set_alignment (GTK_MISC (WWlabelNom), 1, 0.5);
+  gtk_misc_set_alignment (GTK_MISC (WWlabelNom), 0, 0.5);
 
   WWtextNom = gtk_entry_new ();
   gtk_widget_show (WWtextNom);
-  gtk_table_attach (GTK_TABLE (WWtableFormulaire), WWtextNom, 3, 4, 1, 2,
+  gtk_table_attach (GTK_TABLE (WWtableFormulaire), WWtextNom, 3, 4, 0, 1,
                     (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
                     (GtkAttachOptions) (0), 0, 0);
   gtk_entry_set_invisible_char (GTK_ENTRY (WWtextNom), 8226);
 
   WWlabelPrenom = gtk_label_new (_("Pr\303\251nom :"));
   gtk_widget_show (WWlabelPrenom);
-  gtk_table_attach (GTK_TABLE (WWtableFormulaire), WWlabelPrenom, 4, 5, 1, 2,
+  gtk_table_attach (GTK_TABLE (WWtableFormulaire), WWlabelPrenom, 0, 1, 1, 2,
                     (GtkAttachOptions) (GTK_FILL),
                     (GtkAttachOptions) (0), 0, 0);
-  gtk_misc_set_alignment (GTK_MISC (WWlabelPrenom), 1, 0.5);
+  gtk_misc_set_alignment (GTK_MISC (WWlabelPrenom), 0, 0.5);
 
   WWtextPrenom = gtk_entry_new ();
   gtk_widget_show (WWtextPrenom);
-  gtk_table_attach (GTK_TABLE (WWtableFormulaire), WWtextPrenom, 5, 6, 1, 2,
+  gtk_table_attach (GTK_TABLE (WWtableFormulaire), WWtextPrenom, 1, 2, 1, 2,
                     (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
                     (GtkAttachOptions) (0), 0, 0);
   gtk_entry_set_invisible_char (GTK_ENTRY (WWtextPrenom), 8226);
 
   WWlabelNaissance = gtk_label_new (_("Naissance :"));
   gtk_widget_show (WWlabelNaissance);
-  gtk_table_attach (GTK_TABLE (WWtableFormulaire), WWlabelNaissance, 0, 1, 2, 3,
+  gtk_table_attach (GTK_TABLE (WWtableFormulaire), WWlabelNaissance, 2, 3, 1, 2,
                     (GtkAttachOptions) (GTK_FILL),
                     (GtkAttachOptions) (0), 0, 0);
-  gtk_misc_set_alignment (GTK_MISC (WWlabelNaissance), 1, 0.5);
+  gtk_misc_set_alignment (GTK_MISC (WWlabelNaissance), 0, 0.5);
 
   WWhboxNaissance = gtk_hbox_new (FALSE, 4);
   gtk_widget_show (WWhboxNaissance);
-  gtk_table_attach (GTK_TABLE (WWtableFormulaire), WWhboxNaissance, 1, 2, 2, 3,
-                    (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
+  gtk_table_attach (GTK_TABLE (WWtableFormulaire), WWhboxNaissance, 3, 4, 1, 2,
+                    (GtkAttachOptions) (GTK_FILL),
                     (GtkAttachOptions) (0), 0, 0);
 
   WWspinJourNaissance_adj = gtk_adjustment_new (1, 1, 31, 1, 10, 0);
   WWspinJourNaissance = gtk_spin_button_new (GTK_ADJUSTMENT (WWspinJourNaissance_adj), 1, 0);
   gtk_widget_show (WWspinJourNaissance);
   gtk_box_pack_start (GTK_BOX (WWhboxNaissance), WWspinJourNaissance, FALSE, TRUE, 0);
+  gtk_spin_button_set_numeric (GTK_SPIN_BUTTON (WWspinJourNaissance), TRUE);
 
-  WWspinMoisNaissance_adj = gtk_adjustment_new (1, 1, 12, 1, 3, 0);
+  WWspinMoisNaissance_adj = gtk_adjustment_new (1, 1, 12, 1, 10, 0);
   WWspinMoisNaissance = gtk_spin_button_new (GTK_ADJUSTMENT (WWspinMoisNaissance_adj), 1, 0);
   gtk_widget_show (WWspinMoisNaissance);
   gtk_box_pack_start (GTK_BOX (WWhboxNaissance), WWspinMoisNaissance, FALSE, TRUE, 0);
+  gtk_spin_button_set_numeric (GTK_SPIN_BUTTON (WWspinMoisNaissance), TRUE);
 
   WWspinAnneeNaissance_adj = gtk_adjustment_new (2000, 1920, 2026, 1, 10, 0);
   WWspinAnneeNaissance = gtk_spin_button_new (GTK_ADJUSTMENT (WWspinAnneeNaissance_adj), 1, 0);
   gtk_widget_show (WWspinAnneeNaissance);
   gtk_box_pack_start (GTK_BOX (WWhboxNaissance), WWspinAnneeNaissance, FALSE, TRUE, 0);
+  gtk_spin_button_set_numeric (GTK_SPIN_BUTTON (WWspinAnneeNaissance), TRUE);
 
   WWlabelSexe = gtk_label_new (_("Sexe :"));
   gtk_widget_show (WWlabelSexe);
-  gtk_table_attach (GTK_TABLE (WWtableFormulaire), WWlabelSexe, 2, 3, 2, 3,
+  gtk_table_attach (GTK_TABLE (WWtableFormulaire), WWlabelSexe, 0, 1, 2, 3,
                     (GtkAttachOptions) (GTK_FILL),
                     (GtkAttachOptions) (0), 0, 0);
-  gtk_misc_set_alignment (GTK_MISC (WWlabelSexe), 1, 0.5);
+  gtk_misc_set_alignment (GTK_MISC (WWlabelSexe), 0, 0.5);
 
   WWhboxSexe = gtk_hbox_new (FALSE, 10);
   gtk_widget_show (WWhboxSexe);
-  gtk_table_attach (GTK_TABLE (WWtableFormulaire), WWhboxSexe, 3, 4, 2, 3,
-                    (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
+  gtk_table_attach (GTK_TABLE (WWtableFormulaire), WWhboxSexe, 1, 2, 2, 3,
+                    (GtkAttachOptions) (GTK_FILL),
                     (GtkAttachOptions) (0), 0, 0);
 
   WWradioMasculin = gtk_radio_button_new_with_mnemonic (NULL, _("Masculin"));
@@ -1782,14 +1932,14 @@ create_window_admin (void)
 
   WWlabelVille = gtk_label_new (_("Ville :"));
   gtk_widget_show (WWlabelVille);
-  gtk_table_attach (GTK_TABLE (WWtableFormulaire), WWlabelVille, 4, 5, 2, 3,
+  gtk_table_attach (GTK_TABLE (WWtableFormulaire), WWlabelVille, 2, 3, 2, 3,
                     (GtkAttachOptions) (GTK_FILL),
                     (GtkAttachOptions) (0), 0, 0);
-  gtk_misc_set_alignment (GTK_MISC (WWlabelVille), 1, 0.5);
+  gtk_misc_set_alignment (GTK_MISC (WWlabelVille), 0, 0.5);
 
   WWcomboVille = gtk_combo_box_new_text ();
   gtk_widget_show (WWcomboVille);
-  gtk_table_attach (GTK_TABLE (WWtableFormulaire), WWcomboVille, 5, 6, 2, 3,
+  gtk_table_attach (GTK_TABLE (WWtableFormulaire), WWcomboVille, 3, 4, 2, 3,
                     (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
                     (GtkAttachOptions) (0), 0, 0);
   gtk_combo_box_append_text (GTK_COMBO_BOX (WWcomboVille), _("Tunis"));
@@ -1805,7 +1955,7 @@ create_window_admin (void)
   gtk_table_attach (GTK_TABLE (WWtableFormulaire), WWlabelEmail, 0, 1, 3, 4,
                     (GtkAttachOptions) (GTK_FILL),
                     (GtkAttachOptions) (0), 0, 0);
-  gtk_misc_set_alignment (GTK_MISC (WWlabelEmail), 1, 0.5);
+  gtk_misc_set_alignment (GTK_MISC (WWlabelEmail), 0, 0.5);
 
   WWtextEmail = gtk_entry_new ();
   gtk_widget_show (WWtextEmail);
@@ -1819,7 +1969,7 @@ create_window_admin (void)
   gtk_table_attach (GTK_TABLE (WWtableFormulaire), WWlabelTelephone, 2, 3, 3, 4,
                     (GtkAttachOptions) (GTK_FILL),
                     (GtkAttachOptions) (0), 0, 0);
-  gtk_misc_set_alignment (GTK_MISC (WWlabelTelephone), 1, 0.5);
+  gtk_misc_set_alignment (GTK_MISC (WWlabelTelephone), 0, 0.5);
 
   WWtextTelephone = gtk_entry_new ();
   gtk_widget_show (WWtextTelephone);
@@ -1830,15 +1980,15 @@ create_window_admin (void)
 
   WWlabelOptions = gtk_label_new (_("Pr\303\251f\303\251rences :"));
   gtk_widget_show (WWlabelOptions);
-  gtk_table_attach (GTK_TABLE (WWtableFormulaire), WWlabelOptions, 4, 5, 3, 4,
+  gtk_table_attach (GTK_TABLE (WWtableFormulaire), WWlabelOptions, 0, 1, 4, 5,
                     (GtkAttachOptions) (GTK_FILL),
                     (GtkAttachOptions) (0), 0, 0);
-  gtk_misc_set_alignment (GTK_MISC (WWlabelOptions), 1, 0.5);
+  gtk_misc_set_alignment (GTK_MISC (WWlabelOptions), 0, 0.5);
 
   WWhboxOptions = gtk_hbox_new (FALSE, 10);
   gtk_widget_show (WWhboxOptions);
-  gtk_table_attach (GTK_TABLE (WWtableFormulaire), WWhboxOptions, 5, 6, 3, 4,
-                    (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
+  gtk_table_attach (GTK_TABLE (WWtableFormulaire), WWhboxOptions, 1, 4, 4, 5,
+                    (GtkAttachOptions) (GTK_FILL),
                     (GtkAttachOptions) (0), 0, 0);
 
   WWcheckPMR = gtk_check_button_new_with_mnemonic (_("Assistance PMR (mobilit\303\251 r\303\251duite)"));
@@ -1849,52 +1999,145 @@ create_window_admin (void)
   gtk_widget_show (WWcheckNewsletter);
   gtk_box_pack_start (GTK_BOX (WWhboxOptions), WWcheckNewsletter, FALSE, FALSE, 0);
 
-  WWhboxRecherche = gtk_hbox_new (FALSE, 8);
-  gtk_widget_show (WWhboxRecherche);
-  gtk_box_pack_start (GTK_BOX (WWvboxGestionPassagers), WWhboxRecherche, FALSE, TRUE, 0);
+  WWlabelTitre = gtk_label_new (_("<b><span foreground=\"#1F4E79\">Informations du passager</span></b>"));
+  gtk_widget_show (WWlabelTitre);
+  gtk_frame_set_label_widget (GTK_FRAME (WWframeFormulaire), WWlabelTitre);
+  gtk_label_set_use_markup (GTK_LABEL (WWlabelTitre), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (WWlabelTitre), 0, 0.5);
+
+  WWframeRecherche = gtk_frame_new (NULL);
+  gtk_widget_show (WWframeRecherche);
+  gtk_box_pack_start (GTK_BOX (WWvboxGestionPassagers), WWframeRecherche, FALSE, TRUE, 0);
+
+  WWtableRecherche = gtk_table_new (2, 6, FALSE);
+  gtk_widget_show (WWtableRecherche);
+  gtk_container_add (GTK_CONTAINER (WWframeRecherche), WWtableRecherche);
+  gtk_container_set_border_width (GTK_CONTAINER (WWtableRecherche), 6);
+  gtk_table_set_row_spacings (GTK_TABLE (WWtableRecherche), 6);
+  gtk_table_set_col_spacings (GTK_TABLE (WWtableRecherche), 10);
+
+  WWlabelRecherche = gtk_label_new (_("Recherche"));
+  gtk_widget_show (WWlabelRecherche);
+  gtk_table_attach (GTK_TABLE (WWtableRecherche), WWlabelRecherche, 0, 1, 0, 1,
+                    (GtkAttachOptions) (GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+  gtk_misc_set_alignment (GTK_MISC (WWlabelRecherche), 0, 0.5);
 
   WWtextRecherche = gtk_entry_new ();
   gtk_widget_show (WWtextRecherche);
-  gtk_box_pack_start (GTK_BOX (WWhboxRecherche), WWtextRecherche, TRUE, TRUE, 0);
+  gtk_table_attach (GTK_TABLE (WWtableRecherche), WWtextRecherche, 1, 5, 0, 1,
+                    (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
   gtk_entry_set_invisible_char (GTK_ENTRY (WWtextRecherche), 8226);
 
-  WWboutonRechercher = gtk_button_new_with_mnemonic (_("Rechercher"));
+  WWboutonRechercher = gtk_button_new ();
   gtk_widget_show (WWboutonRechercher);
-  gtk_box_pack_start (GTK_BOX (WWhboxRecherche), WWboutonRechercher, FALSE, FALSE, 0);
+  gtk_table_attach (GTK_TABLE (WWtableRecherche), WWboutonRechercher, 5, 6, 0, 1,
+                    (GtkAttachOptions) (GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+
+  WWboutonRechercher_al = gtk_alignment_new (0.5, 0.5, 0, 0);
+  gtk_widget_show (WWboutonRechercher_al);
+  gtk_container_add (GTK_CONTAINER (WWboutonRechercher), WWboutonRechercher_al);
+
+  WWboutonRechercher_hb = gtk_hbox_new (FALSE, 4);
+  gtk_widget_show (WWboutonRechercher_hb);
+  gtk_container_add (GTK_CONTAINER (WWboutonRechercher_al), WWboutonRechercher_hb);
+
+  WWboutonRechercher_img = gtk_image_new_from_stock ("gtk-find", GTK_ICON_SIZE_BUTTON);
+  gtk_widget_show (WWboutonRechercher_img);
+  gtk_box_pack_start (GTK_BOX (WWboutonRechercher_hb), WWboutonRechercher_img, FALSE, TRUE, 0);
+
+  WWboutonRechercher_lab = gtk_label_new (_("Rechercher"));
+  gtk_widget_show (WWboutonRechercher_lab);
+  gtk_box_pack_start (GTK_BOX (WWboutonRechercher_hb), WWboutonRechercher_lab, FALSE, TRUE, 0);
+  gtk_misc_set_alignment (GTK_MISC (WWboutonRechercher_lab), 0, 0.5);
 
   WWlabelNiveauFiltre = gtk_label_new (_("Niveau de fid\303\251lit\303\251 :"));
   gtk_widget_show (WWlabelNiveauFiltre);
-  gtk_box_pack_start (GTK_BOX (WWhboxRecherche), WWlabelNiveauFiltre, FALSE, FALSE, 0);
+  gtk_table_attach (GTK_TABLE (WWtableRecherche), WWlabelNiveauFiltre, 0, 1, 1, 2,
+                    (GtkAttachOptions) (GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+  gtk_misc_set_alignment (GTK_MISC (WWlabelNiveauFiltre), 0, 0.5);
 
   WWcomboNiveau = gtk_combo_box_new_text ();
   gtk_widget_show (WWcomboNiveau);
-  gtk_box_pack_start (GTK_BOX (WWhboxRecherche), WWcomboNiveau, FALSE, FALSE, 0);
+  gtk_table_attach (GTK_TABLE (WWtableRecherche), WWcomboNiveau, 1, 2, 1, 2,
+                    (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
   gtk_combo_box_append_text (GTK_COMBO_BOX (WWcomboNiveau), _("Tous"));
   gtk_combo_box_append_text (GTK_COMBO_BOX (WWcomboNiveau), _("Standard"));
   gtk_combo_box_append_text (GTK_COMBO_BOX (WWcomboNiveau), _("Silver"));
   gtk_combo_box_append_text (GTK_COMBO_BOX (WWcomboNiveau), _("Gold"));
   gtk_combo_box_append_text (GTK_COMBO_BOX (WWcomboNiveau), _("Platinum"));
 
+  WWlabelTri = gtk_label_new (_("Tri :"));
+  gtk_widget_show (WWlabelTri);
+  gtk_table_attach (GTK_TABLE (WWtableRecherche), WWlabelTri, 2, 3, 1, 2,
+                    (GtkAttachOptions) (GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+  gtk_misc_set_alignment (GTK_MISC (WWlabelTri), 0, 0.5);
+
+  WWhboxTri = gtk_hbox_new (FALSE, 12);
+  gtk_widget_show (WWhboxTri);
+  gtk_table_attach (GTK_TABLE (WWtableRecherche), WWhboxTri, 3, 5, 1, 2,
+                    (GtkAttachOptions) (GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+
   WWradioTriCroissant = gtk_radio_button_new_with_mnemonic (NULL, _("Nom A-Z"));
   gtk_widget_show (WWradioTriCroissant);
-  gtk_box_pack_start (GTK_BOX (WWhboxRecherche), WWradioTriCroissant, FALSE, FALSE, 0);
+  gtk_box_pack_start (GTK_BOX (WWhboxTri), WWradioTriCroissant, FALSE, TRUE, 0);
   gtk_radio_button_set_group (GTK_RADIO_BUTTON (WWradioTriCroissant), WWradioTriCroissant_group);
   WWradioTriCroissant_group = gtk_radio_button_get_group (GTK_RADIO_BUTTON (WWradioTriCroissant));
   gtk_toggle_button_set_active (GTK_TOGGLE_BUTTON (WWradioTriCroissant), TRUE);
 
   WWradioTriDecroissant = gtk_radio_button_new_with_mnemonic (NULL, _("Nom Z-A"));
   gtk_widget_show (WWradioTriDecroissant);
-  gtk_box_pack_start (GTK_BOX (WWhboxRecherche), WWradioTriDecroissant, FALSE, FALSE, 0);
+  gtk_box_pack_start (GTK_BOX (WWhboxTri), WWradioTriDecroissant, FALSE, TRUE, 0);
   gtk_radio_button_set_group (GTK_RADIO_BUTTON (WWradioTriDecroissant), WWradioTriCroissant_group);
   WWradioTriCroissant_group = gtk_radio_button_get_group (GTK_RADIO_BUTTON (WWradioTriDecroissant));
 
-  WWboutonTrier = gtk_button_new_with_mnemonic (_("Trier"));
+  WWboutonTrier = gtk_button_new ();
   gtk_widget_show (WWboutonTrier);
-  gtk_box_pack_start (GTK_BOX (WWhboxRecherche), WWboutonTrier, FALSE, FALSE, 0);
+  gtk_table_attach (GTK_TABLE (WWtableRecherche), WWboutonTrier, 5, 6, 1, 2,
+                    (GtkAttachOptions) (GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+
+  WWboutonTrier_al = gtk_alignment_new (0.5, 0.5, 0, 0);
+  gtk_widget_show (WWboutonTrier_al);
+  gtk_container_add (GTK_CONTAINER (WWboutonTrier), WWboutonTrier_al);
+
+  WWboutonTrier_hb = gtk_hbox_new (FALSE, 4);
+  gtk_widget_show (WWboutonTrier_hb);
+  gtk_container_add (GTK_CONTAINER (WWboutonTrier_al), WWboutonTrier_hb);
+
+  WWboutonTrier_img = gtk_image_new_from_stock ("gtk-sort-ascending", GTK_ICON_SIZE_BUTTON);
+  gtk_widget_show (WWboutonTrier_img);
+  gtk_box_pack_start (GTK_BOX (WWboutonTrier_hb), WWboutonTrier_img, FALSE, TRUE, 0);
+
+  WWboutonTrier_lab = gtk_label_new (_("Trier"));
+  gtk_widget_show (WWboutonTrier_lab);
+  gtk_box_pack_start (GTK_BOX (WWboutonTrier_hb), WWboutonTrier_lab, FALSE, TRUE, 0);
+  gtk_misc_set_alignment (GTK_MISC (WWboutonTrier_lab), 0, 0.5);
+
+  WWframeRecherche_titre = gtk_label_new (_("<b><span foreground=\"#1F4E79\">Recherche / Tri</span></b>"));
+  gtk_widget_show (WWframeRecherche_titre);
+  gtk_frame_set_label_widget (GTK_FRAME (WWframeRecherche), WWframeRecherche_titre);
+  gtk_label_set_use_markup (GTK_LABEL (WWframeRecherche_titre), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (WWframeRecherche_titre), 0, 0.5);
+
+  WWframeListe = gtk_frame_new (NULL);
+  gtk_widget_show (WWframeListe);
+  gtk_box_pack_start (GTK_BOX (WWvboxGestionPassagers), WWframeListe, TRUE, TRUE, 0);
+
+  WWvboxListe = gtk_vbox_new (FALSE, 6);
+  gtk_widget_show (WWvboxListe);
+  gtk_container_add (GTK_CONTAINER (WWframeListe), WWvboxListe);
+  gtk_container_set_border_width (GTK_CONTAINER (WWvboxListe), 6);
 
   WWscrolledPassagers = gtk_scrolled_window_new (NULL, NULL);
   gtk_widget_show (WWscrolledPassagers);
-  gtk_box_pack_start (GTK_BOX (WWvboxGestionPassagers), WWscrolledPassagers, TRUE, TRUE, 0);
+  gtk_box_pack_start (GTK_BOX (WWvboxListe), WWscrolledPassagers, TRUE, TRUE, 0);
   gtk_scrolled_window_set_policy (GTK_SCROLLED_WINDOW (WWscrolledPassagers), GTK_POLICY_AUTOMATIC, GTK_POLICY_AUTOMATIC);
   gtk_scrolled_window_set_shadow_type (GTK_SCROLLED_WINDOW (WWscrolledPassagers), GTK_SHADOW_IN);
 
@@ -1903,27 +2146,109 @@ create_window_admin (void)
   gtk_container_add (GTK_CONTAINER (WWscrolledPassagers), WWtreeviewPassagers);
   gtk_tree_view_set_rules_hint (GTK_TREE_VIEW (WWtreeviewPassagers), TRUE);
 
-  WWhboxBoutons = gtk_hbutton_box_new ();
+  WWlabelNbPassagers = gtk_label_new (_("0 passager(s) trouv\303\251(s)"));
+  gtk_widget_show (WWlabelNbPassagers);
+  gtk_box_pack_start (GTK_BOX (WWvboxListe), WWlabelNbPassagers, FALSE, TRUE, 0);
+  gtk_misc_set_alignment (GTK_MISC (WWlabelNbPassagers), 0, 0.5);
+
+  WWframeListe_titre = gtk_label_new (_("<b><span foreground=\"#1F4E79\">Liste des passagers</span></b>"));
+  gtk_widget_show (WWframeListe_titre);
+  gtk_frame_set_label_widget (GTK_FRAME (WWframeListe), WWframeListe_titre);
+  gtk_label_set_use_markup (GTK_LABEL (WWframeListe_titre), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (WWframeListe_titre), 0, 0.5);
+
+  WWlabelMessage = gtk_label_new ("");
+  gtk_widget_show (WWlabelMessage);
+  gtk_box_pack_start (GTK_BOX (WWvboxGestionPassagers), WWlabelMessage, FALSE, TRUE, 0);
+  gtk_label_set_use_markup (GTK_LABEL (WWlabelMessage), TRUE);
+
+  WWhboxBoutons = gtk_hbox_new (TRUE, 12);
   gtk_widget_show (WWhboxBoutons);
   gtk_box_pack_start (GTK_BOX (WWvboxGestionPassagers), WWhboxBoutons, FALSE, TRUE, 0);
-  gtk_button_box_set_layout (GTK_BUTTON_BOX (WWhboxBoutons), GTK_BUTTONBOX_SPREAD);
-  gtk_box_set_spacing (GTK_BOX (WWhboxBoutons), 10);
 
-  WWboutonAjouter = gtk_button_new_with_mnemonic (_("Ajouter"));
+  WWboutonAjouter = gtk_button_new ();
   gtk_widget_show (WWboutonAjouter);
-  gtk_container_add (GTK_CONTAINER (WWhboxBoutons), WWboutonAjouter);
+  gtk_box_pack_start (GTK_BOX (WWhboxBoutons), WWboutonAjouter, TRUE, TRUE, 0);
 
-  WWboutonModifier = gtk_button_new_with_mnemonic (_("Modifier"));
+  WWboutonAjouter_al = gtk_alignment_new (0.5, 0.5, 0, 0);
+  gtk_widget_show (WWboutonAjouter_al);
+  gtk_container_add (GTK_CONTAINER (WWboutonAjouter), WWboutonAjouter_al);
+
+  WWboutonAjouter_hb = gtk_hbox_new (FALSE, 4);
+  gtk_widget_show (WWboutonAjouter_hb);
+  gtk_container_add (GTK_CONTAINER (WWboutonAjouter_al), WWboutonAjouter_hb);
+
+  WWboutonAjouter_img = gtk_image_new_from_stock ("gtk-add", GTK_ICON_SIZE_BUTTON);
+  gtk_widget_show (WWboutonAjouter_img);
+  gtk_box_pack_start (GTK_BOX (WWboutonAjouter_hb), WWboutonAjouter_img, FALSE, TRUE, 0);
+
+  WWboutonAjouter_lab = gtk_label_new (_("Ajouter"));
+  gtk_widget_show (WWboutonAjouter_lab);
+  gtk_box_pack_start (GTK_BOX (WWboutonAjouter_hb), WWboutonAjouter_lab, FALSE, TRUE, 0);
+  gtk_misc_set_alignment (GTK_MISC (WWboutonAjouter_lab), 0, 0.5);
+
+  WWboutonModifier = gtk_button_new ();
   gtk_widget_show (WWboutonModifier);
-  gtk_container_add (GTK_CONTAINER (WWhboxBoutons), WWboutonModifier);
+  gtk_box_pack_start (GTK_BOX (WWhboxBoutons), WWboutonModifier, TRUE, TRUE, 0);
 
-  WWboutonSupprimer = gtk_button_new_with_mnemonic (_("Supprimer"));
+  WWboutonModifier_al = gtk_alignment_new (0.5, 0.5, 0, 0);
+  gtk_widget_show (WWboutonModifier_al);
+  gtk_container_add (GTK_CONTAINER (WWboutonModifier), WWboutonModifier_al);
+
+  WWboutonModifier_hb = gtk_hbox_new (FALSE, 4);
+  gtk_widget_show (WWboutonModifier_hb);
+  gtk_container_add (GTK_CONTAINER (WWboutonModifier_al), WWboutonModifier_hb);
+
+  WWboutonModifier_img = gtk_image_new_from_stock ("gtk-edit", GTK_ICON_SIZE_BUTTON);
+  gtk_widget_show (WWboutonModifier_img);
+  gtk_box_pack_start (GTK_BOX (WWboutonModifier_hb), WWboutonModifier_img, FALSE, TRUE, 0);
+
+  WWboutonModifier_lab = gtk_label_new (_("Modifier"));
+  gtk_widget_show (WWboutonModifier_lab);
+  gtk_box_pack_start (GTK_BOX (WWboutonModifier_hb), WWboutonModifier_lab, FALSE, TRUE, 0);
+  gtk_misc_set_alignment (GTK_MISC (WWboutonModifier_lab), 0, 0.5);
+
+  WWboutonSupprimer = gtk_button_new ();
   gtk_widget_show (WWboutonSupprimer);
-  gtk_container_add (GTK_CONTAINER (WWhboxBoutons), WWboutonSupprimer);
+  gtk_box_pack_start (GTK_BOX (WWhboxBoutons), WWboutonSupprimer, TRUE, TRUE, 0);
 
-  WWboutonQuitter = gtk_button_new_with_mnemonic (_("Quitter"));
+  WWboutonSupprimer_al = gtk_alignment_new (0.5, 0.5, 0, 0);
+  gtk_widget_show (WWboutonSupprimer_al);
+  gtk_container_add (GTK_CONTAINER (WWboutonSupprimer), WWboutonSupprimer_al);
+
+  WWboutonSupprimer_hb = gtk_hbox_new (FALSE, 4);
+  gtk_widget_show (WWboutonSupprimer_hb);
+  gtk_container_add (GTK_CONTAINER (WWboutonSupprimer_al), WWboutonSupprimer_hb);
+
+  WWboutonSupprimer_img = gtk_image_new_from_stock ("gtk-delete", GTK_ICON_SIZE_BUTTON);
+  gtk_widget_show (WWboutonSupprimer_img);
+  gtk_box_pack_start (GTK_BOX (WWboutonSupprimer_hb), WWboutonSupprimer_img, FALSE, TRUE, 0);
+
+  WWboutonSupprimer_lab = gtk_label_new (_("Supprimer"));
+  gtk_widget_show (WWboutonSupprimer_lab);
+  gtk_box_pack_start (GTK_BOX (WWboutonSupprimer_hb), WWboutonSupprimer_lab, FALSE, TRUE, 0);
+  gtk_misc_set_alignment (GTK_MISC (WWboutonSupprimer_lab), 0, 0.5);
+
+  WWboutonQuitter = gtk_button_new ();
   gtk_widget_show (WWboutonQuitter);
-  gtk_container_add (GTK_CONTAINER (WWhboxBoutons), WWboutonQuitter);
+  gtk_box_pack_start (GTK_BOX (WWhboxBoutons), WWboutonQuitter, TRUE, TRUE, 0);
+
+  WWboutonQuitter_al = gtk_alignment_new (0.5, 0.5, 0, 0);
+  gtk_widget_show (WWboutonQuitter_al);
+  gtk_container_add (GTK_CONTAINER (WWboutonQuitter), WWboutonQuitter_al);
+
+  WWboutonQuitter_hb = gtk_hbox_new (FALSE, 4);
+  gtk_widget_show (WWboutonQuitter_hb);
+  gtk_container_add (GTK_CONTAINER (WWboutonQuitter_al), WWboutonQuitter_hb);
+
+  WWboutonQuitter_img = gtk_image_new_from_stock ("gtk-quit", GTK_ICON_SIZE_BUTTON);
+  gtk_widget_show (WWboutonQuitter_img);
+  gtk_box_pack_start (GTK_BOX (WWboutonQuitter_hb), WWboutonQuitter_img, FALSE, TRUE, 0);
+
+  WWboutonQuitter_lab = gtk_label_new (_("Quitter"));
+  gtk_widget_show (WWboutonQuitter_lab);
+  gtk_box_pack_start (GTK_BOX (WWboutonQuitter_hb), WWboutonQuitter_lab, FALSE, TRUE, 0);
+  gtk_misc_set_alignment (GTK_MISC (WWboutonQuitter_lab), 0, 0.5);
 
   window_admin_onglet3 = gtk_hbox_new (FALSE, 6);
   gtk_widget_show (window_admin_onglet3);
@@ -2939,23 +3264,54 @@ create_window_admin (void)
   gtk_widget_show (av_not1);
   gtk_container_add (GTK_CONTAINER (window_admin_vp6), av_not1);
 
-  av_vbox1 = gtk_vbox_new (FALSE, 0);
+  av_vbox1 = gtk_vbox_new (FALSE, 8);
   gtk_widget_show (av_vbox1);
   gtk_container_add (GTK_CONTAINER (av_not1), av_vbox1);
+  gtk_container_set_border_width (GTK_CONTAINER (av_vbox1), 10);
+
+  av_p1_entete = gtk_hbox_new (FALSE, 12);
+  gtk_widget_show (av_p1_entete);
+  gtk_box_pack_start (GTK_BOX (av_vbox1), av_p1_entete, FALSE, TRUE, 0);
+
+  av_p1_logo = gtk_image_new_from_stock ("gtk-media-forward", GTK_ICON_SIZE_DIALOG);
+  gtk_widget_show (av_p1_logo);
+  gtk_box_pack_start (GTK_BOX (av_p1_entete), av_p1_logo, FALSE, TRUE, 0);
+
+  av_p1_titres = gtk_vbox_new (FALSE, 2);
+  gtk_widget_show (av_p1_titres);
+  gtk_box_pack_start (GTK_BOX (av_p1_entete), av_p1_titres, TRUE, TRUE, 0);
+
+  av_p1_titre = gtk_label_new (_("<span size=\"x-large\" weight=\"bold\" foreground=\"#1F4E79\">Gestion des avions</span>"));
+  gtk_widget_show (av_p1_titre);
+  gtk_box_pack_start (GTK_BOX (av_p1_titres), av_p1_titre, FALSE, TRUE, 0);
+  gtk_label_set_use_markup (GTK_LABEL (av_p1_titre), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (av_p1_titre), 0, 0.5);
+
+  av_p1_sous_titre = gtk_label_new (_("<span foreground=\"#C0504D\">Gestion des avions \342\200\242 Carthage Airways</span>"));
+  gtk_widget_show (av_p1_sous_titre);
+  gtk_box_pack_start (GTK_BOX (av_p1_titres), av_p1_sous_titre, FALSE, TRUE, 0);
+  gtk_label_set_use_markup (GTK_LABEL (av_p1_sous_titre), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (av_p1_sous_titre), 0, 0.5);
+
+  av_p1_droite = gtk_label_new (_("Ajout, recherche et modification"));
+  gtk_widget_show (av_p1_droite);
+  gtk_box_pack_start (GTK_BOX (av_p1_entete), av_p1_droite, FALSE, TRUE, 0);
+  gtk_misc_set_alignment (GTK_MISC (av_p1_droite), 0, 0.5);
+
+  av_p1_sep = gtk_hseparator_new ();
+  gtk_widget_show (av_p1_sep);
+  gtk_box_pack_start (GTK_BOX (av_vbox1), av_p1_sep, FALSE, TRUE, 0);
 
   av_frame1 = gtk_frame_new (NULL);
   gtk_widget_show (av_frame1);
-  gtk_box_pack_start (GTK_BOX (av_vbox1), av_frame1, TRUE, TRUE, 0);
-  gtk_frame_set_shadow_type (GTK_FRAME (av_frame1), GTK_SHADOW_NONE);
+  gtk_box_pack_start (GTK_BOX (av_vbox1), av_frame1, FALSE, TRUE, 0);
 
-  av_tab1 = gtk_alignment_new (0.5, 0.5, 1, 1);
-  gtk_widget_show (av_tab1);
-  gtk_container_add (GTK_CONTAINER (av_frame1), av_tab1);
-  gtk_alignment_set_padding (GTK_ALIGNMENT (av_tab1), 0, 0, 12, 0);
-
-  avion_table1 = gtk_table_new (5, 4, FALSE);
+  avion_table1 = gtk_table_new (6, 4, FALSE);
   gtk_widget_show (avion_table1);
-  gtk_container_add (GTK_CONTAINER (av_tab1), avion_table1);
+  gtk_container_add (GTK_CONTAINER (av_frame1), avion_table1);
+  gtk_container_set_border_width (GTK_CONTAINER (avion_table1), 6);
+  gtk_table_set_row_spacings (GTK_TABLE (avion_table1), 6);
+  gtk_table_set_col_spacings (GTK_TABLE (avion_table1), 10);
 
   av_lab5 = gtk_label_new (_("Identifiant"));
   gtk_widget_show (av_lab5);
@@ -2964,12 +3320,24 @@ create_window_admin (void)
                     (GtkAttachOptions) (0), 0, 0);
   gtk_misc_set_alignment (GTK_MISC (av_lab5), 0, 0.5);
 
+  av_ent1 = gtk_entry_new ();
+  gtk_widget_show (av_ent1);
+  gtk_table_attach (GTK_TABLE (avion_table1), av_ent1, 1, 2, 0, 1,
+                    (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+
   av_lab6 = gtk_label_new (_("Mod\303\250le"));
   gtk_widget_show (av_lab6);
   gtk_table_attach (GTK_TABLE (avion_table1), av_lab6, 0, 1, 1, 2,
                     (GtkAttachOptions) (GTK_FILL),
                     (GtkAttachOptions) (0), 0, 0);
   gtk_misc_set_alignment (GTK_MISC (av_lab6), 0, 0.5);
+
+  av_ent2 = gtk_entry_new ();
+  gtk_widget_show (av_ent2);
+  gtk_table_attach (GTK_TABLE (avion_table1), av_ent2, 1, 2, 1, 2,
+                    (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
 
   av_lab7 = gtk_label_new (_("Places r\303\251serv\303\251es"));
   gtk_widget_show (av_lab7);
@@ -2978,19 +3346,13 @@ create_window_admin (void)
                     (GtkAttachOptions) (0), 0, 0);
   gtk_misc_set_alignment (GTK_MISC (av_lab7), 0, 0.5);
 
-  av_lab8 = gtk_label_new (_("Etat"));
-  gtk_widget_show (av_lab8);
-  gtk_table_attach (GTK_TABLE (avion_table1), av_lab8, 0, 1, 3, 4,
-                    (GtkAttachOptions) (GTK_FILL),
+  av_sb1_adj = gtk_adjustment_new (0, 0, 900, 1, 10, 0);
+  av_sb1 = gtk_spin_button_new (GTK_ADJUSTMENT (av_sb1_adj), 1, 0);
+  gtk_widget_show (av_sb1);
+  gtk_table_attach (GTK_TABLE (avion_table1), av_sb1, 1, 2, 2, 3,
+                    (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
                     (GtkAttachOptions) (0), 0, 0);
-  gtk_misc_set_alignment (GTK_MISC (av_lab8), 0, 0.5);
-
-  av_lab9 = gtk_label_new (_("Derni\303\250re r\303\251vision"));
-  gtk_widget_show (av_lab9);
-  gtk_table_attach (GTK_TABLE (avion_table1), av_lab9, 0, 1, 4, 5,
-                    (GtkAttachOptions) (GTK_FILL),
-                    (GtkAttachOptions) (0), 0, 0);
-  gtk_misc_set_alignment (GTK_MISC (av_lab9), 0, 0.5);
+  gtk_spin_button_set_numeric (GTK_SPIN_BUTTON (av_sb1), TRUE);
 
   av_lab10 = gtk_label_new (_("Immatriculation"));
   gtk_widget_show (av_lab10);
@@ -2999,12 +3361,26 @@ create_window_admin (void)
                     (GtkAttachOptions) (0), 0, 0);
   gtk_misc_set_alignment (GTK_MISC (av_lab10), 0, 0.5);
 
+  av_ent3 = gtk_entry_new ();
+  gtk_widget_show (av_ent3);
+  gtk_table_attach (GTK_TABLE (avion_table1), av_ent3, 3, 4, 0, 1,
+                    (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+
   av_lab11 = gtk_label_new (_("Capacit\303\251 max"));
   gtk_widget_show (av_lab11);
   gtk_table_attach (GTK_TABLE (avion_table1), av_lab11, 2, 3, 1, 2,
                     (GtkAttachOptions) (GTK_FILL),
                     (GtkAttachOptions) (0), 0, 0);
   gtk_misc_set_alignment (GTK_MISC (av_lab11), 0, 0.5);
+
+  av_sb_capacite_adj = gtk_adjustment_new (180, 1, 900, 1, 10, 0);
+  av_sb_capacite = gtk_spin_button_new (GTK_ADJUSTMENT (av_sb_capacite_adj), 1, 0);
+  gtk_widget_show (av_sb_capacite);
+  gtk_table_attach (GTK_TABLE (avion_table1), av_sb_capacite, 3, 4, 1, 2,
+                    (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+  gtk_spin_button_set_numeric (GTK_SPIN_BUTTON (av_sb_capacite), TRUE);
 
   av_lab12 = gtk_label_new (_("Places disponibles"));
   gtk_widget_show (av_lab12);
@@ -3013,12 +3389,90 @@ create_window_admin (void)
                     (GtkAttachOptions) (0), 0, 0);
   gtk_misc_set_alignment (GTK_MISC (av_lab12), 0, 0.5);
 
+  av_lab_dispo = gtk_label_new (_("\342\200\224"));
+  gtk_widget_show (av_lab_dispo);
+  gtk_table_attach (GTK_TABLE (avion_table1), av_lab_dispo, 3, 4, 2, 3,
+                    (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+  gtk_misc_set_alignment (GTK_MISC (av_lab_dispo), 0, 0.5);
+
+  av_lab8 = gtk_label_new (_("\303\211tat"));
+  gtk_widget_show (av_lab8);
+  gtk_table_attach (GTK_TABLE (avion_table1), av_lab8, 0, 1, 3, 4,
+                    (GtkAttachOptions) (GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+  gtk_misc_set_alignment (GTK_MISC (av_lab8), 0, 0.5);
+
+  av_hboxrb = gtk_hbox_new (FALSE, 12);
+  gtk_widget_show (av_hboxrb);
+  gtk_table_attach (GTK_TABLE (avion_table1), av_hboxrb, 1, 2, 3, 4,
+                    (GtkAttachOptions) (GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+
+  av_rb1 = gtk_radio_button_new_with_mnemonic (NULL, _("Op\303\251rationnel"));
+  gtk_widget_show (av_rb1);
+  gtk_box_pack_start (GTK_BOX (av_hboxrb), av_rb1, FALSE, TRUE, 0);
+  gtk_radio_button_set_group (GTK_RADIO_BUTTON (av_rb1), av_rb1_group);
+  av_rb1_group = gtk_radio_button_get_group (GTK_RADIO_BUTTON (av_rb1));
+  gtk_toggle_button_set_active (GTK_TOGGLE_BUTTON (av_rb1), TRUE);
+
+  av_rb2 = gtk_radio_button_new_with_mnemonic (NULL, _("En maintenance"));
+  gtk_widget_show (av_rb2);
+  gtk_box_pack_start (GTK_BOX (av_hboxrb), av_rb2, FALSE, TRUE, 0);
+  gtk_radio_button_set_group (GTK_RADIO_BUTTON (av_rb2), av_rb1_group);
+  av_rb1_group = gtk_radio_button_get_group (GTK_RADIO_BUTTON (av_rb2));
+
+  av_rb3 = gtk_radio_button_new_with_mnemonic (NULL, _("Indisponible"));
+  gtk_widget_show (av_rb3);
+  gtk_box_pack_start (GTK_BOX (av_hboxrb), av_rb3, FALSE, TRUE, 0);
+  gtk_radio_button_set_group (GTK_RADIO_BUTTON (av_rb3), av_rb1_group);
+  av_rb1_group = gtk_radio_button_get_group (GTK_RADIO_BUTTON (av_rb3));
+
   av_lab13 = gtk_label_new (_("Heures de vol"));
   gtk_widget_show (av_lab13);
   gtk_table_attach (GTK_TABLE (avion_table1), av_lab13, 2, 3, 3, 4,
                     (GtkAttachOptions) (GTK_FILL),
                     (GtkAttachOptions) (0), 0, 0);
   gtk_misc_set_alignment (GTK_MISC (av_lab13), 0, 0.5);
+
+  av_sb6_adj = gtk_adjustment_new (0, 0, 2000000, 1, 100, 0);
+  av_sb6 = gtk_spin_button_new (GTK_ADJUSTMENT (av_sb6_adj), 1, 0);
+  gtk_widget_show (av_sb6);
+  gtk_table_attach (GTK_TABLE (avion_table1), av_sb6, 3, 4, 3, 4,
+                    (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+  gtk_spin_button_set_numeric (GTK_SPIN_BUTTON (av_sb6), TRUE);
+
+  av_lab9 = gtk_label_new (_("Derni\303\250re r\303\251vision"));
+  gtk_widget_show (av_lab9);
+  gtk_table_attach (GTK_TABLE (avion_table1), av_lab9, 0, 1, 4, 5,
+                    (GtkAttachOptions) (GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+  gtk_misc_set_alignment (GTK_MISC (av_lab9), 0, 0.5);
+
+  av_hbox1 = gtk_hbox_new (FALSE, 4);
+  gtk_widget_show (av_hbox1);
+  gtk_table_attach (GTK_TABLE (avion_table1), av_hbox1, 1, 2, 4, 5,
+                    (GtkAttachOptions) (GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+
+  av_sb2_adj = gtk_adjustment_new (1, 1, 31, 1, 10, 0);
+  av_sb2 = gtk_spin_button_new (GTK_ADJUSTMENT (av_sb2_adj), 1, 0);
+  gtk_widget_show (av_sb2);
+  gtk_box_pack_start (GTK_BOX (av_hbox1), av_sb2, FALSE, TRUE, 0);
+  gtk_spin_button_set_numeric (GTK_SPIN_BUTTON (av_sb2), TRUE);
+
+  av_sb3_adj = gtk_adjustment_new (1, 1, 12, 1, 10, 0);
+  av_sb3 = gtk_spin_button_new (GTK_ADJUSTMENT (av_sb3_adj), 1, 0);
+  gtk_widget_show (av_sb3);
+  gtk_box_pack_start (GTK_BOX (av_hbox1), av_sb3, FALSE, TRUE, 0);
+  gtk_spin_button_set_numeric (GTK_SPIN_BUTTON (av_sb3), TRUE);
+
+  av_sb4_adj = gtk_adjustment_new (2026, 2000, 2100, 1, 10, 0);
+  av_sb4 = gtk_spin_button_new (GTK_ADJUSTMENT (av_sb4_adj), 1, 0);
+  gtk_widget_show (av_sb4);
+  gtk_box_pack_start (GTK_BOX (av_hbox1), av_sb4, FALSE, TRUE, 0);
+  gtk_spin_button_set_numeric (GTK_SPIN_BUTTON (av_sb4), TRUE);
 
   av_lab14 = gtk_label_new (_("Prochaine \303\251ch\303\251ance"));
   gtk_widget_show (av_lab14);
@@ -3027,540 +3481,885 @@ create_window_admin (void)
                     (GtkAttachOptions) (0), 0, 0);
   gtk_misc_set_alignment (GTK_MISC (av_lab14), 0, 0.5);
 
-  av_ent1 = gtk_entry_new ();
-  gtk_widget_show (av_ent1);
-  gtk_table_attach (GTK_TABLE (avion_table1), av_ent1, 1, 2, 0, 1,
-                    (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
-                    (GtkAttachOptions) (0), 0, 0);
-  gtk_entry_set_invisible_char (GTK_ENTRY (av_ent1), 8226);
-
-  av_ent2 = gtk_entry_new ();
-  gtk_widget_show (av_ent2);
-  gtk_table_attach (GTK_TABLE (avion_table1), av_ent2, 1, 2, 1, 2,
-                    (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
-                    (GtkAttachOptions) (0), 0, 0);
-  gtk_entry_set_invisible_char (GTK_ENTRY (av_ent2), 8226);
-
-  av_sb1_adj = gtk_adjustment_new (1, 0, 900, 1, 10, 10);
-  av_sb1 = gtk_spin_button_new (GTK_ADJUSTMENT (av_sb1_adj), 1, 0);
-  gtk_widget_show (av_sb1);
-  gtk_table_attach (GTK_TABLE (avion_table1), av_sb1, 1, 2, 2, 3,
-                    (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
-                    (GtkAttachOptions) (0), 0, 0);
-
-  av_hbox1 = gtk_hbox_new (FALSE, 0);
-  gtk_widget_show (av_hbox1);
-  gtk_table_attach (GTK_TABLE (avion_table1), av_hbox1, 1, 2, 4, 5,
-                    (GtkAttachOptions) (GTK_FILL),
-                    (GtkAttachOptions) (GTK_FILL), 0, 0);
-
-  av_sb2_adj = gtk_adjustment_new (1, 1, 31, 1, 10, 10);
-  av_sb2 = gtk_spin_button_new (GTK_ADJUSTMENT (av_sb2_adj), 1, 0);
-  gtk_widget_show (av_sb2);
-  gtk_box_pack_start (GTK_BOX (av_hbox1), av_sb2, TRUE, TRUE, 0);
-
-  av_sb3_adj = gtk_adjustment_new (1, 1, 12, 1, 10, 10);
-  av_sb3 = gtk_spin_button_new (GTK_ADJUSTMENT (av_sb3_adj), 1, 0);
-  gtk_widget_show (av_sb3);
-  gtk_box_pack_start (GTK_BOX (av_hbox1), av_sb3, TRUE, TRUE, 0);
-
-  av_sb4_adj = gtk_adjustment_new (2000, 2000, 2100, 1, 10, 10);
-  av_sb4 = gtk_spin_button_new (GTK_ADJUSTMENT (av_sb4_adj), 1, 0);
-  gtk_widget_show (av_sb4);
-  gtk_box_pack_start (GTK_BOX (av_hbox1), av_sb4, TRUE, TRUE, 0);
-
-  av_ent3 = gtk_entry_new ();
-  gtk_widget_show (av_ent3);
-  gtk_table_attach (GTK_TABLE (avion_table1), av_ent3, 3, 4, 0, 1,
-                    (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
-                    (GtkAttachOptions) (0), 0, 0);
-  gtk_entry_set_invisible_char (GTK_ENTRY (av_ent3), 8226);
-
-  av_lab15 = gtk_label_new ("");
-  gtk_widget_show (av_lab15);
-  gtk_table_attach (GTK_TABLE (avion_table1), av_lab15, 3, 4, 1, 2,
-                    (GtkAttachOptions) (GTK_FILL),
-                    (GtkAttachOptions) (0), 0, 0);
-  gtk_misc_set_alignment (GTK_MISC (av_lab15), 0, 0.5);
-
-  av_sb5_adj = gtk_adjustment_new (1, 0, 900, 1, 10, 10);
-  av_sb5 = gtk_spin_button_new (GTK_ADJUSTMENT (av_sb5_adj), 1, 0);
-  gtk_widget_show (av_sb5);
-  gtk_table_attach (GTK_TABLE (avion_table1), av_sb5, 3, 4, 2, 3,
-                    (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
-                    (GtkAttachOptions) (0), 0, 0);
-
-  av_sb6_adj = gtk_adjustment_new (1, 0, 2000000, 1, 10, 10);
-  av_sb6 = gtk_spin_button_new (GTK_ADJUSTMENT (av_sb6_adj), 1, 0);
-  gtk_widget_show (av_sb6);
-  gtk_table_attach (GTK_TABLE (avion_table1), av_sb6, 3, 4, 3, 4,
-                    (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
-                    (GtkAttachOptions) (0), 0, 0);
-
-  av_hbox2 = gtk_hbox_new (FALSE, 0);
+  av_hbox2 = gtk_hbox_new (FALSE, 4);
   gtk_widget_show (av_hbox2);
   gtk_table_attach (GTK_TABLE (avion_table1), av_hbox2, 3, 4, 4, 5,
                     (GtkAttachOptions) (GTK_FILL),
-                    (GtkAttachOptions) (GTK_FILL), 0, 0);
+                    (GtkAttachOptions) (0), 0, 0);
 
-  av_sb7_adj = gtk_adjustment_new (1, 1, 31, 1, 10, 10);
+  av_sb7_adj = gtk_adjustment_new (1, 1, 31, 1, 10, 0);
   av_sb7 = gtk_spin_button_new (GTK_ADJUSTMENT (av_sb7_adj), 1, 0);
   gtk_widget_show (av_sb7);
-  gtk_box_pack_start (GTK_BOX (av_hbox2), av_sb7, TRUE, TRUE, 0);
+  gtk_box_pack_start (GTK_BOX (av_hbox2), av_sb7, FALSE, TRUE, 0);
+  gtk_spin_button_set_numeric (GTK_SPIN_BUTTON (av_sb7), TRUE);
 
-  av_sb8_adj = gtk_adjustment_new (1, 1, 12, 1, 10, 10);
+  av_sb8_adj = gtk_adjustment_new (1, 1, 12, 1, 10, 0);
   av_sb8 = gtk_spin_button_new (GTK_ADJUSTMENT (av_sb8_adj), 1, 0);
   gtk_widget_show (av_sb8);
-  gtk_box_pack_start (GTK_BOX (av_hbox2), av_sb8, TRUE, TRUE, 0);
+  gtk_box_pack_start (GTK_BOX (av_hbox2), av_sb8, FALSE, TRUE, 0);
+  gtk_spin_button_set_numeric (GTK_SPIN_BUTTON (av_sb8), TRUE);
 
-  av_sb9_adj = gtk_adjustment_new (2026, 2026, 2100, 1, 10, 10);
+  av_sb9_adj = gtk_adjustment_new (2027, 2000, 2100, 1, 10, 0);
   av_sb9 = gtk_spin_button_new (GTK_ADJUSTMENT (av_sb9_adj), 1, 0);
   gtk_widget_show (av_sb9);
-  gtk_box_pack_start (GTK_BOX (av_hbox2), av_sb9, TRUE, TRUE, 0);
+  gtk_box_pack_start (GTK_BOX (av_hbox2), av_sb9, FALSE, TRUE, 0);
+  gtk_spin_button_set_numeric (GTK_SPIN_BUTTON (av_sb9), TRUE);
 
-  av_hboxrb = gtk_hbox_new (FALSE, 0);
-  gtk_widget_show (av_hboxrb);
-  gtk_table_attach (GTK_TABLE (avion_table1), av_hboxrb, 1, 2, 3, 4,
-                    (GtkAttachOptions) (GTK_FILL),
-                    (GtkAttachOptions) (GTK_FILL), 0, 0);
+  av_hbox_ajout = gtk_hbox_new (FALSE, 10);
+  gtk_widget_show (av_hbox_ajout);
+  gtk_table_attach (GTK_TABLE (avion_table1), av_hbox_ajout, 0, 4, 5, 6,
+                    (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
 
-  av_rb1 = gtk_radio_button_new_with_mnemonic (NULL, _("Op\303\251rationnel"));
-  gtk_widget_show (av_rb1);
-  gtk_box_pack_start (GTK_BOX (av_hboxrb), av_rb1, FALSE, FALSE, 0);
-  gtk_radio_button_set_group (GTK_RADIO_BUTTON (av_rb1), av_rb1_group);
-  av_rb1_group = gtk_radio_button_get_group (GTK_RADIO_BUTTON (av_rb1));
-
-  av_rb2 = gtk_radio_button_new_with_mnemonic (NULL, _("En maintenance"));
-  gtk_widget_show (av_rb2);
-  gtk_box_pack_start (GTK_BOX (av_hboxrb), av_rb2, FALSE, FALSE, 0);
-  gtk_radio_button_set_group (GTK_RADIO_BUTTON (av_rb2), av_rb1_group);
-  av_rb1_group = gtk_radio_button_get_group (GTK_RADIO_BUTTON (av_rb2));
-
-  av_rb3 = gtk_radio_button_new_with_mnemonic (NULL, _("Indisponible"));
-  gtk_widget_show (av_rb3);
-  gtk_box_pack_start (GTK_BOX (av_hboxrb), av_rb3, FALSE, FALSE, 0);
-  gtk_radio_button_set_group (GTK_RADIO_BUTTON (av_rb3), av_rb1_group);
-  av_rb1_group = gtk_radio_button_get_group (GTK_RADIO_BUTTON (av_rb3));
-
-  av_lab4 = gtk_label_new (_("<b>Informations des avions</b>"));
-  gtk_widget_show (av_lab4);
-  gtk_frame_set_label_widget (GTK_FRAME (av_frame1), av_lab4);
-  gtk_label_set_use_markup (GTK_LABEL (av_lab4), TRUE);
+  av_lab_message = gtk_label_new ("");
+  gtk_widget_show (av_lab_message);
+  gtk_box_pack_start (GTK_BOX (av_hbox_ajout), av_lab_message, TRUE, TRUE, 0);
+  gtk_label_set_use_markup (GTK_LABEL (av_lab_message), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (av_lab_message), 0, 0.5);
 
   av_but1 = gtk_button_new ();
   gtk_widget_show (av_but1);
-  gtk_box_pack_start (GTK_BOX (av_vbox1), av_but1, FALSE, FALSE, 0);
+  gtk_box_pack_start (GTK_BOX (av_hbox_ajout), av_but1, FALSE, TRUE, 0);
 
-  avion_alignment11 = gtk_alignment_new (0.5, 0.5, 0, 0);
-  gtk_widget_show (avion_alignment11);
-  gtk_container_add (GTK_CONTAINER (av_but1), avion_alignment11);
+  av_but1_al = gtk_alignment_new (0.5, 0.5, 0, 0);
+  gtk_widget_show (av_but1_al);
+  gtk_container_add (GTK_CONTAINER (av_but1), av_but1_al);
 
-  avion_hbox19 = gtk_hbox_new (FALSE, 2);
-  gtk_widget_show (avion_hbox19);
-  gtk_container_add (GTK_CONTAINER (avion_alignment11), avion_hbox19);
+  av_but1_hb = gtk_hbox_new (FALSE, 4);
+  gtk_widget_show (av_but1_hb);
+  gtk_container_add (GTK_CONTAINER (av_but1_al), av_but1_hb);
 
-  avion_image8 = gtk_image_new_from_stock ("gtk-add", GTK_ICON_SIZE_BUTTON);
-  gtk_widget_show (avion_image8);
-  gtk_box_pack_start (GTK_BOX (avion_hbox19), avion_image8, FALSE, FALSE, 0);
+  av_but1_img = gtk_image_new_from_stock ("gtk-add", GTK_ICON_SIZE_BUTTON);
+  gtk_widget_show (av_but1_img);
+  gtk_box_pack_start (GTK_BOX (av_but1_hb), av_but1_img, FALSE, TRUE, 0);
 
-  avion_label54 = gtk_label_new_with_mnemonic (_("Ajouter"));
-  gtk_widget_show (avion_label54);
-  gtk_box_pack_start (GTK_BOX (avion_hbox19), avion_label54, FALSE, FALSE, 0);
+  av_but1_lab = gtk_label_new (_("Ajouter"));
+  gtk_widget_show (av_but1_lab);
+  gtk_box_pack_start (GTK_BOX (av_but1_hb), av_but1_lab, FALSE, TRUE, 0);
+  gtk_misc_set_alignment (GTK_MISC (av_but1_lab), 0, 0.5);
+
+  av_frame1_titre = gtk_label_new (_("<b><span foreground=\"#1F4E79\">Informations des avions</span></b>"));
+  gtk_widget_show (av_frame1_titre);
+  gtk_frame_set_label_widget (GTK_FRAME (av_frame1), av_frame1_titre);
+  gtk_label_set_use_markup (GTK_LABEL (av_frame1_titre), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (av_frame1_titre), 0, 0.5);
 
   av_frame2 = gtk_frame_new (NULL);
   gtk_widget_show (av_frame2);
-  gtk_box_pack_start (GTK_BOX (av_vbox1), av_frame2, TRUE, TRUE, 0);
-  gtk_frame_set_shadow_type (GTK_FRAME (av_frame2), GTK_SHADOW_NONE);
+  gtk_box_pack_start (GTK_BOX (av_vbox1), av_frame2, FALSE, TRUE, 0);
 
-  av_tab2 = gtk_alignment_new (0.5, 0.5, 1, 1);
-  gtk_widget_show (av_tab2);
-  gtk_container_add (GTK_CONTAINER (av_frame2), av_tab2);
-  gtk_alignment_set_padding (GTK_ALIGNMENT (av_tab2), 0, 0, 12, 0);
-
-  av_vbox2 = gtk_vbox_new (FALSE, 0);
-  gtk_widget_show (av_vbox2);
-  gtk_container_add (GTK_CONTAINER (av_tab2), av_vbox2);
-
-  av_hbox8 = gtk_hbox_new (FALSE, 0);
-  gtk_widget_show (av_hbox8);
-  gtk_box_pack_start (GTK_BOX (av_vbox2), av_hbox8, TRUE, TRUE, 0);
+  av_t_recherche = gtk_table_new (2, 7, FALSE);
+  gtk_widget_show (av_t_recherche);
+  gtk_container_add (GTK_CONTAINER (av_frame2), av_t_recherche);
+  gtk_container_set_border_width (GTK_CONTAINER (av_t_recherche), 6);
+  gtk_table_set_row_spacings (GTK_TABLE (av_t_recherche), 6);
+  gtk_table_set_col_spacings (GTK_TABLE (av_t_recherche), 10);
 
   av_lab17 = gtk_label_new (_("Recherche"));
   gtk_widget_show (av_lab17);
-  gtk_box_pack_start (GTK_BOX (av_hbox8), av_lab17, FALSE, FALSE, 0);
+  gtk_table_attach (GTK_TABLE (av_t_recherche), av_lab17, 0, 1, 0, 1,
+                    (GtkAttachOptions) (GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+  gtk_misc_set_alignment (GTK_MISC (av_lab17), 0, 0.5);
 
   av_ent4 = gtk_entry_new ();
   gtk_widget_show (av_ent4);
-  gtk_box_pack_start (GTK_BOX (av_hbox8), av_ent4, TRUE, TRUE, 0);
-  gtk_entry_set_invisible_char (GTK_ENTRY (av_ent4), 8226);
+  gtk_table_attach (GTK_TABLE (av_t_recherche), av_ent4, 1, 6, 0, 1,
+                    (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
 
-  av_but5 = gtk_button_new_with_mnemonic (_("Rechercher"));
+  av_but5 = gtk_button_new ();
   gtk_widget_show (av_but5);
-  gtk_box_pack_start (GTK_BOX (av_hbox8), av_but5, FALSE, FALSE, 0);
+  gtk_table_attach (GTK_TABLE (av_t_recherche), av_but5, 6, 7, 0, 1,
+                    (GtkAttachOptions) (GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
 
-  av_hbox9 = gtk_hbox_new (FALSE, 0);
-  gtk_widget_show (av_hbox9);
-  gtk_box_pack_start (GTK_BOX (av_vbox2), av_hbox9, TRUE, TRUE, 0);
+  av_but5_al = gtk_alignment_new (0.5, 0.5, 0, 0);
+  gtk_widget_show (av_but5_al);
+  gtk_container_add (GTK_CONTAINER (av_but5), av_but5_al);
+
+  av_but5_hb = gtk_hbox_new (FALSE, 4);
+  gtk_widget_show (av_but5_hb);
+  gtk_container_add (GTK_CONTAINER (av_but5_al), av_but5_hb);
+
+  av_but5_img = gtk_image_new_from_stock ("gtk-find", GTK_ICON_SIZE_BUTTON);
+  gtk_widget_show (av_but5_img);
+  gtk_box_pack_start (GTK_BOX (av_but5_hb), av_but5_img, FALSE, TRUE, 0);
+
+  av_but5_lab = gtk_label_new (_("Rechercher"));
+  gtk_widget_show (av_but5_lab);
+  gtk_box_pack_start (GTK_BOX (av_but5_hb), av_but5_lab, FALSE, TRUE, 0);
+  gtk_misc_set_alignment (GTK_MISC (av_but5_lab), 0, 0.5);
 
   av_lab18 = gtk_label_new (_("Mod\303\250le"));
   gtk_widget_show (av_lab18);
-  gtk_box_pack_start (GTK_BOX (av_hbox9), av_lab18, FALSE, FALSE, 0);
+  gtk_table_attach (GTK_TABLE (av_t_recherche), av_lab18, 0, 1, 1, 2,
+                    (GtkAttachOptions) (GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+  gtk_misc_set_alignment (GTK_MISC (av_lab18), 0, 0.5);
 
   av_ent5 = gtk_entry_new ();
   gtk_widget_show (av_ent5);
-  gtk_box_pack_start (GTK_BOX (av_hbox9), av_ent5, TRUE, TRUE, 0);
-  gtk_entry_set_invisible_char (GTK_ENTRY (av_ent5), 8226);
+  gtk_table_attach (GTK_TABLE (av_t_recherche), av_ent5, 1, 2, 1, 2,
+                    (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
 
   av_lab19 = gtk_label_new (_("Capacit\303\251 min"));
   gtk_widget_show (av_lab19);
-  gtk_box_pack_start (GTK_BOX (av_hbox9), av_lab19, FALSE, FALSE, 0);
+  gtk_table_attach (GTK_TABLE (av_t_recherche), av_lab19, 2, 3, 1, 2,
+                    (GtkAttachOptions) (GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+  gtk_misc_set_alignment (GTK_MISC (av_lab19), 0, 0.5);
 
-  av_sb10_adj = gtk_adjustment_new (1, 0, 900, 1, 10, 10);
+  av_sb10_adj = gtk_adjustment_new (1, 0, 900, 1, 10, 0);
   av_sb10 = gtk_spin_button_new (GTK_ADJUSTMENT (av_sb10_adj), 1, 0);
   gtk_widget_show (av_sb10);
-  gtk_box_pack_start (GTK_BOX (av_hbox9), av_sb10, TRUE, TRUE, 0);
+  gtk_table_attach (GTK_TABLE (av_t_recherche), av_sb10, 3, 4, 1, 2,
+                    (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+  gtk_spin_button_set_numeric (GTK_SPIN_BUTTON (av_sb10), TRUE);
 
-  av_lab20 = gtk_label_new (_("Etat"));
+  av_lab20 = gtk_label_new (_("\303\211tat"));
   gtk_widget_show (av_lab20);
-  gtk_box_pack_start (GTK_BOX (av_hbox9), av_lab20, FALSE, FALSE, 0);
+  gtk_table_attach (GTK_TABLE (av_t_recherche), av_lab20, 4, 5, 1, 2,
+                    (GtkAttachOptions) (GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+  gtk_misc_set_alignment (GTK_MISC (av_lab20), 0, 0.5);
 
   av_cb2 = gtk_combo_box_new_text ();
   gtk_widget_show (av_cb2);
-  gtk_box_pack_start (GTK_BOX (av_hbox9), av_cb2, TRUE, TRUE, 0);
-  gtk_widget_set_size_request (av_cb2, 110, 9);
+  gtk_table_attach (GTK_TABLE (av_t_recherche), av_cb2, 5, 6, 1, 2,
+                    (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+  gtk_combo_box_append_text (GTK_COMBO_BOX (av_cb2), _("Tous"));
   gtk_combo_box_append_text (GTK_COMBO_BOX (av_cb2), _("Op\303\251rationnel"));
   gtk_combo_box_append_text (GTK_COMBO_BOX (av_cb2), _("En maintenance"));
   gtk_combo_box_append_text (GTK_COMBO_BOX (av_cb2), _("Indisponible"));
-  gtk_combo_box_append_text (GTK_COMBO_BOX (av_cb2), _("Tous"));
 
-  av_but6 = gtk_button_new_with_mnemonic (_("Filtrer"));
+  av_but6 = gtk_button_new ();
   gtk_widget_show (av_but6);
-  gtk_box_pack_start (GTK_BOX (av_hbox9), av_but6, FALSE, FALSE, 0);
+  gtk_table_attach (GTK_TABLE (av_t_recherche), av_but6, 6, 7, 1, 2,
+                    (GtkAttachOptions) (GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
 
-  av_lab16 = gtk_label_new (_("<b>Recherche/Filtre</b>"));
-  gtk_widget_show (av_lab16);
-  gtk_frame_set_label_widget (GTK_FRAME (av_frame2), av_lab16);
-  gtk_label_set_use_markup (GTK_LABEL (av_lab16), TRUE);
+  av_but6_al = gtk_alignment_new (0.5, 0.5, 0, 0);
+  gtk_widget_show (av_but6_al);
+  gtk_container_add (GTK_CONTAINER (av_but6), av_but6_al);
 
-  av_sw1 = gtk_scrolled_window_new (NULL, NULL);
-  gtk_widget_show (av_sw1);
-  gtk_box_pack_start (GTK_BOX (av_vbox1), av_sw1, TRUE, TRUE, 0);
+  av_but6_hb = gtk_hbox_new (FALSE, 4);
+  gtk_widget_show (av_but6_hb);
+  gtk_container_add (GTK_CONTAINER (av_but6_al), av_but6_hb);
+
+  av_but6_img = gtk_image_new_from_stock ("gtk-apply", GTK_ICON_SIZE_BUTTON);
+  gtk_widget_show (av_but6_img);
+  gtk_box_pack_start (GTK_BOX (av_but6_hb), av_but6_img, FALSE, TRUE, 0);
+
+  av_but6_lab = gtk_label_new (_("Filtrer"));
+  gtk_widget_show (av_but6_lab);
+  gtk_box_pack_start (GTK_BOX (av_but6_hb), av_but6_lab, FALSE, TRUE, 0);
+  gtk_misc_set_alignment (GTK_MISC (av_but6_lab), 0, 0.5);
+
+  av_frame2_titre = gtk_label_new (_("<b><span foreground=\"#1F4E79\">Recherche / Filtre</span></b>"));
+  gtk_widget_show (av_frame2_titre);
+  gtk_frame_set_label_widget (GTK_FRAME (av_frame2), av_frame2_titre);
+  gtk_label_set_use_markup (GTK_LABEL (av_frame2_titre), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (av_frame2_titre), 0, 0.5);
+
+  av_paned = gtk_hpaned_new ();
+  gtk_widget_show (av_paned);
+  gtk_box_pack_start (GTK_BOX (av_vbox1), av_paned, TRUE, TRUE, 0);
+  gtk_paned_set_position (GTK_PANED (av_paned), 560);
+
+  av_f_liste = gtk_frame_new (NULL);
+  gtk_widget_show (av_f_liste);
+  gtk_paned_pack1 (GTK_PANED (av_paned), av_f_liste, TRUE, TRUE);
+
+  av_v_liste = gtk_vbox_new (FALSE, 6);
+  gtk_widget_show (av_v_liste);
+  gtk_container_add (GTK_CONTAINER (av_f_liste), av_v_liste);
+  gtk_container_set_border_width (GTK_CONTAINER (av_v_liste), 6);
+
+  av_tv1_sw = gtk_scrolled_window_new (NULL, NULL);
+  gtk_widget_show (av_tv1_sw);
+  gtk_box_pack_start (GTK_BOX (av_v_liste), av_tv1_sw, TRUE, TRUE, 0);
+  gtk_scrolled_window_set_policy (GTK_SCROLLED_WINDOW (av_tv1_sw), GTK_POLICY_AUTOMATIC, GTK_POLICY_AUTOMATIC);
+  gtk_scrolled_window_set_shadow_type (GTK_SCROLLED_WINDOW (av_tv1_sw), GTK_SHADOW_IN);
 
   av_tv1 = gtk_tree_view_new ();
   gtk_widget_show (av_tv1);
-  gtk_container_add (GTK_CONTAINER (av_sw1), av_tv1);
+  gtk_container_add (GTK_CONTAINER (av_tv1_sw), av_tv1);
+  gtk_tree_view_set_rules_hint (GTK_TREE_VIEW (av_tv1), TRUE);
 
-  av_vbox3 = gtk_vbox_new (FALSE, 0);
+  av_lab_nb = gtk_label_new (_("0 avion(s) trouv\303\251(s)"));
+  gtk_widget_show (av_lab_nb);
+  gtk_box_pack_start (GTK_BOX (av_v_liste), av_lab_nb, FALSE, TRUE, 0);
+  gtk_misc_set_alignment (GTK_MISC (av_lab_nb), 0, 0.5);
+
+  av_f_liste_titre = gtk_label_new (_("<b><span foreground=\"#1F4E79\">Liste des avions</span></b>"));
+  gtk_widget_show (av_f_liste_titre);
+  gtk_frame_set_label_widget (GTK_FRAME (av_f_liste), av_f_liste_titre);
+  gtk_label_set_use_markup (GTK_LABEL (av_f_liste_titre), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (av_f_liste_titre), 0, 0.5);
+
+  av_f_details = gtk_frame_new (NULL);
+  gtk_widget_show (av_f_details);
+  gtk_paned_pack2 (GTK_PANED (av_paned), av_f_details, TRUE, TRUE);
+
+  av_v_details = gtk_vbox_new (FALSE, 6);
+  gtk_widget_show (av_v_details);
+  gtk_container_add (GTK_CONTAINER (av_f_details), av_v_details);
+  gtk_container_set_border_width (GTK_CONTAINER (av_v_details), 6);
+
+  av_carte = gtk_hbox_new (FALSE, 12);
+  gtk_widget_show (av_carte);
+  gtk_box_pack_start (GTK_BOX (av_v_details), av_carte, FALSE, TRUE, 0);
+
+  av_image_etat = gtk_image_new_from_stock ("gtk-dialog-question", GTK_ICON_SIZE_DIALOG);
+  gtk_widget_show (av_image_etat);
+  gtk_box_pack_start (GTK_BOX (av_carte), av_image_etat, FALSE, TRUE, 0);
+
+  av_carte_txt = gtk_vbox_new (FALSE, 2);
+  gtk_widget_show (av_carte_txt);
+  gtk_box_pack_start (GTK_BOX (av_carte), av_carte_txt, TRUE, TRUE, 0);
+
+  av_val_titre = gtk_label_new (_("S\303\251lectionnez un avion dans la liste"));
+  gtk_widget_show (av_val_titre);
+  gtk_box_pack_start (GTK_BOX (av_carte_txt), av_val_titre, FALSE, TRUE, 0);
+  gtk_label_set_use_markup (GTK_LABEL (av_val_titre), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (av_val_titre), 0, 0.5);
+
+  av_val_resume = gtk_label_new ("");
+  gtk_widget_show (av_val_resume);
+  gtk_box_pack_start (GTK_BOX (av_carte_txt), av_val_resume, FALSE, TRUE, 0);
+  gtk_label_set_use_markup (GTK_LABEL (av_val_resume), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (av_val_resume), 0, 0.5);
+
+  av_sep_det = gtk_hseparator_new ();
+  gtk_widget_show (av_sep_det);
+  gtk_box_pack_start (GTK_BOX (av_v_details), av_sep_det, FALSE, TRUE, 0);
+
+  av_t_details = gtk_table_new (10, 2, FALSE);
+  gtk_widget_show (av_t_details);
+  gtk_box_pack_start (GTK_BOX (av_v_details), av_t_details, FALSE, TRUE, 0);
+  gtk_table_set_row_spacings (GTK_TABLE (av_t_details), 2);
+  gtk_table_set_col_spacings (GTK_TABLE (av_t_details), 16);
+
+  av_l_id = gtk_label_new (_("ID"));
+  gtk_widget_show (av_l_id);
+  gtk_table_attach (GTK_TABLE (av_t_details), av_l_id, 0, 1, 0, 1,
+                    (GtkAttachOptions) (GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+  gtk_misc_set_alignment (GTK_MISC (av_l_id), 0, 0.5);
+
+  av_val_id = gtk_label_new (_("\342\200\224"));
+  gtk_widget_show (av_val_id);
+  gtk_table_attach (GTK_TABLE (av_t_details), av_val_id, 1, 2, 0, 1,
+                    (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+  gtk_label_set_use_markup (GTK_LABEL (av_val_id), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (av_val_id), 0, 0.5);
+
+  av_l_immat = gtk_label_new (_("Immatriculation"));
+  gtk_widget_show (av_l_immat);
+  gtk_table_attach (GTK_TABLE (av_t_details), av_l_immat, 0, 1, 1, 2,
+                    (GtkAttachOptions) (GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+  gtk_misc_set_alignment (GTK_MISC (av_l_immat), 0, 0.5);
+
+  av_val_immat = gtk_label_new (_("\342\200\224"));
+  gtk_widget_show (av_val_immat);
+  gtk_table_attach (GTK_TABLE (av_t_details), av_val_immat, 1, 2, 1, 2,
+                    (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+  gtk_label_set_use_markup (GTK_LABEL (av_val_immat), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (av_val_immat), 0, 0.5);
+
+  av_l_modele = gtk_label_new (_("Mod\303\250le"));
+  gtk_widget_show (av_l_modele);
+  gtk_table_attach (GTK_TABLE (av_t_details), av_l_modele, 0, 1, 2, 3,
+                    (GtkAttachOptions) (GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+  gtk_misc_set_alignment (GTK_MISC (av_l_modele), 0, 0.5);
+
+  av_val_modele = gtk_label_new (_("\342\200\224"));
+  gtk_widget_show (av_val_modele);
+  gtk_table_attach (GTK_TABLE (av_t_details), av_val_modele, 1, 2, 2, 3,
+                    (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+  gtk_label_set_use_markup (GTK_LABEL (av_val_modele), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (av_val_modele), 0, 0.5);
+
+  av_l_capacite = gtk_label_new (_("Capacit\303\251 max"));
+  gtk_widget_show (av_l_capacite);
+  gtk_table_attach (GTK_TABLE (av_t_details), av_l_capacite, 0, 1, 3, 4,
+                    (GtkAttachOptions) (GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+  gtk_misc_set_alignment (GTK_MISC (av_l_capacite), 0, 0.5);
+
+  av_val_capacite = gtk_label_new (_("\342\200\224"));
+  gtk_widget_show (av_val_capacite);
+  gtk_table_attach (GTK_TABLE (av_t_details), av_val_capacite, 1, 2, 3, 4,
+                    (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+  gtk_label_set_use_markup (GTK_LABEL (av_val_capacite), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (av_val_capacite), 0, 0.5);
+
+  av_l_reservees = gtk_label_new (_("Places r\303\251serv\303\251es"));
+  gtk_widget_show (av_l_reservees);
+  gtk_table_attach (GTK_TABLE (av_t_details), av_l_reservees, 0, 1, 4, 5,
+                    (GtkAttachOptions) (GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+  gtk_misc_set_alignment (GTK_MISC (av_l_reservees), 0, 0.5);
+
+  av_val_reservees = gtk_label_new (_("\342\200\224"));
+  gtk_widget_show (av_val_reservees);
+  gtk_table_attach (GTK_TABLE (av_t_details), av_val_reservees, 1, 2, 4, 5,
+                    (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+  gtk_label_set_use_markup (GTK_LABEL (av_val_reservees), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (av_val_reservees), 0, 0.5);
+
+  av_l_disponibles = gtk_label_new (_("Places disponibles"));
+  gtk_widget_show (av_l_disponibles);
+  gtk_table_attach (GTK_TABLE (av_t_details), av_l_disponibles, 0, 1, 5, 6,
+                    (GtkAttachOptions) (GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+  gtk_misc_set_alignment (GTK_MISC (av_l_disponibles), 0, 0.5);
+
+  av_val_disponibles = gtk_label_new (_("\342\200\224"));
+  gtk_widget_show (av_val_disponibles);
+  gtk_table_attach (GTK_TABLE (av_t_details), av_val_disponibles, 1, 2, 5, 6,
+                    (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+  gtk_label_set_use_markup (GTK_LABEL (av_val_disponibles), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (av_val_disponibles), 0, 0.5);
+
+  av_l_etat = gtk_label_new (_("\303\211tat"));
+  gtk_widget_show (av_l_etat);
+  gtk_table_attach (GTK_TABLE (av_t_details), av_l_etat, 0, 1, 6, 7,
+                    (GtkAttachOptions) (GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+  gtk_misc_set_alignment (GTK_MISC (av_l_etat), 0, 0.5);
+
+  av_val_etat = gtk_label_new (_("\342\200\224"));
+  gtk_widget_show (av_val_etat);
+  gtk_table_attach (GTK_TABLE (av_t_details), av_val_etat, 1, 2, 6, 7,
+                    (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+  gtk_label_set_use_markup (GTK_LABEL (av_val_etat), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (av_val_etat), 0, 0.5);
+
+  av_l_heures = gtk_label_new (_("Heures de vol"));
+  gtk_widget_show (av_l_heures);
+  gtk_table_attach (GTK_TABLE (av_t_details), av_l_heures, 0, 1, 7, 8,
+                    (GtkAttachOptions) (GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+  gtk_misc_set_alignment (GTK_MISC (av_l_heures), 0, 0.5);
+
+  av_val_heures = gtk_label_new (_("\342\200\224"));
+  gtk_widget_show (av_val_heures);
+  gtk_table_attach (GTK_TABLE (av_t_details), av_val_heures, 1, 2, 7, 8,
+                    (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+  gtk_label_set_use_markup (GTK_LABEL (av_val_heures), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (av_val_heures), 0, 0.5);
+
+  av_l_revision = gtk_label_new (_("Derni\303\250re r\303\251vision"));
+  gtk_widget_show (av_l_revision);
+  gtk_table_attach (GTK_TABLE (av_t_details), av_l_revision, 0, 1, 8, 9,
+                    (GtkAttachOptions) (GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+  gtk_misc_set_alignment (GTK_MISC (av_l_revision), 0, 0.5);
+
+  av_val_revision = gtk_label_new (_("\342\200\224"));
+  gtk_widget_show (av_val_revision);
+  gtk_table_attach (GTK_TABLE (av_t_details), av_val_revision, 1, 2, 8, 9,
+                    (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+  gtk_label_set_use_markup (GTK_LABEL (av_val_revision), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (av_val_revision), 0, 0.5);
+
+  av_l_echeance = gtk_label_new (_("Prochaine \303\251ch\303\251ance"));
+  gtk_widget_show (av_l_echeance);
+  gtk_table_attach (GTK_TABLE (av_t_details), av_l_echeance, 0, 1, 9, 10,
+                    (GtkAttachOptions) (GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+  gtk_misc_set_alignment (GTK_MISC (av_l_echeance), 0, 0.5);
+
+  av_val_echeance = gtk_label_new (_("\342\200\224"));
+  gtk_widget_show (av_val_echeance);
+  gtk_table_attach (GTK_TABLE (av_t_details), av_val_echeance, 1, 2, 9, 10,
+                    (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+  gtk_label_set_use_markup (GTK_LABEL (av_val_echeance), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (av_val_echeance), 0, 0.5);
+
+  av_l_remplissage = gtk_label_new (_("<b>Taux de remplissage</b>"));
+  gtk_widget_show (av_l_remplissage);
+  gtk_box_pack_start (GTK_BOX (av_v_details), av_l_remplissage, FALSE, TRUE, 0);
+  gtk_label_set_use_markup (GTK_LABEL (av_l_remplissage), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (av_l_remplissage), 0, 0.5);
+
+  av_progress = gtk_progress_bar_new ();
+  gtk_widget_show (av_progress);
+  gtk_box_pack_start (GTK_BOX (av_v_details), av_progress, FALSE, TRUE, 0);
+  gtk_progress_bar_set_text (GTK_PROGRESS_BAR (av_progress), _("0 %"));
+
+  av_formule = gtk_label_new (_("<span size=\"small\">Places disponibles = Capacit\303\251 max \342\200\223 Places r\303\251serv\303\251es</span>"));
+  gtk_widget_show (av_formule);
+  gtk_box_pack_start (GTK_BOX (av_v_details), av_formule, FALSE, TRUE, 0);
+  gtk_label_set_use_markup (GTK_LABEL (av_formule), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (av_formule), 0, 0.5);
+
+  av_f_details_titre = gtk_label_new (_("<b><span foreground=\"#1F4E79\">D\303\251tails de l'avion</span></b>"));
+  gtk_widget_show (av_f_details_titre);
+  gtk_frame_set_label_widget (GTK_FRAME (av_f_details), av_f_details_titre);
+  gtk_label_set_use_markup (GTK_LABEL (av_f_details_titre), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (av_f_details_titre), 0, 0.5);
+
+  av_vbox3 = gtk_hbox_new (TRUE, 12);
   gtk_widget_show (av_vbox3);
-  gtk_box_pack_start (GTK_BOX (av_vbox1), av_vbox3, TRUE, TRUE, 0);
+  gtk_box_pack_start (GTK_BOX (av_vbox1), av_vbox3, FALSE, TRUE, 0);
 
   av_but2 = gtk_button_new ();
   gtk_widget_show (av_but2);
-  gtk_box_pack_start (GTK_BOX (av_vbox3), av_but2, FALSE, FALSE, 0);
+  gtk_box_pack_start (GTK_BOX (av_vbox3), av_but2, TRUE, TRUE, 0);
 
-  avion_alignment12 = gtk_alignment_new (0.5, 0.5, 0, 0);
-  gtk_widget_show (avion_alignment12);
-  gtk_container_add (GTK_CONTAINER (av_but2), avion_alignment12);
+  av_but2_al = gtk_alignment_new (0.5, 0.5, 0, 0);
+  gtk_widget_show (av_but2_al);
+  gtk_container_add (GTK_CONTAINER (av_but2), av_but2_al);
 
-  avion_hbox20 = gtk_hbox_new (FALSE, 2);
-  gtk_widget_show (avion_hbox20);
-  gtk_container_add (GTK_CONTAINER (avion_alignment12), avion_hbox20);
+  av_but2_hb = gtk_hbox_new (FALSE, 4);
+  gtk_widget_show (av_but2_hb);
+  gtk_container_add (GTK_CONTAINER (av_but2_al), av_but2_hb);
 
-  avion_image9 = gtk_image_new_from_stock ("gtk-edit", GTK_ICON_SIZE_BUTTON);
-  gtk_widget_show (avion_image9);
-  gtk_box_pack_start (GTK_BOX (avion_hbox20), avion_image9, FALSE, FALSE, 0);
+  av_but2_img = gtk_image_new_from_stock ("gtk-edit", GTK_ICON_SIZE_BUTTON);
+  gtk_widget_show (av_but2_img);
+  gtk_box_pack_start (GTK_BOX (av_but2_hb), av_but2_img, FALSE, TRUE, 0);
 
-  avion_label55 = gtk_label_new_with_mnemonic (_("Modifier"));
-  gtk_widget_show (avion_label55);
-  gtk_box_pack_start (GTK_BOX (avion_hbox20), avion_label55, FALSE, FALSE, 0);
+  av_but2_lab = gtk_label_new (_("Modifier"));
+  gtk_widget_show (av_but2_lab);
+  gtk_box_pack_start (GTK_BOX (av_but2_hb), av_but2_lab, FALSE, TRUE, 0);
+  gtk_misc_set_alignment (GTK_MISC (av_but2_lab), 0, 0.5);
 
   av_but3 = gtk_button_new ();
   gtk_widget_show (av_but3);
-  gtk_box_pack_start (GTK_BOX (av_vbox3), av_but3, FALSE, FALSE, 0);
+  gtk_box_pack_start (GTK_BOX (av_vbox3), av_but3, TRUE, TRUE, 0);
 
-  avion_alignment13 = gtk_alignment_new (0.5, 0.5, 0, 0);
-  gtk_widget_show (avion_alignment13);
-  gtk_container_add (GTK_CONTAINER (av_but3), avion_alignment13);
+  av_but3_al = gtk_alignment_new (0.5, 0.5, 0, 0);
+  gtk_widget_show (av_but3_al);
+  gtk_container_add (GTK_CONTAINER (av_but3), av_but3_al);
 
-  avion_hbox21 = gtk_hbox_new (FALSE, 2);
-  gtk_widget_show (avion_hbox21);
-  gtk_container_add (GTK_CONTAINER (avion_alignment13), avion_hbox21);
+  av_but3_hb = gtk_hbox_new (FALSE, 4);
+  gtk_widget_show (av_but3_hb);
+  gtk_container_add (GTK_CONTAINER (av_but3_al), av_but3_hb);
 
-  avion_image10 = gtk_image_new_from_stock ("gtk-delete", GTK_ICON_SIZE_BUTTON);
-  gtk_widget_show (avion_image10);
-  gtk_box_pack_start (GTK_BOX (avion_hbox21), avion_image10, FALSE, FALSE, 0);
+  av_but3_img = gtk_image_new_from_stock ("gtk-delete", GTK_ICON_SIZE_BUTTON);
+  gtk_widget_show (av_but3_img);
+  gtk_box_pack_start (GTK_BOX (av_but3_hb), av_but3_img, FALSE, TRUE, 0);
 
-  avion_label56 = gtk_label_new_with_mnemonic (_("Supprimer"));
-  gtk_widget_show (avion_label56);
-  gtk_box_pack_start (GTK_BOX (avion_hbox21), avion_label56, FALSE, FALSE, 0);
+  av_but3_lab = gtk_label_new (_("Supprimer"));
+  gtk_widget_show (av_but3_lab);
+  gtk_box_pack_start (GTK_BOX (av_but3_hb), av_but3_lab, FALSE, TRUE, 0);
+  gtk_misc_set_alignment (GTK_MISC (av_but3_lab), 0, 0.5);
 
   av_but4 = gtk_button_new ();
   gtk_widget_show (av_but4);
-  gtk_box_pack_start (GTK_BOX (av_vbox3), av_but4, FALSE, FALSE, 0);
+  gtk_box_pack_start (GTK_BOX (av_vbox3), av_but4, TRUE, TRUE, 0);
 
-  avion_alignment15 = gtk_alignment_new (0.5, 0.5, 0, 0);
-  gtk_widget_show (avion_alignment15);
-  gtk_container_add (GTK_CONTAINER (av_but4), avion_alignment15);
+  av_but4_al = gtk_alignment_new (0.5, 0.5, 0, 0);
+  gtk_widget_show (av_but4_al);
+  gtk_container_add (GTK_CONTAINER (av_but4), av_but4_al);
 
-  avion_hbox23 = gtk_hbox_new (FALSE, 2);
-  gtk_widget_show (avion_hbox23);
-  gtk_container_add (GTK_CONTAINER (avion_alignment15), avion_hbox23);
+  av_but4_hb = gtk_hbox_new (FALSE, 4);
+  gtk_widget_show (av_but4_hb);
+  gtk_container_add (GTK_CONTAINER (av_but4_al), av_but4_hb);
 
-  avion_image12 = gtk_image_new_from_stock ("gtk-cancel", GTK_ICON_SIZE_BUTTON);
-  gtk_widget_show (avion_image12);
-  gtk_box_pack_start (GTK_BOX (avion_hbox23), avion_image12, FALSE, FALSE, 0);
+  av_but4_img = gtk_image_new_from_stock ("gtk-clear", GTK_ICON_SIZE_BUTTON);
+  gtk_widget_show (av_but4_img);
+  gtk_box_pack_start (GTK_BOX (av_but4_hb), av_but4_img, FALSE, TRUE, 0);
 
-  avion_label58 = gtk_label_new_with_mnemonic (_("Vider"));
-  gtk_widget_show (avion_label58);
-  gtk_box_pack_start (GTK_BOX (avion_hbox23), avion_label58, FALSE, FALSE, 0);
-
-  av_but5_2 = gtk_button_new ();
-  gtk_widget_show (av_but5_2);
-  gtk_box_pack_start (GTK_BOX (av_vbox3), av_but5_2, FALSE, FALSE, 0);
-
-  avion_alignment14 = gtk_alignment_new (0.5, 0.5, 0, 0);
-  gtk_widget_show (avion_alignment14);
-  gtk_container_add (GTK_CONTAINER (av_but5_2), avion_alignment14);
-
-  avion_hbox22 = gtk_hbox_new (FALSE, 2);
-  gtk_widget_show (avion_hbox22);
-  gtk_container_add (GTK_CONTAINER (avion_alignment14), avion_hbox22);
-
-  avion_image11 = gtk_image_new_from_stock ("gtk-no", GTK_ICON_SIZE_BUTTON);
-  gtk_widget_show (avion_image11);
-  gtk_box_pack_start (GTK_BOX (avion_hbox22), avion_image11, FALSE, FALSE, 0);
-
-  avion_label57 = gtk_label_new_with_mnemonic (_("Femer"));
-  gtk_widget_show (avion_label57);
-  gtk_box_pack_start (GTK_BOX (avion_hbox22), avion_label57, FALSE, FALSE, 0);
+  av_but4_lab = gtk_label_new (_("Vider"));
+  gtk_widget_show (av_but4_lab);
+  gtk_box_pack_start (GTK_BOX (av_but4_hb), av_but4_lab, FALSE, TRUE, 0);
+  gtk_misc_set_alignment (GTK_MISC (av_but4_lab), 0, 0.5);
 
   av_lab1 = gtk_label_new (_("Avions"));
   gtk_widget_show (av_lab1);
   gtk_notebook_set_tab_label (GTK_NOTEBOOK (av_not1), gtk_notebook_get_nth_page (GTK_NOTEBOOK (av_not1), 0), av_lab1);
 
-  av_dvbox1 = gtk_vbox_new (FALSE, 0);
+  av_dvbox1 = gtk_vbox_new (FALSE, 8);
   gtk_widget_show (av_dvbox1);
   gtk_container_add (GTK_CONTAINER (av_not1), av_dvbox1);
+  gtk_container_set_border_width (GTK_CONTAINER (av_dvbox1), 10);
+
+  av_p2_entete = gtk_hbox_new (FALSE, 12);
+  gtk_widget_show (av_p2_entete);
+  gtk_box_pack_start (GTK_BOX (av_dvbox1), av_p2_entete, FALSE, TRUE, 0);
+
+  av_p2_logo = gtk_image_new_from_stock ("gtk-find", GTK_ICON_SIZE_DIALOG);
+  gtk_widget_show (av_p2_logo);
+  gtk_box_pack_start (GTK_BOX (av_p2_entete), av_p2_logo, FALSE, TRUE, 0);
+
+  av_p2_titres = gtk_vbox_new (FALSE, 2);
+  gtk_widget_show (av_p2_titres);
+  gtk_box_pack_start (GTK_BOX (av_p2_entete), av_p2_titres, TRUE, TRUE, 0);
+
+  av_p2_titre = gtk_label_new (_("<span size=\"x-large\" weight=\"bold\" foreground=\"#1F4E79\">Disponibilit\303\251 des avions</span>"));
+  gtk_widget_show (av_p2_titre);
+  gtk_box_pack_start (GTK_BOX (av_p2_titres), av_p2_titre, FALSE, TRUE, 0);
+  gtk_label_set_use_markup (GTK_LABEL (av_p2_titre), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (av_p2_titre), 0, 0.5);
+
+  av_p2_sous_titre = gtk_label_new (_("<span foreground=\"#C0504D\">Gestion des avions \342\200\242 Carthage Airways</span>"));
+  gtk_widget_show (av_p2_sous_titre);
+  gtk_box_pack_start (GTK_BOX (av_p2_titres), av_p2_sous_titre, FALSE, TRUE, 0);
+  gtk_label_set_use_markup (GTK_LABEL (av_p2_sous_titre), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (av_p2_sous_titre), 0, 0.5);
+
+  av_p2_droite = gtk_label_new (_("Recherche par cr\303\251neau"));
+  gtk_widget_show (av_p2_droite);
+  gtk_box_pack_start (GTK_BOX (av_p2_entete), av_p2_droite, FALSE, TRUE, 0);
+  gtk_misc_set_alignment (GTK_MISC (av_p2_droite), 0, 0.5);
+
+  av_p2_sep = gtk_hseparator_new ();
+  gtk_widget_show (av_p2_sep);
+  gtk_box_pack_start (GTK_BOX (av_dvbox1), av_p2_sep, FALSE, TRUE, 0);
 
   av_dframe1 = gtk_frame_new (NULL);
   gtk_widget_show (av_dframe1);
-  gtk_box_pack_start (GTK_BOX (av_dvbox1), av_dframe1, TRUE, TRUE, 0);
-  gtk_frame_set_shadow_type (GTK_FRAME (av_dframe1), GTK_SHADOW_NONE);
+  gtk_box_pack_start (GTK_BOX (av_dvbox1), av_dframe1, FALSE, TRUE, 0);
 
-  av_dtab1 = gtk_alignment_new (0.5, 0.5, 1, 1);
-  gtk_widget_show (av_dtab1);
-  gtk_container_add (GTK_CONTAINER (av_dframe1), av_dtab1);
-  gtk_alignment_set_padding (GTK_ALIGNMENT (av_dtab1), 0, 0, 12, 0);
+  av_dcreneau = gtk_vbox_new (FALSE, 8);
+  gtk_widget_show (av_dcreneau);
+  gtk_container_add (GTK_CONTAINER (av_dframe1), av_dcreneau);
+  gtk_container_set_border_width (GTK_CONTAINER (av_dcreneau), 6);
 
-  av_dtable2 = gtk_table_new (2, 2, FALSE);
-  gtk_widget_show (av_dtable2);
-  gtk_container_add (GTK_CONTAINER (av_dtab1), av_dtable2);
+  av_dcols = gtk_hbox_new (FALSE, 12);
+  gtk_widget_show (av_dcols);
+  gtk_box_pack_start (GTK_BOX (av_dcreneau), av_dcols, FALSE, TRUE, 0);
 
-  av_dhbox1 = gtk_hbox_new (FALSE, 0);
-  gtk_widget_show (av_dhbox1);
-  gtk_table_attach (GTK_TABLE (av_dtable2), av_dhbox1, 0, 1, 1, 2,
-                    (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
-                    (GtkAttachOptions) (GTK_EXPAND | GTK_FILL), 0, 0);
+  av_ddebut = gtk_vbox_new (FALSE, 6);
+  gtk_widget_show (av_ddebut);
+  gtk_box_pack_start (GTK_BOX (av_dcols), av_ddebut, TRUE, TRUE, 0);
 
-  av_dlab2 = gtk_label_new (_("Passagers pr\303\251vus"));
-  gtk_widget_show (av_dlab2);
-  gtk_box_pack_start (GTK_BOX (av_dhbox1), av_dlab2, FALSE, FALSE, 0);
-
-  av_dsb1_adj = gtk_adjustment_new (0, 0, 900, 1, 10, 10);
-  av_dsb1 = gtk_spin_button_new (GTK_ADJUSTMENT (av_dsb1_adj), 1, 0);
-  gtk_widget_show (av_dsb1);
-  gtk_box_pack_start (GTK_BOX (av_dhbox1), av_dsb1, TRUE, TRUE, 0);
-  gtk_widget_set_size_request (av_dsb1, 40, 27);
-
-  av_dent1 = gtk_entry_new ();
-  gtk_widget_show (av_dent1);
-  gtk_table_attach (GTK_TABLE (av_dtable2), av_dent1, 1, 2, 1, 2,
-                    (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
-                    (GtkAttachOptions) (0), 0, 0);
-  gtk_entry_set_text (GTK_ENTRY (av_dent1), _("chercher les avions disponibles"));
-  gtk_entry_set_invisible_char (GTK_ENTRY (av_dent1), 8226);
-
-  av_dhbox2 = gtk_hbox_new (FALSE, 0);
-  gtk_widget_show (av_dhbox2);
-  gtk_table_attach (GTK_TABLE (av_dtable2), av_dhbox2, 0, 1, 0, 1,
-                    (GtkAttachOptions) (GTK_FILL),
-                    (GtkAttachOptions) (GTK_EXPAND | GTK_FILL), 0, 0);
-
-  av_dlab3 = gtk_label_new (_("D\303\251but"));
-  gtk_widget_show (av_dlab3);
-  gtk_box_pack_start (GTK_BOX (av_dhbox2), av_dlab3, FALSE, FALSE, 0);
-
-  av_dspace1 = gtk_label_new (_("   "));
-  gtk_widget_show (av_dspace1);
-  gtk_box_pack_start (GTK_BOX (av_dhbox2), av_dspace1, FALSE, FALSE, 0);
+  av_dlab_debut = gtk_label_new (_("<b><span foreground=\"#1F4E79\">D\303\251but</span></b>"));
+  gtk_widget_show (av_dlab_debut);
+  gtk_box_pack_start (GTK_BOX (av_ddebut), av_dlab_debut, FALSE, TRUE, 0);
+  gtk_label_set_use_markup (GTK_LABEL (av_dlab_debut), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (av_dlab_debut), 0, 0.5);
 
   av_cal1 = gtk_calendar_new ();
   gtk_widget_show (av_cal1);
-  gtk_box_pack_start (GTK_BOX (av_dhbox2), av_cal1, FALSE, FALSE, 0);
+  gtk_box_pack_start (GTK_BOX (av_ddebut), av_cal1, FALSE, TRUE, 0);
   gtk_calendar_display_options (GTK_CALENDAR (av_cal1),
                                 GTK_CALENDAR_SHOW_HEADING
                                 | GTK_CALENDAR_SHOW_DAY_NAMES);
 
-  av_dspace2 = gtk_label_new (_("      "));
-  gtk_widget_show (av_dspace2);
-  gtk_box_pack_start (GTK_BOX (av_dhbox2), av_dspace2, FALSE, FALSE, 0);
+  av_dheure_debut = gtk_hbox_new (FALSE, 4);
+  gtk_widget_show (av_dheure_debut);
+  gtk_box_pack_start (GTK_BOX (av_ddebut), av_dheure_debut, FALSE, TRUE, 0);
 
-  av_dsb5_adj = gtk_adjustment_new (1, 0, 24, 1, 10, 10);
+  av_dheure_debut_l = gtk_label_new (_("Heure"));
+  gtk_widget_show (av_dheure_debut_l);
+  gtk_box_pack_start (GTK_BOX (av_dheure_debut), av_dheure_debut_l, FALSE, TRUE, 0);
+  gtk_misc_set_alignment (GTK_MISC (av_dheure_debut_l), 0, 0.5);
+
+  av_dsb5_adj = gtk_adjustment_new (1, 0, 23, 1, 1, 0);
   av_dsb5 = gtk_spin_button_new (GTK_ADJUSTMENT (av_dsb5_adj), 1, 0);
   gtk_widget_show (av_dsb5);
-  gtk_box_pack_start (GTK_BOX (av_dhbox2), av_dsb5, FALSE, FALSE, 0);
+  gtk_box_pack_start (GTK_BOX (av_dheure_debut), av_dsb5, FALSE, TRUE, 0);
+  gtk_spin_button_set_numeric (GTK_SPIN_BUTTON (av_dsb5), TRUE);
 
-  av_dspace4 = gtk_label_new ("");
-  gtk_widget_show (av_dspace4);
-  gtk_box_pack_start (GTK_BOX (av_dhbox2), av_dspace4, FALSE, FALSE, 0);
+  av_dheure_debut_dp = gtk_label_new (_(":"));
+  gtk_widget_show (av_dheure_debut_dp);
+  gtk_box_pack_start (GTK_BOX (av_dheure_debut), av_dheure_debut_dp, FALSE, TRUE, 0);
+  gtk_misc_set_alignment (GTK_MISC (av_dheure_debut_dp), 0, 0.5);
 
-  av_dlab6 = gtk_label_new (_(":"));
-  gtk_widget_show (av_dlab6);
-  gtk_box_pack_start (GTK_BOX (av_dhbox2), av_dlab6, FALSE, FALSE, 0);
-
-  av_dsb6_adj = gtk_adjustment_new (1, 0, 59, 1, 10, 10);
+  av_dsb6_adj = gtk_adjustment_new (0, 0, 59, 5, 15, 0);
   av_dsb6 = gtk_spin_button_new (GTK_ADJUSTMENT (av_dsb6_adj), 1, 0);
   gtk_widget_show (av_dsb6);
-  gtk_box_pack_start (GTK_BOX (av_dhbox2), av_dsb6, FALSE, FALSE, 0);
+  gtk_box_pack_start (GTK_BOX (av_dheure_debut), av_dsb6, FALSE, TRUE, 0);
+  gtk_spin_button_set_numeric (GTK_SPIN_BUTTON (av_dsb6), TRUE);
 
-  av_dspace9 = gtk_label_new ("");
-  gtk_widget_show (av_dspace9);
-  gtk_box_pack_start (GTK_BOX (av_dhbox2), av_dspace9, FALSE, FALSE, 0);
+  av_dvsep = gtk_vseparator_new ();
+  gtk_widget_show (av_dvsep);
+  gtk_box_pack_start (GTK_BOX (av_dcols), av_dvsep, FALSE, TRUE, 0);
 
-  av_dhbox3 = gtk_hbox_new (FALSE, 0);
-  gtk_widget_show (av_dhbox3);
-  gtk_table_attach (GTK_TABLE (av_dtable2), av_dhbox3, 1, 2, 0, 1,
-                    (GtkAttachOptions) (GTK_FILL),
-                    (GtkAttachOptions) (GTK_FILL), 0, 0);
+  av_dfin = gtk_vbox_new (FALSE, 6);
+  gtk_widget_show (av_dfin);
+  gtk_box_pack_start (GTK_BOX (av_dcols), av_dfin, TRUE, TRUE, 0);
 
-  av_dlab7 = gtk_label_new (_("Fin"));
-  gtk_widget_show (av_dlab7);
-  gtk_box_pack_start (GTK_BOX (av_dhbox3), av_dlab7, FALSE, FALSE, 0);
-
-  av_dspace5 = gtk_label_new (_("   "));
-  gtk_widget_show (av_dspace5);
-  gtk_box_pack_start (GTK_BOX (av_dhbox3), av_dspace5, FALSE, FALSE, 0);
+  av_dlab_fin = gtk_label_new (_("<b><span foreground=\"#1F4E79\">Fin</span></b>"));
+  gtk_widget_show (av_dlab_fin);
+  gtk_box_pack_start (GTK_BOX (av_dfin), av_dlab_fin, FALSE, TRUE, 0);
+  gtk_label_set_use_markup (GTK_LABEL (av_dlab_fin), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (av_dlab_fin), 0, 0.5);
 
   av_dcal2 = gtk_calendar_new ();
   gtk_widget_show (av_dcal2);
-  gtk_box_pack_start (GTK_BOX (av_dhbox3), av_dcal2, FALSE, FALSE, 0);
+  gtk_box_pack_start (GTK_BOX (av_dfin), av_dcal2, FALSE, TRUE, 0);
   gtk_calendar_display_options (GTK_CALENDAR (av_dcal2),
                                 GTK_CALENDAR_SHOW_HEADING
                                 | GTK_CALENDAR_SHOW_DAY_NAMES);
 
-  av_dspace6 = gtk_label_new (_("        "));
-  gtk_widget_show (av_dspace6);
-  gtk_box_pack_start (GTK_BOX (av_dhbox3), av_dspace6, FALSE, FALSE, 0);
+  av_dheure_fin = gtk_hbox_new (FALSE, 4);
+  gtk_widget_show (av_dheure_fin);
+  gtk_box_pack_start (GTK_BOX (av_dfin), av_dheure_fin, FALSE, TRUE, 0);
 
-  av_dspace7 = gtk_label_new ("");
-  gtk_widget_show (av_dspace7);
-  gtk_box_pack_start (GTK_BOX (av_dhbox3), av_dspace7, FALSE, FALSE, 0);
+  av_dheure_fin_l = gtk_label_new (_("Heure"));
+  gtk_widget_show (av_dheure_fin_l);
+  gtk_box_pack_start (GTK_BOX (av_dheure_fin), av_dheure_fin_l, FALSE, TRUE, 0);
+  gtk_misc_set_alignment (GTK_MISC (av_dheure_fin_l), 0, 0.5);
 
-  av_dspace8 = gtk_label_new ("");
-  gtk_widget_show (av_dspace8);
-  gtk_box_pack_start (GTK_BOX (av_dhbox3), av_dspace8, FALSE, FALSE, 0);
-
-  av_dsb10_adj = gtk_adjustment_new (0, 0, 24, 1, 10, 10);
+  av_dsb10_adj = gtk_adjustment_new (2, 0, 23, 1, 1, 0);
   av_dsb10 = gtk_spin_button_new (GTK_ADJUSTMENT (av_dsb10_adj), 1, 0);
   gtk_widget_show (av_dsb10);
-  gtk_box_pack_start (GTK_BOX (av_dhbox3), av_dsb10, TRUE, TRUE, 0);
+  gtk_box_pack_start (GTK_BOX (av_dheure_fin), av_dsb10, FALSE, TRUE, 0);
+  gtk_spin_button_set_numeric (GTK_SPIN_BUTTON (av_dsb10), TRUE);
 
-  av_dlab10 = gtk_label_new (_(":"));
-  gtk_widget_show (av_dlab10);
-  gtk_box_pack_start (GTK_BOX (av_dhbox3), av_dlab10, FALSE, FALSE, 0);
+  av_dheure_fin_dp = gtk_label_new (_(":"));
+  gtk_widget_show (av_dheure_fin_dp);
+  gtk_box_pack_start (GTK_BOX (av_dheure_fin), av_dheure_fin_dp, FALSE, TRUE, 0);
+  gtk_misc_set_alignment (GTK_MISC (av_dheure_fin_dp), 0, 0.5);
 
-  av_dsb11_adj = gtk_adjustment_new (1, 0, 59, 1, 10, 10);
+  av_dsb11_adj = gtk_adjustment_new (0, 0, 59, 5, 15, 0);
   av_dsb11 = gtk_spin_button_new (GTK_ADJUSTMENT (av_dsb11_adj), 1, 0);
   gtk_widget_show (av_dsb11);
-  gtk_box_pack_start (GTK_BOX (av_dhbox3), av_dsb11, TRUE, TRUE, 0);
+  gtk_box_pack_start (GTK_BOX (av_dheure_fin), av_dsb11, FALSE, TRUE, 0);
+  gtk_spin_button_set_numeric (GTK_SPIN_BUTTON (av_dsb11), TRUE);
 
-  av_dlab1 = gtk_label_new (_("<b>Cr\303\251nau du vol</b>"));
-  gtk_widget_show (av_dlab1);
-  gtk_frame_set_label_widget (GTK_FRAME (av_dframe1), av_dlab1);
-  gtk_label_set_use_markup (GTK_LABEL (av_dlab1), TRUE);
+  av_dhbox1 = gtk_hbox_new (FALSE, 10);
+  gtk_widget_show (av_dhbox1);
+  gtk_box_pack_start (GTK_BOX (av_dcreneau), av_dhbox1, FALSE, TRUE, 0);
 
-  av_dvbox2 = gtk_vbox_new (FALSE, 0);
+  av_dlab2 = gtk_label_new (_("Passagers pr\303\251vus"));
+  gtk_widget_show (av_dlab2);
+  gtk_box_pack_start (GTK_BOX (av_dhbox1), av_dlab2, FALSE, TRUE, 0);
+  gtk_misc_set_alignment (GTK_MISC (av_dlab2), 0, 0.5);
+
+  av_dsb1_adj = gtk_adjustment_new (0, 0, 900, 1, 10, 0);
+  av_dsb1 = gtk_spin_button_new (GTK_ADJUSTMENT (av_dsb1_adj), 1, 0);
+  gtk_widget_show (av_dsb1);
+  gtk_box_pack_start (GTK_BOX (av_dhbox1), av_dsb1, TRUE, TRUE, 0);
+  gtk_spin_button_set_numeric (GTK_SPIN_BUTTON (av_dsb1), TRUE);
+
+  av_dlab_vol = gtk_label_new (_("N\302\260 du vol"));
+  gtk_widget_show (av_dlab_vol);
+  gtk_box_pack_start (GTK_BOX (av_dhbox1), av_dlab_vol, FALSE, TRUE, 0);
+  gtk_misc_set_alignment (GTK_MISC (av_dlab_vol), 0, 0.5);
+
+  av_dent1 = gtk_entry_new ();
+  gtk_widget_show (av_dent1);
+  gtk_box_pack_start (GTK_BOX (av_dhbox1), av_dent1, FALSE, TRUE, 0);
+
+  av_dbut_chercher = gtk_button_new ();
+  gtk_widget_show (av_dbut_chercher);
+  gtk_box_pack_start (GTK_BOX (av_dhbox1), av_dbut_chercher, FALSE, TRUE, 0);
+
+  av_dbut_chercher_al = gtk_alignment_new (0.5, 0.5, 0, 0);
+  gtk_widget_show (av_dbut_chercher_al);
+  gtk_container_add (GTK_CONTAINER (av_dbut_chercher), av_dbut_chercher_al);
+
+  av_dbut_chercher_hb = gtk_hbox_new (FALSE, 4);
+  gtk_widget_show (av_dbut_chercher_hb);
+  gtk_container_add (GTK_CONTAINER (av_dbut_chercher_al), av_dbut_chercher_hb);
+
+  av_dbut_chercher_img = gtk_image_new_from_stock ("gtk-find", GTK_ICON_SIZE_BUTTON);
+  gtk_widget_show (av_dbut_chercher_img);
+  gtk_box_pack_start (GTK_BOX (av_dbut_chercher_hb), av_dbut_chercher_img, FALSE, TRUE, 0);
+
+  av_dbut_chercher_lab = gtk_label_new (_("Chercher les avions disponibles"));
+  gtk_widget_show (av_dbut_chercher_lab);
+  gtk_box_pack_start (GTK_BOX (av_dbut_chercher_hb), av_dbut_chercher_lab, FALSE, TRUE, 0);
+  gtk_misc_set_alignment (GTK_MISC (av_dbut_chercher_lab), 0, 0.5);
+
+  av_dframe1_titre = gtk_label_new (_("<b><span foreground=\"#1F4E79\">Cr\303\251neau du vol</span></b>"));
+  gtk_widget_show (av_dframe1_titre);
+  gtk_frame_set_label_widget (GTK_FRAME (av_dframe1), av_dframe1_titre);
+  gtk_label_set_use_markup (GTK_LABEL (av_dframe1_titre), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (av_dframe1_titre), 0, 0.5);
+
+  av_dframe2 = gtk_frame_new (NULL);
+  gtk_widget_show (av_dframe2);
+  gtk_box_pack_start (GTK_BOX (av_dvbox1), av_dframe2, TRUE, TRUE, 0);
+
+  av_dvbox2 = gtk_vbox_new (FALSE, 6);
   gtk_widget_show (av_dvbox2);
-  gtk_box_pack_start (GTK_BOX (av_dvbox1), av_dvbox2, TRUE, TRUE, 0);
+  gtk_container_add (GTK_CONTAINER (av_dframe2), av_dvbox2);
+  gtk_container_set_border_width (GTK_CONTAINER (av_dvbox2), 6);
 
-  av_dlab12 = gtk_label_new (_("avion(s) disponible(s)"));
-  gtk_widget_show (av_dlab12);
-  gtk_box_pack_start (GTK_BOX (av_dvbox2), av_dlab12, FALSE, FALSE, 0);
-
-  avion_scrolledwindow1 = gtk_scrolled_window_new (NULL, NULL);
-  gtk_widget_show (avion_scrolledwindow1);
-  gtk_box_pack_start (GTK_BOX (av_dvbox2), avion_scrolledwindow1, TRUE, TRUE, 0);
-  gtk_scrolled_window_set_shadow_type (GTK_SCROLLED_WINDOW (avion_scrolledwindow1), GTK_SHADOW_IN);
+  av_dtv1_sw = gtk_scrolled_window_new (NULL, NULL);
+  gtk_widget_show (av_dtv1_sw);
+  gtk_box_pack_start (GTK_BOX (av_dvbox2), av_dtv1_sw, TRUE, TRUE, 0);
+  gtk_scrolled_window_set_policy (GTK_SCROLLED_WINDOW (av_dtv1_sw), GTK_POLICY_AUTOMATIC, GTK_POLICY_AUTOMATIC);
+  gtk_scrolled_window_set_shadow_type (GTK_SCROLLED_WINDOW (av_dtv1_sw), GTK_SHADOW_IN);
 
   av_dtv1 = gtk_tree_view_new ();
   gtk_widget_show (av_dtv1);
-  gtk_container_add (GTK_CONTAINER (avion_scrolledwindow1), av_dtv1);
+  gtk_container_add (GTK_CONTAINER (av_dtv1_sw), av_dtv1);
+  gtk_tree_view_set_rules_hint (GTK_TREE_VIEW (av_dtv1), TRUE);
+
+  av_dlab_nb = gtk_label_new (_("0 avion(s) disponible(s)"));
+  gtk_widget_show (av_dlab_nb);
+  gtk_box_pack_start (GTK_BOX (av_dvbox2), av_dlab_nb, FALSE, TRUE, 0);
+  gtk_misc_set_alignment (GTK_MISC (av_dlab_nb), 0, 0.5);
+
+  av_dframe2_titre = gtk_label_new (_("<b><span foreground=\"#1F4E79\">Avion(s) disponible(s)</span></b>"));
+  gtk_widget_show (av_dframe2_titre);
+  gtk_frame_set_label_widget (GTK_FRAME (av_dframe2), av_dframe2_titre);
+  gtk_label_set_use_markup (GTK_LABEL (av_dframe2_titre), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (av_dframe2_titre), 0, 0.5);
+
+  av_dhbox_choix = gtk_hbox_new (FALSE, 10);
+  gtk_widget_show (av_dhbox_choix);
+  gtk_box_pack_start (GTK_BOX (av_dvbox1), av_dhbox_choix, FALSE, TRUE, 0);
+
+  av_dlab_message = gtk_label_new ("");
+  gtk_widget_show (av_dlab_message);
+  gtk_box_pack_start (GTK_BOX (av_dhbox_choix), av_dlab_message, TRUE, TRUE, 0);
+  gtk_label_set_use_markup (GTK_LABEL (av_dlab_message), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (av_dlab_message), 0, 0.5);
 
   av_dbut1 = gtk_button_new ();
   gtk_widget_show (av_dbut1);
-  gtk_box_pack_start (GTK_BOX (av_dvbox1), av_dbut1, FALSE, FALSE, 0);
+  gtk_box_pack_start (GTK_BOX (av_dhbox_choix), av_dbut1, FALSE, TRUE, 0);
 
-  avion_alignment7 = gtk_alignment_new (0.5, 0.5, 0, 0);
-  gtk_widget_show (avion_alignment7);
-  gtk_container_add (GTK_CONTAINER (av_dbut1), avion_alignment7);
+  av_dbut1_al = gtk_alignment_new (0.5, 0.5, 0, 0);
+  gtk_widget_show (av_dbut1_al);
+  gtk_container_add (GTK_CONTAINER (av_dbut1), av_dbut1_al);
 
-  avion_hbox12 = gtk_hbox_new (FALSE, 2);
-  gtk_widget_show (avion_hbox12);
-  gtk_container_add (GTK_CONTAINER (avion_alignment7), avion_hbox12);
+  av_dbut1_hb = gtk_hbox_new (FALSE, 4);
+  gtk_widget_show (av_dbut1_hb);
+  gtk_container_add (GTK_CONTAINER (av_dbut1_al), av_dbut1_hb);
 
-  avion_image5 = gtk_image_new_from_stock ("gtk-apply", GTK_ICON_SIZE_BUTTON);
-  gtk_widget_show (avion_image5);
-  gtk_box_pack_start (GTK_BOX (avion_hbox12), avion_image5, FALSE, FALSE, 0);
+  av_dbut1_img = gtk_image_new_from_stock ("gtk-apply", GTK_ICON_SIZE_BUTTON);
+  gtk_widget_show (av_dbut1_img);
+  gtk_box_pack_start (GTK_BOX (av_dbut1_hb), av_dbut1_img, FALSE, TRUE, 0);
 
-  avion_label38 = gtk_label_new_with_mnemonic (_("Choisir cet avion"));
-  gtk_widget_show (avion_label38);
-  gtk_box_pack_start (GTK_BOX (avion_hbox12), avion_label38, FALSE, FALSE, 0);
+  av_dbut1_lab = gtk_label_new (_("Choisir cet avion"));
+  gtk_widget_show (av_dbut1_lab);
+  gtk_box_pack_start (GTK_BOX (av_dbut1_hb), av_dbut1_lab, FALSE, TRUE, 0);
+  gtk_misc_set_alignment (GTK_MISC (av_dbut1_lab), 0, 0.5);
 
   av_lab2 = gtk_label_new (_("Disponibilit\303\251"));
   gtk_widget_show (av_lab2);
   gtk_notebook_set_tab_label (GTK_NOTEBOOK (av_not1), gtk_notebook_get_nth_page (GTK_NOTEBOOK (av_not1), 1), av_lab2);
 
-  av_mvbox1 = gtk_vbox_new (FALSE, 0);
+  av_mvbox1 = gtk_vbox_new (FALSE, 8);
   gtk_widget_show (av_mvbox1);
   gtk_container_add (GTK_CONTAINER (av_not1), av_mvbox1);
+  gtk_container_set_border_width (GTK_CONTAINER (av_mvbox1), 10);
+
+  av_p3_entete = gtk_hbox_new (FALSE, 12);
+  gtk_widget_show (av_p3_entete);
+  gtk_box_pack_start (GTK_BOX (av_mvbox1), av_p3_entete, FALSE, TRUE, 0);
+
+  av_p3_logo = gtk_image_new_from_stock ("gtk-preferences", GTK_ICON_SIZE_DIALOG);
+  gtk_widget_show (av_p3_logo);
+  gtk_box_pack_start (GTK_BOX (av_p3_entete), av_p3_logo, FALSE, TRUE, 0);
+
+  av_p3_titres = gtk_vbox_new (FALSE, 2);
+  gtk_widget_show (av_p3_titres);
+  gtk_box_pack_start (GTK_BOX (av_p3_entete), av_p3_titres, TRUE, TRUE, 0);
+
+  av_p3_titre = gtk_label_new (_("<span size=\"x-large\" weight=\"bold\" foreground=\"#1F4E79\">Maintenance</span>"));
+  gtk_widget_show (av_p3_titre);
+  gtk_box_pack_start (GTK_BOX (av_p3_titres), av_p3_titre, FALSE, TRUE, 0);
+  gtk_label_set_use_markup (GTK_LABEL (av_p3_titre), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (av_p3_titre), 0, 0.5);
+
+  av_p3_sous_titre = gtk_label_new (_("<span foreground=\"#C0504D\">Gestion des avions \342\200\242 Carthage Airways</span>"));
+  gtk_widget_show (av_p3_sous_titre);
+  gtk_box_pack_start (GTK_BOX (av_p3_titres), av_p3_sous_titre, FALSE, TRUE, 0);
+  gtk_label_set_use_markup (GTK_LABEL (av_p3_sous_titre), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (av_p3_sous_titre), 0, 0.5);
+
+  av_p3_droite = gtk_label_new (_("Suivi des r\303\251visions"));
+  gtk_widget_show (av_p3_droite);
+  gtk_box_pack_start (GTK_BOX (av_p3_entete), av_p3_droite, FALSE, TRUE, 0);
+  gtk_misc_set_alignment (GTK_MISC (av_p3_droite), 0, 0.5);
+
+  av_p3_sep = gtk_hseparator_new ();
+  gtk_widget_show (av_p3_sep);
+  gtk_box_pack_start (GTK_BOX (av_mvbox1), av_p3_sep, FALSE, TRUE, 0);
+
+  av_mframe1 = gtk_frame_new (NULL);
+  gtk_widget_show (av_mframe1);
+  gtk_box_pack_start (GTK_BOX (av_mvbox1), av_mframe1, FALSE, TRUE, 0);
+
+  av_mcontrole = gtk_vbox_new (FALSE, 6);
+  gtk_widget_show (av_mcontrole);
+  gtk_container_add (GTK_CONTAINER (av_mframe1), av_mcontrole);
+  gtk_container_set_border_width (GTK_CONTAINER (av_mcontrole), 6);
 
   av_mbut1 = gtk_button_new ();
   gtk_widget_show (av_mbut1);
-  gtk_box_pack_start (GTK_BOX (av_mvbox1), av_mbut1, FALSE, FALSE, 0);
+  gtk_box_pack_start (GTK_BOX (av_mcontrole), av_mbut1, FALSE, TRUE, 0);
 
-  avion_alignment8 = gtk_alignment_new (0.5, 0.5, 0, 0);
-  gtk_widget_show (avion_alignment8);
-  gtk_container_add (GTK_CONTAINER (av_mbut1), avion_alignment8);
-  gtk_widget_set_size_request (avion_alignment8, 30, 30);
+  av_mbut1_al = gtk_alignment_new (0.5, 0.5, 0, 0);
+  gtk_widget_show (av_mbut1_al);
+  gtk_container_add (GTK_CONTAINER (av_mbut1), av_mbut1_al);
 
-  avion_hbox13 = gtk_hbox_new (FALSE, 2);
-  gtk_widget_show (avion_hbox13);
-  gtk_container_add (GTK_CONTAINER (avion_alignment8), avion_hbox13);
+  av_mbut1_hb = gtk_hbox_new (FALSE, 4);
+  gtk_widget_show (av_mbut1_hb);
+  gtk_container_add (GTK_CONTAINER (av_mbut1_al), av_mbut1_hb);
 
-  avion_image6 = gtk_image_new_from_stock ("gtk-properties", GTK_ICON_SIZE_BUTTON);
-  gtk_widget_show (avion_image6);
-  gtk_box_pack_start (GTK_BOX (avion_hbox13), avion_image6, FALSE, FALSE, 0);
+  av_mbut1_img = gtk_image_new_from_stock ("gtk-execute", GTK_ICON_SIZE_BUTTON);
+  gtk_widget_show (av_mbut1_img);
+  gtk_box_pack_start (GTK_BOX (av_mbut1_hb), av_mbut1_img, FALSE, TRUE, 0);
 
-  avion_label40 = gtk_label_new_with_mnemonic (_("V\303\251rifier les \303\251ch\303\251ances"));
-  gtk_widget_show (avion_label40);
-  gtk_box_pack_start (GTK_BOX (avion_hbox13), avion_label40, FALSE, FALSE, 0);
+  av_mbut1_lab = gtk_label_new (_("V\303\251rifier les \303\251ch\303\251ances"));
+  gtk_widget_show (av_mbut1_lab);
+  gtk_box_pack_start (GTK_BOX (av_mbut1_hb), av_mbut1_lab, FALSE, TRUE, 0);
+  gtk_misc_set_alignment (GTK_MISC (av_mbut1_lab), 0, 0.5);
 
-  avion_scrolledwindow2 = gtk_scrolled_window_new (NULL, NULL);
-  gtk_widget_show (avion_scrolledwindow2);
-  gtk_box_pack_start (GTK_BOX (av_mvbox1), avion_scrolledwindow2, TRUE, TRUE, 0);
+  av_mlab_message = gtk_label_new ("");
+  gtk_widget_show (av_mlab_message);
+  gtk_box_pack_start (GTK_BOX (av_mcontrole), av_mlab_message, FALSE, TRUE, 0);
+  gtk_label_set_use_markup (GTK_LABEL (av_mlab_message), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (av_mlab_message), 0, 0.5);
 
-  avion_treeview2 = gtk_tree_view_new ();
-  gtk_widget_show (avion_treeview2);
-  gtk_container_add (GTK_CONTAINER (avion_scrolledwindow2), avion_treeview2);
+  av_mframe1_titre = gtk_label_new (_("<b><span foreground=\"#1F4E79\">Contr\303\264le des \303\251ch\303\251ances</span></b>"));
+  gtk_widget_show (av_mframe1_titre);
+  gtk_frame_set_label_widget (GTK_FRAME (av_mframe1), av_mframe1_titre);
+  gtk_label_set_use_markup (GTK_LABEL (av_mframe1_titre), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (av_mframe1_titre), 0, 0.5);
 
-  av_mlab1 = gtk_label_new (_("avion(s) en maintenance"));
+  av_mframe2 = gtk_frame_new (NULL);
+  gtk_widget_show (av_mframe2);
+  gtk_box_pack_start (GTK_BOX (av_mvbox1), av_mframe2, TRUE, TRUE, 0);
+
+  av_mvbox2 = gtk_vbox_new (FALSE, 6);
+  gtk_widget_show (av_mvbox2);
+  gtk_container_add (GTK_CONTAINER (av_mframe2), av_mvbox2);
+  gtk_container_set_border_width (GTK_CONTAINER (av_mvbox2), 6);
+
+  av_mtv1_sw = gtk_scrolled_window_new (NULL, NULL);
+  gtk_widget_show (av_mtv1_sw);
+  gtk_box_pack_start (GTK_BOX (av_mvbox2), av_mtv1_sw, TRUE, TRUE, 0);
+  gtk_scrolled_window_set_policy (GTK_SCROLLED_WINDOW (av_mtv1_sw), GTK_POLICY_AUTOMATIC, GTK_POLICY_AUTOMATIC);
+  gtk_scrolled_window_set_shadow_type (GTK_SCROLLED_WINDOW (av_mtv1_sw), GTK_SHADOW_IN);
+
+  av_mtv1 = gtk_tree_view_new ();
+  gtk_widget_show (av_mtv1);
+  gtk_container_add (GTK_CONTAINER (av_mtv1_sw), av_mtv1);
+  gtk_tree_view_set_rules_hint (GTK_TREE_VIEW (av_mtv1), TRUE);
+
+  av_mlab1 = gtk_label_new (_("0 avion(s) en maintenance"));
   gtk_widget_show (av_mlab1);
-  gtk_box_pack_start (GTK_BOX (av_mvbox1), av_mlab1, FALSE, FALSE, 0);
+  gtk_box_pack_start (GTK_BOX (av_mvbox2), av_mlab1, FALSE, TRUE, 0);
+  gtk_misc_set_alignment (GTK_MISC (av_mlab1), 0, 0.5);
+
+  av_mframe2_titre = gtk_label_new (_("<b><span foreground=\"#1F4E79\">Avions en maintenance</span></b>"));
+  gtk_widget_show (av_mframe2_titre);
+  gtk_frame_set_label_widget (GTK_FRAME (av_mframe2), av_mframe2_titre);
+  gtk_label_set_use_markup (GTK_LABEL (av_mframe2_titre), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (av_mframe2_titre), 0, 0.5);
 
   av_lab3 = gtk_label_new (_("Maintenance"));
   gtk_widget_show (av_lab3);
   gtk_notebook_set_tab_label (GTK_NOTEBOOK (av_not1), gtk_notebook_get_nth_page (GTK_NOTEBOOK (av_not1), 2), av_lab3);
-  gtk_widget_set_size_request (av_lab3, 110, 34);
 
   window_admin_onglet6 = gtk_hbox_new (FALSE, 6);
   gtk_widget_show (window_admin_onglet6);
@@ -3765,6 +4564,45 @@ create_window_admin (void)
   g_signal_connect ((gpointer) btn_retour, "clicked",
                     G_CALLBACK (on_btn_retour_clicked),
                     NULL);
+  g_signal_connect ((gpointer) av_sb1, "value_changed",
+                    G_CALLBACK (on_av_places_changed),
+                    NULL);
+  g_signal_connect ((gpointer) av_sb_capacite, "value_changed",
+                    G_CALLBACK (on_av_places_changed),
+                    NULL);
+  g_signal_connect ((gpointer) av_but1, "clicked",
+                    G_CALLBACK (on_av_but1_clicked),
+                    NULL);
+  g_signal_connect ((gpointer) av_but5, "clicked",
+                    G_CALLBACK (on_av_but5_clicked),
+                    NULL);
+  g_signal_connect ((gpointer) av_but6, "clicked",
+                    G_CALLBACK (on_av_but6_clicked),
+                    NULL);
+  g_signal_connect ((gpointer) av_tv1, "row_activated",
+                    G_CALLBACK (on_av_tv1_row_activated),
+                    NULL);
+  g_signal_connect ((gpointer) av_tv1, "cursor_changed",
+                    G_CALLBACK (on_av_tv1_cursor_changed),
+                    NULL);
+  g_signal_connect ((gpointer) av_but2, "clicked",
+                    G_CALLBACK (on_av_but2_clicked),
+                    NULL);
+  g_signal_connect ((gpointer) av_but3, "clicked",
+                    G_CALLBACK (on_av_but3_clicked),
+                    NULL);
+  g_signal_connect ((gpointer) av_but4, "clicked",
+                    G_CALLBACK (on_av_but4_clicked),
+                    NULL);
+  g_signal_connect ((gpointer) av_dbut_chercher, "clicked",
+                    G_CALLBACK (on_av_dbut_chercher_clicked),
+                    NULL);
+  g_signal_connect ((gpointer) av_dbut1, "clicked",
+                    G_CALLBACK (on_av_dbut1_clicked),
+                    NULL);
+  g_signal_connect ((gpointer) av_mbut1, "clicked",
+                    G_CALLBACK (on_av_mbut1_clicked),
+                    NULL);
 
   /* Store pointers to all widgets, for use by lookup_widget(). */
   GLADE_HOOKUP_OBJECT_NO_REF (window_admin, window_admin, "window_admin");
@@ -3950,8 +4788,15 @@ create_window_admin (void)
   GLADE_HOOKUP_OBJECT (window_admin, window_admin_sw3, "window_admin_sw3");
   GLADE_HOOKUP_OBJECT (window_admin, window_admin_vp3, "window_admin_vp3");
   GLADE_HOOKUP_OBJECT (window_admin, WWvboxGestionPassagers, "WWvboxGestionPassagers");
+  GLADE_HOOKUP_OBJECT (window_admin, WWadm_entete, "WWadm_entete");
+  GLADE_HOOKUP_OBJECT (window_admin, WWadm_logo, "WWadm_logo");
+  GLADE_HOOKUP_OBJECT (window_admin, WWadm_titres, "WWadm_titres");
+  GLADE_HOOKUP_OBJECT (window_admin, WWadm_titre, "WWadm_titre");
+  GLADE_HOOKUP_OBJECT (window_admin, WWadm_sous_titre, "WWadm_sous_titre");
+  GLADE_HOOKUP_OBJECT (window_admin, WWadm_droite, "WWadm_droite");
+  GLADE_HOOKUP_OBJECT (window_admin, WWadm_sep, "WWadm_sep");
+  GLADE_HOOKUP_OBJECT (window_admin, WWframeFormulaire, "WWframeFormulaire");
   GLADE_HOOKUP_OBJECT (window_admin, WWtableFormulaire, "WWtableFormulaire");
-  GLADE_HOOKUP_OBJECT (window_admin, WWlabelTitre, "WWlabelTitre");
   GLADE_HOOKUP_OBJECT (window_admin, WWlabelCIN, "WWlabelCIN");
   GLADE_HOOKUP_OBJECT (window_admin, WWtextCIN, "WWtextCIN");
   GLADE_HOOKUP_OBJECT (window_admin, WWlabelNom, "WWlabelNom");
@@ -3977,21 +4822,56 @@ create_window_admin (void)
   GLADE_HOOKUP_OBJECT (window_admin, WWhboxOptions, "WWhboxOptions");
   GLADE_HOOKUP_OBJECT (window_admin, WWcheckPMR, "WWcheckPMR");
   GLADE_HOOKUP_OBJECT (window_admin, WWcheckNewsletter, "WWcheckNewsletter");
-  GLADE_HOOKUP_OBJECT (window_admin, WWhboxRecherche, "WWhboxRecherche");
+  GLADE_HOOKUP_OBJECT (window_admin, WWlabelTitre, "WWlabelTitre");
+  GLADE_HOOKUP_OBJECT (window_admin, WWframeRecherche, "WWframeRecherche");
+  GLADE_HOOKUP_OBJECT (window_admin, WWtableRecherche, "WWtableRecherche");
+  GLADE_HOOKUP_OBJECT (window_admin, WWlabelRecherche, "WWlabelRecherche");
   GLADE_HOOKUP_OBJECT (window_admin, WWtextRecherche, "WWtextRecherche");
   GLADE_HOOKUP_OBJECT (window_admin, WWboutonRechercher, "WWboutonRechercher");
+  GLADE_HOOKUP_OBJECT (window_admin, WWboutonRechercher_al, "WWboutonRechercher_al");
+  GLADE_HOOKUP_OBJECT (window_admin, WWboutonRechercher_hb, "WWboutonRechercher_hb");
+  GLADE_HOOKUP_OBJECT (window_admin, WWboutonRechercher_img, "WWboutonRechercher_img");
+  GLADE_HOOKUP_OBJECT (window_admin, WWboutonRechercher_lab, "WWboutonRechercher_lab");
   GLADE_HOOKUP_OBJECT (window_admin, WWlabelNiveauFiltre, "WWlabelNiveauFiltre");
   GLADE_HOOKUP_OBJECT (window_admin, WWcomboNiveau, "WWcomboNiveau");
+  GLADE_HOOKUP_OBJECT (window_admin, WWlabelTri, "WWlabelTri");
+  GLADE_HOOKUP_OBJECT (window_admin, WWhboxTri, "WWhboxTri");
   GLADE_HOOKUP_OBJECT (window_admin, WWradioTriCroissant, "WWradioTriCroissant");
   GLADE_HOOKUP_OBJECT (window_admin, WWradioTriDecroissant, "WWradioTriDecroissant");
   GLADE_HOOKUP_OBJECT (window_admin, WWboutonTrier, "WWboutonTrier");
+  GLADE_HOOKUP_OBJECT (window_admin, WWboutonTrier_al, "WWboutonTrier_al");
+  GLADE_HOOKUP_OBJECT (window_admin, WWboutonTrier_hb, "WWboutonTrier_hb");
+  GLADE_HOOKUP_OBJECT (window_admin, WWboutonTrier_img, "WWboutonTrier_img");
+  GLADE_HOOKUP_OBJECT (window_admin, WWboutonTrier_lab, "WWboutonTrier_lab");
+  GLADE_HOOKUP_OBJECT (window_admin, WWframeRecherche_titre, "WWframeRecherche_titre");
+  GLADE_HOOKUP_OBJECT (window_admin, WWframeListe, "WWframeListe");
+  GLADE_HOOKUP_OBJECT (window_admin, WWvboxListe, "WWvboxListe");
   GLADE_HOOKUP_OBJECT (window_admin, WWscrolledPassagers, "WWscrolledPassagers");
   GLADE_HOOKUP_OBJECT (window_admin, WWtreeviewPassagers, "WWtreeviewPassagers");
+  GLADE_HOOKUP_OBJECT (window_admin, WWlabelNbPassagers, "WWlabelNbPassagers");
+  GLADE_HOOKUP_OBJECT (window_admin, WWframeListe_titre, "WWframeListe_titre");
+  GLADE_HOOKUP_OBJECT (window_admin, WWlabelMessage, "WWlabelMessage");
   GLADE_HOOKUP_OBJECT (window_admin, WWhboxBoutons, "WWhboxBoutons");
   GLADE_HOOKUP_OBJECT (window_admin, WWboutonAjouter, "WWboutonAjouter");
+  GLADE_HOOKUP_OBJECT (window_admin, WWboutonAjouter_al, "WWboutonAjouter_al");
+  GLADE_HOOKUP_OBJECT (window_admin, WWboutonAjouter_hb, "WWboutonAjouter_hb");
+  GLADE_HOOKUP_OBJECT (window_admin, WWboutonAjouter_img, "WWboutonAjouter_img");
+  GLADE_HOOKUP_OBJECT (window_admin, WWboutonAjouter_lab, "WWboutonAjouter_lab");
   GLADE_HOOKUP_OBJECT (window_admin, WWboutonModifier, "WWboutonModifier");
+  GLADE_HOOKUP_OBJECT (window_admin, WWboutonModifier_al, "WWboutonModifier_al");
+  GLADE_HOOKUP_OBJECT (window_admin, WWboutonModifier_hb, "WWboutonModifier_hb");
+  GLADE_HOOKUP_OBJECT (window_admin, WWboutonModifier_img, "WWboutonModifier_img");
+  GLADE_HOOKUP_OBJECT (window_admin, WWboutonModifier_lab, "WWboutonModifier_lab");
   GLADE_HOOKUP_OBJECT (window_admin, WWboutonSupprimer, "WWboutonSupprimer");
+  GLADE_HOOKUP_OBJECT (window_admin, WWboutonSupprimer_al, "WWboutonSupprimer_al");
+  GLADE_HOOKUP_OBJECT (window_admin, WWboutonSupprimer_hb, "WWboutonSupprimer_hb");
+  GLADE_HOOKUP_OBJECT (window_admin, WWboutonSupprimer_img, "WWboutonSupprimer_img");
+  GLADE_HOOKUP_OBJECT (window_admin, WWboutonSupprimer_lab, "WWboutonSupprimer_lab");
   GLADE_HOOKUP_OBJECT (window_admin, WWboutonQuitter, "WWboutonQuitter");
+  GLADE_HOOKUP_OBJECT (window_admin, WWboutonQuitter_al, "WWboutonQuitter_al");
+  GLADE_HOOKUP_OBJECT (window_admin, WWboutonQuitter_hb, "WWboutonQuitter_hb");
+  GLADE_HOOKUP_OBJECT (window_admin, WWboutonQuitter_img, "WWboutonQuitter_img");
+  GLADE_HOOKUP_OBJECT (window_admin, WWboutonQuitter_lab, "WWboutonQuitter_lab");
   GLADE_HOOKUP_OBJECT (window_admin, window_admin_onglet3, "window_admin_onglet3");
   GLADE_HOOKUP_OBJECT (window_admin, window_admin_onglet3_img, "window_admin_onglet3_img");
   GLADE_HOOKUP_OBJECT (window_admin, window_admin_onglet3_lbl, "window_admin_onglet3_lbl");
@@ -4172,52 +5052,61 @@ create_window_admin (void)
   GLADE_HOOKUP_OBJECT (window_admin, window_admin_vp6, "window_admin_vp6");
   GLADE_HOOKUP_OBJECT (window_admin, av_not1, "av_not1");
   GLADE_HOOKUP_OBJECT (window_admin, av_vbox1, "av_vbox1");
+  GLADE_HOOKUP_OBJECT (window_admin, av_p1_entete, "av_p1_entete");
+  GLADE_HOOKUP_OBJECT (window_admin, av_p1_logo, "av_p1_logo");
+  GLADE_HOOKUP_OBJECT (window_admin, av_p1_titres, "av_p1_titres");
+  GLADE_HOOKUP_OBJECT (window_admin, av_p1_titre, "av_p1_titre");
+  GLADE_HOOKUP_OBJECT (window_admin, av_p1_sous_titre, "av_p1_sous_titre");
+  GLADE_HOOKUP_OBJECT (window_admin, av_p1_droite, "av_p1_droite");
+  GLADE_HOOKUP_OBJECT (window_admin, av_p1_sep, "av_p1_sep");
   GLADE_HOOKUP_OBJECT (window_admin, av_frame1, "av_frame1");
-  GLADE_HOOKUP_OBJECT (window_admin, av_tab1, "av_tab1");
   GLADE_HOOKUP_OBJECT (window_admin, avion_table1, "avion_table1");
   GLADE_HOOKUP_OBJECT (window_admin, av_lab5, "av_lab5");
-  GLADE_HOOKUP_OBJECT (window_admin, av_lab6, "av_lab6");
-  GLADE_HOOKUP_OBJECT (window_admin, av_lab7, "av_lab7");
-  GLADE_HOOKUP_OBJECT (window_admin, av_lab8, "av_lab8");
-  GLADE_HOOKUP_OBJECT (window_admin, av_lab9, "av_lab9");
-  GLADE_HOOKUP_OBJECT (window_admin, av_lab10, "av_lab10");
-  GLADE_HOOKUP_OBJECT (window_admin, av_lab11, "av_lab11");
-  GLADE_HOOKUP_OBJECT (window_admin, av_lab12, "av_lab12");
-  GLADE_HOOKUP_OBJECT (window_admin, av_lab13, "av_lab13");
-  GLADE_HOOKUP_OBJECT (window_admin, av_lab14, "av_lab14");
   GLADE_HOOKUP_OBJECT (window_admin, av_ent1, "av_ent1");
+  GLADE_HOOKUP_OBJECT (window_admin, av_lab6, "av_lab6");
   GLADE_HOOKUP_OBJECT (window_admin, av_ent2, "av_ent2");
+  GLADE_HOOKUP_OBJECT (window_admin, av_lab7, "av_lab7");
   GLADE_HOOKUP_OBJECT (window_admin, av_sb1, "av_sb1");
-  GLADE_HOOKUP_OBJECT (window_admin, av_hbox1, "av_hbox1");
-  GLADE_HOOKUP_OBJECT (window_admin, av_sb2, "av_sb2");
-  GLADE_HOOKUP_OBJECT (window_admin, av_sb3, "av_sb3");
-  GLADE_HOOKUP_OBJECT (window_admin, av_sb4, "av_sb4");
+  GLADE_HOOKUP_OBJECT (window_admin, av_lab10, "av_lab10");
   GLADE_HOOKUP_OBJECT (window_admin, av_ent3, "av_ent3");
-  GLADE_HOOKUP_OBJECT (window_admin, av_lab15, "av_lab15");
-  GLADE_HOOKUP_OBJECT (window_admin, av_sb5, "av_sb5");
-  GLADE_HOOKUP_OBJECT (window_admin, av_sb6, "av_sb6");
-  GLADE_HOOKUP_OBJECT (window_admin, av_hbox2, "av_hbox2");
-  GLADE_HOOKUP_OBJECT (window_admin, av_sb7, "av_sb7");
-  GLADE_HOOKUP_OBJECT (window_admin, av_sb8, "av_sb8");
-  GLADE_HOOKUP_OBJECT (window_admin, av_sb9, "av_sb9");
+  GLADE_HOOKUP_OBJECT (window_admin, av_lab11, "av_lab11");
+  GLADE_HOOKUP_OBJECT (window_admin, av_sb_capacite, "av_sb_capacite");
+  GLADE_HOOKUP_OBJECT (window_admin, av_lab12, "av_lab12");
+  GLADE_HOOKUP_OBJECT (window_admin, av_lab_dispo, "av_lab_dispo");
+  GLADE_HOOKUP_OBJECT (window_admin, av_lab8, "av_lab8");
   GLADE_HOOKUP_OBJECT (window_admin, av_hboxrb, "av_hboxrb");
   GLADE_HOOKUP_OBJECT (window_admin, av_rb1, "av_rb1");
   GLADE_HOOKUP_OBJECT (window_admin, av_rb2, "av_rb2");
   GLADE_HOOKUP_OBJECT (window_admin, av_rb3, "av_rb3");
-  GLADE_HOOKUP_OBJECT (window_admin, av_lab4, "av_lab4");
+  GLADE_HOOKUP_OBJECT (window_admin, av_lab13, "av_lab13");
+  GLADE_HOOKUP_OBJECT (window_admin, av_sb6, "av_sb6");
+  GLADE_HOOKUP_OBJECT (window_admin, av_lab9, "av_lab9");
+  GLADE_HOOKUP_OBJECT (window_admin, av_hbox1, "av_hbox1");
+  GLADE_HOOKUP_OBJECT (window_admin, av_sb2, "av_sb2");
+  GLADE_HOOKUP_OBJECT (window_admin, av_sb3, "av_sb3");
+  GLADE_HOOKUP_OBJECT (window_admin, av_sb4, "av_sb4");
+  GLADE_HOOKUP_OBJECT (window_admin, av_lab14, "av_lab14");
+  GLADE_HOOKUP_OBJECT (window_admin, av_hbox2, "av_hbox2");
+  GLADE_HOOKUP_OBJECT (window_admin, av_sb7, "av_sb7");
+  GLADE_HOOKUP_OBJECT (window_admin, av_sb8, "av_sb8");
+  GLADE_HOOKUP_OBJECT (window_admin, av_sb9, "av_sb9");
+  GLADE_HOOKUP_OBJECT (window_admin, av_hbox_ajout, "av_hbox_ajout");
+  GLADE_HOOKUP_OBJECT (window_admin, av_lab_message, "av_lab_message");
   GLADE_HOOKUP_OBJECT (window_admin, av_but1, "av_but1");
-  GLADE_HOOKUP_OBJECT (window_admin, avion_alignment11, "avion_alignment11");
-  GLADE_HOOKUP_OBJECT (window_admin, avion_hbox19, "avion_hbox19");
-  GLADE_HOOKUP_OBJECT (window_admin, avion_image8, "avion_image8");
-  GLADE_HOOKUP_OBJECT (window_admin, avion_label54, "avion_label54");
+  GLADE_HOOKUP_OBJECT (window_admin, av_but1_al, "av_but1_al");
+  GLADE_HOOKUP_OBJECT (window_admin, av_but1_hb, "av_but1_hb");
+  GLADE_HOOKUP_OBJECT (window_admin, av_but1_img, "av_but1_img");
+  GLADE_HOOKUP_OBJECT (window_admin, av_but1_lab, "av_but1_lab");
+  GLADE_HOOKUP_OBJECT (window_admin, av_frame1_titre, "av_frame1_titre");
   GLADE_HOOKUP_OBJECT (window_admin, av_frame2, "av_frame2");
-  GLADE_HOOKUP_OBJECT (window_admin, av_tab2, "av_tab2");
-  GLADE_HOOKUP_OBJECT (window_admin, av_vbox2, "av_vbox2");
-  GLADE_HOOKUP_OBJECT (window_admin, av_hbox8, "av_hbox8");
+  GLADE_HOOKUP_OBJECT (window_admin, av_t_recherche, "av_t_recherche");
   GLADE_HOOKUP_OBJECT (window_admin, av_lab17, "av_lab17");
   GLADE_HOOKUP_OBJECT (window_admin, av_ent4, "av_ent4");
   GLADE_HOOKUP_OBJECT (window_admin, av_but5, "av_but5");
-  GLADE_HOOKUP_OBJECT (window_admin, av_hbox9, "av_hbox9");
+  GLADE_HOOKUP_OBJECT (window_admin, av_but5_al, "av_but5_al");
+  GLADE_HOOKUP_OBJECT (window_admin, av_but5_hb, "av_but5_hb");
+  GLADE_HOOKUP_OBJECT (window_admin, av_but5_img, "av_but5_img");
+  GLADE_HOOKUP_OBJECT (window_admin, av_but5_lab, "av_but5_lab");
   GLADE_HOOKUP_OBJECT (window_admin, av_lab18, "av_lab18");
   GLADE_HOOKUP_OBJECT (window_admin, av_ent5, "av_ent5");
   GLADE_HOOKUP_OBJECT (window_admin, av_lab19, "av_lab19");
@@ -4225,79 +5114,144 @@ create_window_admin (void)
   GLADE_HOOKUP_OBJECT (window_admin, av_lab20, "av_lab20");
   GLADE_HOOKUP_OBJECT (window_admin, av_cb2, "av_cb2");
   GLADE_HOOKUP_OBJECT (window_admin, av_but6, "av_but6");
-  GLADE_HOOKUP_OBJECT (window_admin, av_lab16, "av_lab16");
-  GLADE_HOOKUP_OBJECT (window_admin, av_sw1, "av_sw1");
+  GLADE_HOOKUP_OBJECT (window_admin, av_but6_al, "av_but6_al");
+  GLADE_HOOKUP_OBJECT (window_admin, av_but6_hb, "av_but6_hb");
+  GLADE_HOOKUP_OBJECT (window_admin, av_but6_img, "av_but6_img");
+  GLADE_HOOKUP_OBJECT (window_admin, av_but6_lab, "av_but6_lab");
+  GLADE_HOOKUP_OBJECT (window_admin, av_frame2_titre, "av_frame2_titre");
+  GLADE_HOOKUP_OBJECT (window_admin, av_paned, "av_paned");
+  GLADE_HOOKUP_OBJECT (window_admin, av_f_liste, "av_f_liste");
+  GLADE_HOOKUP_OBJECT (window_admin, av_v_liste, "av_v_liste");
+  GLADE_HOOKUP_OBJECT (window_admin, av_tv1_sw, "av_tv1_sw");
   GLADE_HOOKUP_OBJECT (window_admin, av_tv1, "av_tv1");
+  GLADE_HOOKUP_OBJECT (window_admin, av_lab_nb, "av_lab_nb");
+  GLADE_HOOKUP_OBJECT (window_admin, av_f_liste_titre, "av_f_liste_titre");
+  GLADE_HOOKUP_OBJECT (window_admin, av_f_details, "av_f_details");
+  GLADE_HOOKUP_OBJECT (window_admin, av_v_details, "av_v_details");
+  GLADE_HOOKUP_OBJECT (window_admin, av_carte, "av_carte");
+  GLADE_HOOKUP_OBJECT (window_admin, av_image_etat, "av_image_etat");
+  GLADE_HOOKUP_OBJECT (window_admin, av_carte_txt, "av_carte_txt");
+  GLADE_HOOKUP_OBJECT (window_admin, av_val_titre, "av_val_titre");
+  GLADE_HOOKUP_OBJECT (window_admin, av_val_resume, "av_val_resume");
+  GLADE_HOOKUP_OBJECT (window_admin, av_sep_det, "av_sep_det");
+  GLADE_HOOKUP_OBJECT (window_admin, av_t_details, "av_t_details");
+  GLADE_HOOKUP_OBJECT (window_admin, av_l_id, "av_l_id");
+  GLADE_HOOKUP_OBJECT (window_admin, av_val_id, "av_val_id");
+  GLADE_HOOKUP_OBJECT (window_admin, av_l_immat, "av_l_immat");
+  GLADE_HOOKUP_OBJECT (window_admin, av_val_immat, "av_val_immat");
+  GLADE_HOOKUP_OBJECT (window_admin, av_l_modele, "av_l_modele");
+  GLADE_HOOKUP_OBJECT (window_admin, av_val_modele, "av_val_modele");
+  GLADE_HOOKUP_OBJECT (window_admin, av_l_capacite, "av_l_capacite");
+  GLADE_HOOKUP_OBJECT (window_admin, av_val_capacite, "av_val_capacite");
+  GLADE_HOOKUP_OBJECT (window_admin, av_l_reservees, "av_l_reservees");
+  GLADE_HOOKUP_OBJECT (window_admin, av_val_reservees, "av_val_reservees");
+  GLADE_HOOKUP_OBJECT (window_admin, av_l_disponibles, "av_l_disponibles");
+  GLADE_HOOKUP_OBJECT (window_admin, av_val_disponibles, "av_val_disponibles");
+  GLADE_HOOKUP_OBJECT (window_admin, av_l_etat, "av_l_etat");
+  GLADE_HOOKUP_OBJECT (window_admin, av_val_etat, "av_val_etat");
+  GLADE_HOOKUP_OBJECT (window_admin, av_l_heures, "av_l_heures");
+  GLADE_HOOKUP_OBJECT (window_admin, av_val_heures, "av_val_heures");
+  GLADE_HOOKUP_OBJECT (window_admin, av_l_revision, "av_l_revision");
+  GLADE_HOOKUP_OBJECT (window_admin, av_val_revision, "av_val_revision");
+  GLADE_HOOKUP_OBJECT (window_admin, av_l_echeance, "av_l_echeance");
+  GLADE_HOOKUP_OBJECT (window_admin, av_val_echeance, "av_val_echeance");
+  GLADE_HOOKUP_OBJECT (window_admin, av_l_remplissage, "av_l_remplissage");
+  GLADE_HOOKUP_OBJECT (window_admin, av_progress, "av_progress");
+  GLADE_HOOKUP_OBJECT (window_admin, av_formule, "av_formule");
+  GLADE_HOOKUP_OBJECT (window_admin, av_f_details_titre, "av_f_details_titre");
   GLADE_HOOKUP_OBJECT (window_admin, av_vbox3, "av_vbox3");
   GLADE_HOOKUP_OBJECT (window_admin, av_but2, "av_but2");
-  GLADE_HOOKUP_OBJECT (window_admin, avion_alignment12, "avion_alignment12");
-  GLADE_HOOKUP_OBJECT (window_admin, avion_hbox20, "avion_hbox20");
-  GLADE_HOOKUP_OBJECT (window_admin, avion_image9, "avion_image9");
-  GLADE_HOOKUP_OBJECT (window_admin, avion_label55, "avion_label55");
+  GLADE_HOOKUP_OBJECT (window_admin, av_but2_al, "av_but2_al");
+  GLADE_HOOKUP_OBJECT (window_admin, av_but2_hb, "av_but2_hb");
+  GLADE_HOOKUP_OBJECT (window_admin, av_but2_img, "av_but2_img");
+  GLADE_HOOKUP_OBJECT (window_admin, av_but2_lab, "av_but2_lab");
   GLADE_HOOKUP_OBJECT (window_admin, av_but3, "av_but3");
-  GLADE_HOOKUP_OBJECT (window_admin, avion_alignment13, "avion_alignment13");
-  GLADE_HOOKUP_OBJECT (window_admin, avion_hbox21, "avion_hbox21");
-  GLADE_HOOKUP_OBJECT (window_admin, avion_image10, "avion_image10");
-  GLADE_HOOKUP_OBJECT (window_admin, avion_label56, "avion_label56");
+  GLADE_HOOKUP_OBJECT (window_admin, av_but3_al, "av_but3_al");
+  GLADE_HOOKUP_OBJECT (window_admin, av_but3_hb, "av_but3_hb");
+  GLADE_HOOKUP_OBJECT (window_admin, av_but3_img, "av_but3_img");
+  GLADE_HOOKUP_OBJECT (window_admin, av_but3_lab, "av_but3_lab");
   GLADE_HOOKUP_OBJECT (window_admin, av_but4, "av_but4");
-  GLADE_HOOKUP_OBJECT (window_admin, avion_alignment15, "avion_alignment15");
-  GLADE_HOOKUP_OBJECT (window_admin, avion_hbox23, "avion_hbox23");
-  GLADE_HOOKUP_OBJECT (window_admin, avion_image12, "avion_image12");
-  GLADE_HOOKUP_OBJECT (window_admin, avion_label58, "avion_label58");
-  GLADE_HOOKUP_OBJECT (window_admin, av_but5_2, "av_but5_2");
-  GLADE_HOOKUP_OBJECT (window_admin, avion_alignment14, "avion_alignment14");
-  GLADE_HOOKUP_OBJECT (window_admin, avion_hbox22, "avion_hbox22");
-  GLADE_HOOKUP_OBJECT (window_admin, avion_image11, "avion_image11");
-  GLADE_HOOKUP_OBJECT (window_admin, avion_label57, "avion_label57");
+  GLADE_HOOKUP_OBJECT (window_admin, av_but4_al, "av_but4_al");
+  GLADE_HOOKUP_OBJECT (window_admin, av_but4_hb, "av_but4_hb");
+  GLADE_HOOKUP_OBJECT (window_admin, av_but4_img, "av_but4_img");
+  GLADE_HOOKUP_OBJECT (window_admin, av_but4_lab, "av_but4_lab");
   GLADE_HOOKUP_OBJECT (window_admin, av_lab1, "av_lab1");
   GLADE_HOOKUP_OBJECT (window_admin, av_dvbox1, "av_dvbox1");
+  GLADE_HOOKUP_OBJECT (window_admin, av_p2_entete, "av_p2_entete");
+  GLADE_HOOKUP_OBJECT (window_admin, av_p2_logo, "av_p2_logo");
+  GLADE_HOOKUP_OBJECT (window_admin, av_p2_titres, "av_p2_titres");
+  GLADE_HOOKUP_OBJECT (window_admin, av_p2_titre, "av_p2_titre");
+  GLADE_HOOKUP_OBJECT (window_admin, av_p2_sous_titre, "av_p2_sous_titre");
+  GLADE_HOOKUP_OBJECT (window_admin, av_p2_droite, "av_p2_droite");
+  GLADE_HOOKUP_OBJECT (window_admin, av_p2_sep, "av_p2_sep");
   GLADE_HOOKUP_OBJECT (window_admin, av_dframe1, "av_dframe1");
-  GLADE_HOOKUP_OBJECT (window_admin, av_dtab1, "av_dtab1");
-  GLADE_HOOKUP_OBJECT (window_admin, av_dtable2, "av_dtable2");
+  GLADE_HOOKUP_OBJECT (window_admin, av_dcreneau, "av_dcreneau");
+  GLADE_HOOKUP_OBJECT (window_admin, av_dcols, "av_dcols");
+  GLADE_HOOKUP_OBJECT (window_admin, av_ddebut, "av_ddebut");
+  GLADE_HOOKUP_OBJECT (window_admin, av_dlab_debut, "av_dlab_debut");
+  GLADE_HOOKUP_OBJECT (window_admin, av_cal1, "av_cal1");
+  GLADE_HOOKUP_OBJECT (window_admin, av_dheure_debut, "av_dheure_debut");
+  GLADE_HOOKUP_OBJECT (window_admin, av_dheure_debut_l, "av_dheure_debut_l");
+  GLADE_HOOKUP_OBJECT (window_admin, av_dsb5, "av_dsb5");
+  GLADE_HOOKUP_OBJECT (window_admin, av_dheure_debut_dp, "av_dheure_debut_dp");
+  GLADE_HOOKUP_OBJECT (window_admin, av_dsb6, "av_dsb6");
+  GLADE_HOOKUP_OBJECT (window_admin, av_dvsep, "av_dvsep");
+  GLADE_HOOKUP_OBJECT (window_admin, av_dfin, "av_dfin");
+  GLADE_HOOKUP_OBJECT (window_admin, av_dlab_fin, "av_dlab_fin");
+  GLADE_HOOKUP_OBJECT (window_admin, av_dcal2, "av_dcal2");
+  GLADE_HOOKUP_OBJECT (window_admin, av_dheure_fin, "av_dheure_fin");
+  GLADE_HOOKUP_OBJECT (window_admin, av_dheure_fin_l, "av_dheure_fin_l");
+  GLADE_HOOKUP_OBJECT (window_admin, av_dsb10, "av_dsb10");
+  GLADE_HOOKUP_OBJECT (window_admin, av_dheure_fin_dp, "av_dheure_fin_dp");
+  GLADE_HOOKUP_OBJECT (window_admin, av_dsb11, "av_dsb11");
   GLADE_HOOKUP_OBJECT (window_admin, av_dhbox1, "av_dhbox1");
   GLADE_HOOKUP_OBJECT (window_admin, av_dlab2, "av_dlab2");
   GLADE_HOOKUP_OBJECT (window_admin, av_dsb1, "av_dsb1");
+  GLADE_HOOKUP_OBJECT (window_admin, av_dlab_vol, "av_dlab_vol");
   GLADE_HOOKUP_OBJECT (window_admin, av_dent1, "av_dent1");
-  GLADE_HOOKUP_OBJECT (window_admin, av_dhbox2, "av_dhbox2");
-  GLADE_HOOKUP_OBJECT (window_admin, av_dlab3, "av_dlab3");
-  GLADE_HOOKUP_OBJECT (window_admin, av_dspace1, "av_dspace1");
-  GLADE_HOOKUP_OBJECT (window_admin, av_cal1, "av_cal1");
-  GLADE_HOOKUP_OBJECT (window_admin, av_dspace2, "av_dspace2");
-  GLADE_HOOKUP_OBJECT (window_admin, av_dsb5, "av_dsb5");
-  GLADE_HOOKUP_OBJECT (window_admin, av_dspace4, "av_dspace4");
-  GLADE_HOOKUP_OBJECT (window_admin, av_dlab6, "av_dlab6");
-  GLADE_HOOKUP_OBJECT (window_admin, av_dsb6, "av_dsb6");
-  GLADE_HOOKUP_OBJECT (window_admin, av_dspace9, "av_dspace9");
-  GLADE_HOOKUP_OBJECT (window_admin, av_dhbox3, "av_dhbox3");
-  GLADE_HOOKUP_OBJECT (window_admin, av_dlab7, "av_dlab7");
-  GLADE_HOOKUP_OBJECT (window_admin, av_dspace5, "av_dspace5");
-  GLADE_HOOKUP_OBJECT (window_admin, av_dcal2, "av_dcal2");
-  GLADE_HOOKUP_OBJECT (window_admin, av_dspace6, "av_dspace6");
-  GLADE_HOOKUP_OBJECT (window_admin, av_dspace7, "av_dspace7");
-  GLADE_HOOKUP_OBJECT (window_admin, av_dspace8, "av_dspace8");
-  GLADE_HOOKUP_OBJECT (window_admin, av_dsb10, "av_dsb10");
-  GLADE_HOOKUP_OBJECT (window_admin, av_dlab10, "av_dlab10");
-  GLADE_HOOKUP_OBJECT (window_admin, av_dsb11, "av_dsb11");
-  GLADE_HOOKUP_OBJECT (window_admin, av_dlab1, "av_dlab1");
+  GLADE_HOOKUP_OBJECT (window_admin, av_dbut_chercher, "av_dbut_chercher");
+  GLADE_HOOKUP_OBJECT (window_admin, av_dbut_chercher_al, "av_dbut_chercher_al");
+  GLADE_HOOKUP_OBJECT (window_admin, av_dbut_chercher_hb, "av_dbut_chercher_hb");
+  GLADE_HOOKUP_OBJECT (window_admin, av_dbut_chercher_img, "av_dbut_chercher_img");
+  GLADE_HOOKUP_OBJECT (window_admin, av_dbut_chercher_lab, "av_dbut_chercher_lab");
+  GLADE_HOOKUP_OBJECT (window_admin, av_dframe1_titre, "av_dframe1_titre");
+  GLADE_HOOKUP_OBJECT (window_admin, av_dframe2, "av_dframe2");
   GLADE_HOOKUP_OBJECT (window_admin, av_dvbox2, "av_dvbox2");
-  GLADE_HOOKUP_OBJECT (window_admin, av_dlab12, "av_dlab12");
-  GLADE_HOOKUP_OBJECT (window_admin, avion_scrolledwindow1, "avion_scrolledwindow1");
+  GLADE_HOOKUP_OBJECT (window_admin, av_dtv1_sw, "av_dtv1_sw");
   GLADE_HOOKUP_OBJECT (window_admin, av_dtv1, "av_dtv1");
+  GLADE_HOOKUP_OBJECT (window_admin, av_dlab_nb, "av_dlab_nb");
+  GLADE_HOOKUP_OBJECT (window_admin, av_dframe2_titre, "av_dframe2_titre");
+  GLADE_HOOKUP_OBJECT (window_admin, av_dhbox_choix, "av_dhbox_choix");
+  GLADE_HOOKUP_OBJECT (window_admin, av_dlab_message, "av_dlab_message");
   GLADE_HOOKUP_OBJECT (window_admin, av_dbut1, "av_dbut1");
-  GLADE_HOOKUP_OBJECT (window_admin, avion_alignment7, "avion_alignment7");
-  GLADE_HOOKUP_OBJECT (window_admin, avion_hbox12, "avion_hbox12");
-  GLADE_HOOKUP_OBJECT (window_admin, avion_image5, "avion_image5");
-  GLADE_HOOKUP_OBJECT (window_admin, avion_label38, "avion_label38");
+  GLADE_HOOKUP_OBJECT (window_admin, av_dbut1_al, "av_dbut1_al");
+  GLADE_HOOKUP_OBJECT (window_admin, av_dbut1_hb, "av_dbut1_hb");
+  GLADE_HOOKUP_OBJECT (window_admin, av_dbut1_img, "av_dbut1_img");
+  GLADE_HOOKUP_OBJECT (window_admin, av_dbut1_lab, "av_dbut1_lab");
   GLADE_HOOKUP_OBJECT (window_admin, av_lab2, "av_lab2");
   GLADE_HOOKUP_OBJECT (window_admin, av_mvbox1, "av_mvbox1");
+  GLADE_HOOKUP_OBJECT (window_admin, av_p3_entete, "av_p3_entete");
+  GLADE_HOOKUP_OBJECT (window_admin, av_p3_logo, "av_p3_logo");
+  GLADE_HOOKUP_OBJECT (window_admin, av_p3_titres, "av_p3_titres");
+  GLADE_HOOKUP_OBJECT (window_admin, av_p3_titre, "av_p3_titre");
+  GLADE_HOOKUP_OBJECT (window_admin, av_p3_sous_titre, "av_p3_sous_titre");
+  GLADE_HOOKUP_OBJECT (window_admin, av_p3_droite, "av_p3_droite");
+  GLADE_HOOKUP_OBJECT (window_admin, av_p3_sep, "av_p3_sep");
+  GLADE_HOOKUP_OBJECT (window_admin, av_mframe1, "av_mframe1");
+  GLADE_HOOKUP_OBJECT (window_admin, av_mcontrole, "av_mcontrole");
   GLADE_HOOKUP_OBJECT (window_admin, av_mbut1, "av_mbut1");
-  GLADE_HOOKUP_OBJECT (window_admin, avion_alignment8, "avion_alignment8");
-  GLADE_HOOKUP_OBJECT (window_admin, avion_hbox13, "avion_hbox13");
-  GLADE_HOOKUP_OBJECT (window_admin, avion_image6, "avion_image6");
-  GLADE_HOOKUP_OBJECT (window_admin, avion_label40, "avion_label40");
-  GLADE_HOOKUP_OBJECT (window_admin, avion_scrolledwindow2, "avion_scrolledwindow2");
-  GLADE_HOOKUP_OBJECT (window_admin, avion_treeview2, "avion_treeview2");
+  GLADE_HOOKUP_OBJECT (window_admin, av_mbut1_al, "av_mbut1_al");
+  GLADE_HOOKUP_OBJECT (window_admin, av_mbut1_hb, "av_mbut1_hb");
+  GLADE_HOOKUP_OBJECT (window_admin, av_mbut1_img, "av_mbut1_img");
+  GLADE_HOOKUP_OBJECT (window_admin, av_mbut1_lab, "av_mbut1_lab");
+  GLADE_HOOKUP_OBJECT (window_admin, av_mlab_message, "av_mlab_message");
+  GLADE_HOOKUP_OBJECT (window_admin, av_mframe1_titre, "av_mframe1_titre");
+  GLADE_HOOKUP_OBJECT (window_admin, av_mframe2, "av_mframe2");
+  GLADE_HOOKUP_OBJECT (window_admin, av_mvbox2, "av_mvbox2");
+  GLADE_HOOKUP_OBJECT (window_admin, av_mtv1_sw, "av_mtv1_sw");
+  GLADE_HOOKUP_OBJECT (window_admin, av_mtv1, "av_mtv1");
   GLADE_HOOKUP_OBJECT (window_admin, av_mlab1, "av_mlab1");
+  GLADE_HOOKUP_OBJECT (window_admin, av_mframe2_titre, "av_mframe2_titre");
   GLADE_HOOKUP_OBJECT (window_admin, av_lab3, "av_lab3");
   GLADE_HOOKUP_OBJECT (window_admin, window_admin_onglet6, "window_admin_onglet6");
   GLADE_HOOKUP_OBJECT (window_admin, window_admin_onglet6_img, "window_admin_onglet6_img");
@@ -4447,8 +5401,16 @@ create_window_espace_passager (void)
   GtkWidget *window_espace_passager_sw3;
   GtkWidget *window_espace_passager_vp3;
   GtkWidget *WWvboxEspacePassager;
+  GtkWidget *WWesp_entete;
+  GtkWidget *WWesp_logo;
+  GtkWidget *WWesp_titres;
+  GtkWidget *WWesp_titre;
+  GtkWidget *WWesp_sous_titre;
+  GtkWidget *WWesp_droite;
+  GtkWidget *WWesp_sep;
+  GtkWidget *WWframeInfos;
+  GtkWidget *WWvboxInfos;
   GtkWidget *WWtableInfos;
-  GtkWidget *WWlabelTitreInfos;
   GtkWidget *WWlabelCINEsp;
   GtkWidget *WWtextCINEsp;
   GtkWidget *WWlabelVilleEsp;
@@ -4471,8 +5433,21 @@ create_window_espace_passager (void)
   GtkWidget *WWcheckPMREsp;
   GtkWidget *WWcheckNewsletterEsp;
   GtkWidget *WWhboxBoutonsInfos;
+  GtkWidget *WWlabelMessageEsp;
   GtkWidget *WWboutonMettreAJour;
-  GtkWidget *WWlabelTitreFidelite;
+  GtkWidget *WWboutonMettreAJour_al;
+  GtkWidget *WWboutonMettreAJour_hb;
+  GtkWidget *WWboutonMettreAJour_img;
+  GtkWidget *WWboutonMettreAJour_lab;
+  GtkWidget *WWlabelTitreInfos;
+  GtkWidget *WWframeFidelite;
+  GtkWidget *WWvboxFidelite;
+  GtkWidget *WWhboxCarteFidelite;
+  GtkWidget *WWimageFidelite;
+  GtkWidget *WWvboxCarteTxt;
+  GtkWidget *WWlabelCarteTitre;
+  GtkWidget *WWlabelCarteSous;
+  GtkWidget *WWsepFidelite;
   GtkWidget *WWtableFidelite;
   GtkWidget *WWlabelPointsEsp;
   GtkWidget *WWlabelPointsValeurEsp;
@@ -4480,8 +5455,17 @@ create_window_espace_passager (void)
   GtkWidget *WWlabelNiveauValeurEsp;
   GtkWidget *WWlabelAvantageEsp;
   GtkWidget *WWlabelAvantageValeurEsp;
+  GtkWidget *WWlabelProgression;
+  GtkWidget *WWprogressFidelite;
+  GtkWidget *WWlabelBareme;
+  GtkWidget *WWlabelTitreFidelite;
   GtkWidget *WWhboxBoutonsBas;
+  GtkWidget *WWlabelVideBas;
   GtkWidget *WWboutonRetour;
+  GtkWidget *WWboutonRetour_al;
+  GtkWidget *WWboutonRetour_hb;
+  GtkWidget *WWboutonRetour_img;
+  GtkWidget *WWboutonRetour_lab;
   GtkWidget *window_espace_passager_onglet3;
   GtkWidget *window_espace_passager_onglet3_img;
   GtkWidget *window_espace_passager_onglet3_lbl;
@@ -5241,45 +6225,80 @@ create_window_espace_passager (void)
   WWvboxEspacePassager = gtk_vbox_new (FALSE, 8);
   gtk_widget_show (WWvboxEspacePassager);
   gtk_container_add (GTK_CONTAINER (window_espace_passager_vp3), WWvboxEspacePassager);
-  gtk_container_set_border_width (GTK_CONTAINER (WWvboxEspacePassager), 8);
+  gtk_container_set_border_width (GTK_CONTAINER (WWvboxEspacePassager), 10);
+
+  WWesp_entete = gtk_hbox_new (FALSE, 12);
+  gtk_widget_show (WWesp_entete);
+  gtk_box_pack_start (GTK_BOX (WWvboxEspacePassager), WWesp_entete, FALSE, TRUE, 0);
+
+  WWesp_logo = gtk_image_new_from_stock ("gtk-orientation-portrait", GTK_ICON_SIZE_DIALOG);
+  gtk_widget_show (WWesp_logo);
+  gtk_box_pack_start (GTK_BOX (WWesp_entete), WWesp_logo, FALSE, TRUE, 0);
+
+  WWesp_titres = gtk_vbox_new (FALSE, 2);
+  gtk_widget_show (WWesp_titres);
+  gtk_box_pack_start (GTK_BOX (WWesp_entete), WWesp_titres, TRUE, TRUE, 0);
+
+  WWesp_titre = gtk_label_new (_("<span size=\"x-large\" weight=\"bold\" foreground=\"#1F4E79\">Mon profil et fid\303\251lit\303\251</span>"));
+  gtk_widget_show (WWesp_titre);
+  gtk_box_pack_start (GTK_BOX (WWesp_titres), WWesp_titre, FALSE, TRUE, 0);
+  gtk_label_set_use_markup (GTK_LABEL (WWesp_titre), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (WWesp_titre), 0, 0.5);
+
+  WWesp_sous_titre = gtk_label_new (_("<span foreground=\"#C0504D\">Espace passager \342\200\242 Carthage Airways</span>"));
+  gtk_widget_show (WWesp_sous_titre);
+  gtk_box_pack_start (GTK_BOX (WWesp_titres), WWesp_sous_titre, FALSE, TRUE, 0);
+  gtk_label_set_use_markup (GTK_LABEL (WWesp_sous_titre), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (WWesp_sous_titre), 0, 0.5);
+
+  WWesp_droite = gtk_label_new (_("Informations et programme de fid\303\251lit\303\251"));
+  gtk_widget_show (WWesp_droite);
+  gtk_box_pack_start (GTK_BOX (WWesp_entete), WWesp_droite, FALSE, TRUE, 0);
+  gtk_misc_set_alignment (GTK_MISC (WWesp_droite), 0, 0.5);
+
+  WWesp_sep = gtk_hseparator_new ();
+  gtk_widget_show (WWesp_sep);
+  gtk_box_pack_start (GTK_BOX (WWvboxEspacePassager), WWesp_sep, FALSE, TRUE, 0);
+
+  WWframeInfos = gtk_frame_new (NULL);
+  gtk_widget_show (WWframeInfos);
+  gtk_box_pack_start (GTK_BOX (WWvboxEspacePassager), WWframeInfos, FALSE, TRUE, 0);
+
+  WWvboxInfos = gtk_vbox_new (FALSE, 8);
+  gtk_widget_show (WWvboxInfos);
+  gtk_container_add (GTK_CONTAINER (WWframeInfos), WWvboxInfos);
+  gtk_container_set_border_width (GTK_CONTAINER (WWvboxInfos), 6);
 
   WWtableInfos = gtk_table_new (5, 4, FALSE);
   gtk_widget_show (WWtableInfos);
-  gtk_box_pack_start (GTK_BOX (WWvboxEspacePassager), WWtableInfos, FALSE, TRUE, 0);
+  gtk_box_pack_start (GTK_BOX (WWvboxInfos), WWtableInfos, FALSE, TRUE, 0);
   gtk_table_set_row_spacings (GTK_TABLE (WWtableInfos), 6);
-  gtk_table_set_col_spacings (GTK_TABLE (WWtableInfos), 8);
-
-  WWlabelTitreInfos = gtk_label_new (_("Mes informations personnelles"));
-  gtk_widget_show (WWlabelTitreInfos);
-  gtk_table_attach (GTK_TABLE (WWtableInfos), WWlabelTitreInfos, 0, 4, 0, 1,
-                    (GtkAttachOptions) (GTK_FILL),
-                    (GtkAttachOptions) (0), 0, 0);
-  gtk_misc_set_alignment (GTK_MISC (WWlabelTitreInfos), 0, 0.5);
+  gtk_table_set_col_spacings (GTK_TABLE (WWtableInfos), 10);
 
   WWlabelCINEsp = gtk_label_new (_("CIN :"));
   gtk_widget_show (WWlabelCINEsp);
-  gtk_table_attach (GTK_TABLE (WWtableInfos), WWlabelCINEsp, 0, 1, 1, 2,
+  gtk_table_attach (GTK_TABLE (WWtableInfos), WWlabelCINEsp, 0, 1, 0, 1,
                     (GtkAttachOptions) (GTK_FILL),
                     (GtkAttachOptions) (0), 0, 0);
-  gtk_misc_set_alignment (GTK_MISC (WWlabelCINEsp), 1, 0.5);
+  gtk_misc_set_alignment (GTK_MISC (WWlabelCINEsp), 0, 0.5);
 
   WWtextCINEsp = gtk_entry_new ();
   gtk_widget_show (WWtextCINEsp);
-  gtk_table_attach (GTK_TABLE (WWtableInfos), WWtextCINEsp, 1, 2, 1, 2,
+  gtk_table_attach (GTK_TABLE (WWtableInfos), WWtextCINEsp, 1, 2, 0, 1,
                     (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
                     (GtkAttachOptions) (0), 0, 0);
   gtk_entry_set_invisible_char (GTK_ENTRY (WWtextCINEsp), 8226);
 
   WWlabelVilleEsp = gtk_label_new (_("Ville :"));
   gtk_widget_show (WWlabelVilleEsp);
-  gtk_table_attach (GTK_TABLE (WWtableInfos), WWlabelVilleEsp, 2, 3, 1, 2,
+  gtk_table_attach (GTK_TABLE (WWtableInfos), WWlabelVilleEsp, 2, 3, 0, 1,
                     (GtkAttachOptions) (GTK_FILL),
                     (GtkAttachOptions) (0), 0, 0);
-  gtk_misc_set_alignment (GTK_MISC (WWlabelVilleEsp), 1, 0.5);
+  gtk_misc_set_alignment (GTK_MISC (WWlabelVilleEsp), 0, 0.5);
 
   WWcomboVilleEsp = gtk_combo_box_new_text ();
   gtk_widget_show (WWcomboVilleEsp);
-  gtk_table_attach (GTK_TABLE (WWtableInfos), WWcomboVilleEsp, 3, 4, 1, 2,
+  gtk_table_attach (GTK_TABLE (WWtableInfos), WWcomboVilleEsp, 3, 4, 0, 1,
                     (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
                     (GtkAttachOptions) (0), 0, 0);
   gtk_combo_box_append_text (GTK_COMBO_BOX (WWcomboVilleEsp), _("Tunis"));
@@ -5292,71 +6311,71 @@ create_window_espace_passager (void)
 
   WWlabelNomEsp = gtk_label_new (_("Nom :"));
   gtk_widget_show (WWlabelNomEsp);
-  gtk_table_attach (GTK_TABLE (WWtableInfos), WWlabelNomEsp, 0, 1, 2, 3,
+  gtk_table_attach (GTK_TABLE (WWtableInfos), WWlabelNomEsp, 0, 1, 1, 2,
                     (GtkAttachOptions) (GTK_FILL),
                     (GtkAttachOptions) (0), 0, 0);
-  gtk_misc_set_alignment (GTK_MISC (WWlabelNomEsp), 1, 0.5);
+  gtk_misc_set_alignment (GTK_MISC (WWlabelNomEsp), 0, 0.5);
 
   WWtextNomEsp = gtk_entry_new ();
   gtk_widget_show (WWtextNomEsp);
-  gtk_table_attach (GTK_TABLE (WWtableInfos), WWtextNomEsp, 1, 2, 2, 3,
+  gtk_table_attach (GTK_TABLE (WWtableInfos), WWtextNomEsp, 1, 2, 1, 2,
                     (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
                     (GtkAttachOptions) (0), 0, 0);
   gtk_entry_set_invisible_char (GTK_ENTRY (WWtextNomEsp), 8226);
 
   WWlabelPrenomEsp = gtk_label_new (_("Pr\303\251nom :"));
   gtk_widget_show (WWlabelPrenomEsp);
-  gtk_table_attach (GTK_TABLE (WWtableInfos), WWlabelPrenomEsp, 2, 3, 2, 3,
+  gtk_table_attach (GTK_TABLE (WWtableInfos), WWlabelPrenomEsp, 2, 3, 1, 2,
                     (GtkAttachOptions) (GTK_FILL),
                     (GtkAttachOptions) (0), 0, 0);
-  gtk_misc_set_alignment (GTK_MISC (WWlabelPrenomEsp), 1, 0.5);
+  gtk_misc_set_alignment (GTK_MISC (WWlabelPrenomEsp), 0, 0.5);
 
   WWtextPrenomEsp = gtk_entry_new ();
   gtk_widget_show (WWtextPrenomEsp);
-  gtk_table_attach (GTK_TABLE (WWtableInfos), WWtextPrenomEsp, 3, 4, 2, 3,
+  gtk_table_attach (GTK_TABLE (WWtableInfos), WWtextPrenomEsp, 3, 4, 1, 2,
                     (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
                     (GtkAttachOptions) (0), 0, 0);
   gtk_entry_set_invisible_char (GTK_ENTRY (WWtextPrenomEsp), 8226);
 
   WWlabelEmailEsp = gtk_label_new (_("Email :"));
   gtk_widget_show (WWlabelEmailEsp);
-  gtk_table_attach (GTK_TABLE (WWtableInfos), WWlabelEmailEsp, 0, 1, 3, 4,
+  gtk_table_attach (GTK_TABLE (WWtableInfos), WWlabelEmailEsp, 0, 1, 2, 3,
                     (GtkAttachOptions) (GTK_FILL),
                     (GtkAttachOptions) (0), 0, 0);
-  gtk_misc_set_alignment (GTK_MISC (WWlabelEmailEsp), 1, 0.5);
+  gtk_misc_set_alignment (GTK_MISC (WWlabelEmailEsp), 0, 0.5);
 
   WWtextEmailEsp = gtk_entry_new ();
   gtk_widget_show (WWtextEmailEsp);
-  gtk_table_attach (GTK_TABLE (WWtableInfos), WWtextEmailEsp, 1, 2, 3, 4,
+  gtk_table_attach (GTK_TABLE (WWtableInfos), WWtextEmailEsp, 1, 2, 2, 3,
                     (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
                     (GtkAttachOptions) (0), 0, 0);
   gtk_entry_set_invisible_char (GTK_ENTRY (WWtextEmailEsp), 8226);
 
   WWlabelTelephoneEsp = gtk_label_new (_("T\303\251l\303\251phone :"));
   gtk_widget_show (WWlabelTelephoneEsp);
-  gtk_table_attach (GTK_TABLE (WWtableInfos), WWlabelTelephoneEsp, 2, 3, 3, 4,
+  gtk_table_attach (GTK_TABLE (WWtableInfos), WWlabelTelephoneEsp, 2, 3, 2, 3,
                     (GtkAttachOptions) (GTK_FILL),
                     (GtkAttachOptions) (0), 0, 0);
-  gtk_misc_set_alignment (GTK_MISC (WWlabelTelephoneEsp), 1, 0.5);
+  gtk_misc_set_alignment (GTK_MISC (WWlabelTelephoneEsp), 0, 0.5);
 
   WWtextTelephoneEsp = gtk_entry_new ();
   gtk_widget_show (WWtextTelephoneEsp);
-  gtk_table_attach (GTK_TABLE (WWtableInfos), WWtextTelephoneEsp, 3, 4, 3, 4,
+  gtk_table_attach (GTK_TABLE (WWtableInfos), WWtextTelephoneEsp, 3, 4, 2, 3,
                     (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
                     (GtkAttachOptions) (0), 0, 0);
   gtk_entry_set_invisible_char (GTK_ENTRY (WWtextTelephoneEsp), 8226);
 
   WWlabelContact = gtk_label_new (_("Contact pr\303\251f\303\251r\303\251 :"));
   gtk_widget_show (WWlabelContact);
-  gtk_table_attach (GTK_TABLE (WWtableInfos), WWlabelContact, 0, 1, 4, 5,
+  gtk_table_attach (GTK_TABLE (WWtableInfos), WWlabelContact, 0, 1, 3, 4,
                     (GtkAttachOptions) (GTK_FILL),
                     (GtkAttachOptions) (0), 0, 0);
-  gtk_misc_set_alignment (GTK_MISC (WWlabelContact), 1, 0.5);
+  gtk_misc_set_alignment (GTK_MISC (WWlabelContact), 0, 0.5);
 
   WWhboxContact = gtk_hbox_new (FALSE, 10);
   gtk_widget_show (WWhboxContact);
-  gtk_table_attach (GTK_TABLE (WWtableInfos), WWhboxContact, 1, 2, 4, 5,
-                    (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
+  gtk_table_attach (GTK_TABLE (WWtableInfos), WWhboxContact, 1, 2, 3, 4,
+                    (GtkAttachOptions) (GTK_FILL),
                     (GtkAttachOptions) (0), 0, 0);
 
   WWradioContactEmail = gtk_radio_button_new_with_mnemonic (NULL, _("Email"));
@@ -5374,15 +6393,15 @@ create_window_espace_passager (void)
 
   WWlabelOptionsEsp = gtk_label_new (_("Pr\303\251f\303\251rences :"));
   gtk_widget_show (WWlabelOptionsEsp);
-  gtk_table_attach (GTK_TABLE (WWtableInfos), WWlabelOptionsEsp, 2, 3, 4, 5,
+  gtk_table_attach (GTK_TABLE (WWtableInfos), WWlabelOptionsEsp, 0, 1, 4, 5,
                     (GtkAttachOptions) (GTK_FILL),
                     (GtkAttachOptions) (0), 0, 0);
-  gtk_misc_set_alignment (GTK_MISC (WWlabelOptionsEsp), 1, 0.5);
+  gtk_misc_set_alignment (GTK_MISC (WWlabelOptionsEsp), 0, 0.5);
 
   WWhboxOptionsEsp = gtk_hbox_new (FALSE, 10);
   gtk_widget_show (WWhboxOptionsEsp);
-  gtk_table_attach (GTK_TABLE (WWtableInfos), WWhboxOptionsEsp, 3, 4, 4, 5,
-                    (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
+  gtk_table_attach (GTK_TABLE (WWtableInfos), WWhboxOptionsEsp, 1, 4, 4, 5,
+                    (GtkAttachOptions) (GTK_FILL),
                     (GtkAttachOptions) (0), 0, 0);
 
   WWcheckPMREsp = gtk_check_button_new_with_mnemonic (_("Assistance PMR (mobilit\303\251 r\303\251duite)"));
@@ -5393,78 +6412,184 @@ create_window_espace_passager (void)
   gtk_widget_show (WWcheckNewsletterEsp);
   gtk_box_pack_start (GTK_BOX (WWhboxOptionsEsp), WWcheckNewsletterEsp, FALSE, FALSE, 0);
 
-  WWhboxBoutonsInfos = gtk_hbutton_box_new ();
+  WWhboxBoutonsInfos = gtk_hbox_new (FALSE, 10);
   gtk_widget_show (WWhboxBoutonsInfos);
-  gtk_box_pack_start (GTK_BOX (WWvboxEspacePassager), WWhboxBoutonsInfos, FALSE, TRUE, 0);
-  gtk_button_box_set_layout (GTK_BUTTON_BOX (WWhboxBoutonsInfos), GTK_BUTTONBOX_END);
-  gtk_box_set_spacing (GTK_BOX (WWhboxBoutonsInfos), 10);
+  gtk_box_pack_start (GTK_BOX (WWvboxInfos), WWhboxBoutonsInfos, FALSE, TRUE, 0);
 
-  WWboutonMettreAJour = gtk_button_new_with_mnemonic (_("Mettre \303\240 jour"));
+  WWlabelMessageEsp = gtk_label_new ("");
+  gtk_widget_show (WWlabelMessageEsp);
+  gtk_box_pack_start (GTK_BOX (WWhboxBoutonsInfos), WWlabelMessageEsp, TRUE, TRUE, 0);
+  gtk_label_set_use_markup (GTK_LABEL (WWlabelMessageEsp), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (WWlabelMessageEsp), 0, 0.5);
+
+  WWboutonMettreAJour = gtk_button_new ();
   gtk_widget_show (WWboutonMettreAJour);
-  gtk_container_add (GTK_CONTAINER (WWhboxBoutonsInfos), WWboutonMettreAJour);
+  gtk_box_pack_start (GTK_BOX (WWhboxBoutonsInfos), WWboutonMettreAJour, FALSE, TRUE, 0);
 
-  WWlabelTitreFidelite = gtk_label_new (_("Programme de fid\303\251lit\303\251"));
-  gtk_widget_show (WWlabelTitreFidelite);
-  gtk_box_pack_start (GTK_BOX (WWvboxEspacePassager), WWlabelTitreFidelite, FALSE, TRUE, 0);
-  gtk_misc_set_alignment (GTK_MISC (WWlabelTitreFidelite), 0, 0.5);
+  WWboutonMettreAJour_al = gtk_alignment_new (0.5, 0.5, 0, 0);
+  gtk_widget_show (WWboutonMettreAJour_al);
+  gtk_container_add (GTK_CONTAINER (WWboutonMettreAJour), WWboutonMettreAJour_al);
 
-  WWtableFidelite = gtk_table_new (2, 4, FALSE);
+  WWboutonMettreAJour_hb = gtk_hbox_new (FALSE, 4);
+  gtk_widget_show (WWboutonMettreAJour_hb);
+  gtk_container_add (GTK_CONTAINER (WWboutonMettreAJour_al), WWboutonMettreAJour_hb);
+
+  WWboutonMettreAJour_img = gtk_image_new_from_stock ("gtk-save", GTK_ICON_SIZE_BUTTON);
+  gtk_widget_show (WWboutonMettreAJour_img);
+  gtk_box_pack_start (GTK_BOX (WWboutonMettreAJour_hb), WWboutonMettreAJour_img, FALSE, TRUE, 0);
+
+  WWboutonMettreAJour_lab = gtk_label_new (_("Mettre \303\240 jour"));
+  gtk_widget_show (WWboutonMettreAJour_lab);
+  gtk_box_pack_start (GTK_BOX (WWboutonMettreAJour_hb), WWboutonMettreAJour_lab, FALSE, TRUE, 0);
+  gtk_misc_set_alignment (GTK_MISC (WWboutonMettreAJour_lab), 0, 0.5);
+
+  WWlabelTitreInfos = gtk_label_new (_("<b><span foreground=\"#1F4E79\">Mes informations personnelles</span></b>"));
+  gtk_widget_show (WWlabelTitreInfos);
+  gtk_frame_set_label_widget (GTK_FRAME (WWframeInfos), WWlabelTitreInfos);
+  gtk_label_set_use_markup (GTK_LABEL (WWlabelTitreInfos), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (WWlabelTitreInfos), 0, 0.5);
+
+  WWframeFidelite = gtk_frame_new (NULL);
+  gtk_widget_show (WWframeFidelite);
+  gtk_box_pack_start (GTK_BOX (WWvboxEspacePassager), WWframeFidelite, FALSE, TRUE, 0);
+
+  WWvboxFidelite = gtk_vbox_new (FALSE, 8);
+  gtk_widget_show (WWvboxFidelite);
+  gtk_container_add (GTK_CONTAINER (WWframeFidelite), WWvboxFidelite);
+  gtk_container_set_border_width (GTK_CONTAINER (WWvboxFidelite), 6);
+
+  WWhboxCarteFidelite = gtk_hbox_new (FALSE, 12);
+  gtk_widget_show (WWhboxCarteFidelite);
+  gtk_box_pack_start (GTK_BOX (WWvboxFidelite), WWhboxCarteFidelite, FALSE, TRUE, 0);
+
+  WWimageFidelite = gtk_image_new_from_stock ("gtk-about", GTK_ICON_SIZE_DIALOG);
+  gtk_widget_show (WWimageFidelite);
+  gtk_box_pack_start (GTK_BOX (WWhboxCarteFidelite), WWimageFidelite, FALSE, TRUE, 0);
+
+  WWvboxCarteTxt = gtk_vbox_new (FALSE, 2);
+  gtk_widget_show (WWvboxCarteTxt);
+  gtk_box_pack_start (GTK_BOX (WWhboxCarteFidelite), WWvboxCarteTxt, TRUE, TRUE, 0);
+
+  WWlabelCarteTitre = gtk_label_new (_("<span size=\"x-large\" weight=\"bold\" foreground=\"#1F4E79\">Carte de fid\303\251lit\303\251 Carthage Airways</span>"));
+  gtk_widget_show (WWlabelCarteTitre);
+  gtk_box_pack_start (GTK_BOX (WWvboxCarteTxt), WWlabelCarteTitre, FALSE, TRUE, 0);
+  gtk_label_set_use_markup (GTK_LABEL (WWlabelCarteTitre), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (WWlabelCarteTitre), 0, 0.5);
+
+  WWlabelCarteSous = gtk_label_new (_("<span foreground=\"#666666\">Cumulez des points \303\240 chaque vol</span>"));
+  gtk_widget_show (WWlabelCarteSous);
+  gtk_box_pack_start (GTK_BOX (WWvboxCarteTxt), WWlabelCarteSous, FALSE, TRUE, 0);
+  gtk_label_set_use_markup (GTK_LABEL (WWlabelCarteSous), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (WWlabelCarteSous), 0, 0.5);
+
+  WWsepFidelite = gtk_hseparator_new ();
+  gtk_widget_show (WWsepFidelite);
+  gtk_box_pack_start (GTK_BOX (WWvboxFidelite), WWsepFidelite, FALSE, TRUE, 0);
+
+  WWtableFidelite = gtk_table_new (3, 2, FALSE);
   gtk_widget_show (WWtableFidelite);
-  gtk_box_pack_start (GTK_BOX (WWvboxEspacePassager), WWtableFidelite, FALSE, TRUE, 0);
+  gtk_box_pack_start (GTK_BOX (WWvboxFidelite), WWtableFidelite, FALSE, TRUE, 0);
   gtk_table_set_row_spacings (GTK_TABLE (WWtableFidelite), 6);
-  gtk_table_set_col_spacings (GTK_TABLE (WWtableFidelite), 8);
+  gtk_table_set_col_spacings (GTK_TABLE (WWtableFidelite), 16);
 
   WWlabelPointsEsp = gtk_label_new (_("Points :"));
   gtk_widget_show (WWlabelPointsEsp);
   gtk_table_attach (GTK_TABLE (WWtableFidelite), WWlabelPointsEsp, 0, 1, 0, 1,
                     (GtkAttachOptions) (GTK_FILL),
                     (GtkAttachOptions) (0), 0, 0);
-  gtk_misc_set_alignment (GTK_MISC (WWlabelPointsEsp), 1, 0.5);
+  gtk_misc_set_alignment (GTK_MISC (WWlabelPointsEsp), 0, 0.5);
 
-  WWlabelPointsValeurEsp = gtk_label_new (_("520"));
+  WWlabelPointsValeurEsp = gtk_label_new (_("<b>520</b>"));
   gtk_widget_show (WWlabelPointsValeurEsp);
   gtk_table_attach (GTK_TABLE (WWtableFidelite), WWlabelPointsValeurEsp, 1, 2, 0, 1,
                     (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
                     (GtkAttachOptions) (0), 0, 0);
+  gtk_label_set_use_markup (GTK_LABEL (WWlabelPointsValeurEsp), TRUE);
   gtk_misc_set_alignment (GTK_MISC (WWlabelPointsValeurEsp), 0, 0.5);
 
   WWlabelNiveauEsp = gtk_label_new (_("Niveau de fid\303\251lit\303\251 :"));
   gtk_widget_show (WWlabelNiveauEsp);
-  gtk_table_attach (GTK_TABLE (WWtableFidelite), WWlabelNiveauEsp, 2, 3, 0, 1,
+  gtk_table_attach (GTK_TABLE (WWtableFidelite), WWlabelNiveauEsp, 0, 1, 1, 2,
                     (GtkAttachOptions) (GTK_FILL),
                     (GtkAttachOptions) (0), 0, 0);
-  gtk_misc_set_alignment (GTK_MISC (WWlabelNiveauEsp), 1, 0.5);
+  gtk_misc_set_alignment (GTK_MISC (WWlabelNiveauEsp), 0, 0.5);
 
-  WWlabelNiveauValeurEsp = gtk_label_new (_("Gold"));
+  WWlabelNiveauValeurEsp = gtk_label_new (_("<b>Gold</b>"));
   gtk_widget_show (WWlabelNiveauValeurEsp);
-  gtk_table_attach (GTK_TABLE (WWtableFidelite), WWlabelNiveauValeurEsp, 3, 4, 0, 1,
+  gtk_table_attach (GTK_TABLE (WWtableFidelite), WWlabelNiveauValeurEsp, 1, 2, 1, 2,
                     (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
                     (GtkAttachOptions) (0), 0, 0);
+  gtk_label_set_use_markup (GTK_LABEL (WWlabelNiveauValeurEsp), TRUE);
   gtk_misc_set_alignment (GTK_MISC (WWlabelNiveauValeurEsp), 0, 0.5);
 
   WWlabelAvantageEsp = gtk_label_new (_("Avantage :"));
   gtk_widget_show (WWlabelAvantageEsp);
-  gtk_table_attach (GTK_TABLE (WWtableFidelite), WWlabelAvantageEsp, 0, 1, 1, 2,
+  gtk_table_attach (GTK_TABLE (WWtableFidelite), WWlabelAvantageEsp, 0, 1, 2, 3,
                     (GtkAttachOptions) (GTK_FILL),
                     (GtkAttachOptions) (0), 0, 0);
-  gtk_misc_set_alignment (GTK_MISC (WWlabelAvantageEsp), 1, 0.5);
+  gtk_misc_set_alignment (GTK_MISC (WWlabelAvantageEsp), 0, 0.5);
 
-  WWlabelAvantageValeurEsp = gtk_label_new (_("10% de remise sur les prochaines r\303\251servations"));
+  WWlabelAvantageValeurEsp = gtk_label_new (_("<b>10% de remise sur les prochaines r\303\251servations</b>"));
   gtk_widget_show (WWlabelAvantageValeurEsp);
-  gtk_table_attach (GTK_TABLE (WWtableFidelite), WWlabelAvantageValeurEsp, 1, 4, 1, 2,
+  gtk_table_attach (GTK_TABLE (WWtableFidelite), WWlabelAvantageValeurEsp, 1, 2, 2, 3,
                     (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
                     (GtkAttachOptions) (0), 0, 0);
+  gtk_label_set_use_markup (GTK_LABEL (WWlabelAvantageValeurEsp), TRUE);
   gtk_misc_set_alignment (GTK_MISC (WWlabelAvantageValeurEsp), 0, 0.5);
 
-  WWhboxBoutonsBas = gtk_hbutton_box_new ();
+  WWlabelProgression = gtk_label_new (_("<b>Progression vers le niveau suivant</b>"));
+  gtk_widget_show (WWlabelProgression);
+  gtk_box_pack_start (GTK_BOX (WWvboxFidelite), WWlabelProgression, FALSE, TRUE, 0);
+  gtk_label_set_use_markup (GTK_LABEL (WWlabelProgression), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (WWlabelProgression), 0, 0.5);
+
+  WWprogressFidelite = gtk_progress_bar_new ();
+  gtk_widget_show (WWprogressFidelite);
+  gtk_box_pack_start (GTK_BOX (WWvboxFidelite), WWprogressFidelite, FALSE, TRUE, 0);
+  gtk_progress_bar_set_fraction (GTK_PROGRESS_BAR (WWprogressFidelite), 0.52);
+  gtk_progress_bar_set_text (GTK_PROGRESS_BAR (WWprogressFidelite), _("520 / 1000 points"));
+
+  WWlabelBareme = gtk_label_new (_("<span size=\"small\">Standard &lt; 200 \342\200\242 Silver &lt; 500 \342\200\242 Gold &lt; 1000 \342\200\242 Platinum \342\211\245 1000 points</span>"));
+  gtk_widget_show (WWlabelBareme);
+  gtk_box_pack_start (GTK_BOX (WWvboxFidelite), WWlabelBareme, FALSE, TRUE, 0);
+  gtk_label_set_use_markup (GTK_LABEL (WWlabelBareme), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (WWlabelBareme), 0, 0.5);
+
+  WWlabelTitreFidelite = gtk_label_new (_("<b><span foreground=\"#1F4E79\">Programme de fid\303\251lit\303\251</span></b>"));
+  gtk_widget_show (WWlabelTitreFidelite);
+  gtk_frame_set_label_widget (GTK_FRAME (WWframeFidelite), WWlabelTitreFidelite);
+  gtk_label_set_use_markup (GTK_LABEL (WWlabelTitreFidelite), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (WWlabelTitreFidelite), 0, 0.5);
+
+  WWhboxBoutonsBas = gtk_hbox_new (FALSE, 10);
   gtk_widget_show (WWhboxBoutonsBas);
   gtk_box_pack_start (GTK_BOX (WWvboxEspacePassager), WWhboxBoutonsBas, FALSE, TRUE, 0);
-  gtk_button_box_set_layout (GTK_BUTTON_BOX (WWhboxBoutonsBas), GTK_BUTTONBOX_END);
-  gtk_box_set_spacing (GTK_BOX (WWhboxBoutonsBas), 10);
 
-  WWboutonRetour = gtk_button_new_with_mnemonic (_("Retour"));
+  WWlabelVideBas = gtk_label_new ("");
+  gtk_widget_show (WWlabelVideBas);
+  gtk_box_pack_start (GTK_BOX (WWhboxBoutonsBas), WWlabelVideBas, TRUE, TRUE, 0);
+  gtk_misc_set_alignment (GTK_MISC (WWlabelVideBas), 0, 0.5);
+
+  WWboutonRetour = gtk_button_new ();
   gtk_widget_show (WWboutonRetour);
-  gtk_container_add (GTK_CONTAINER (WWhboxBoutonsBas), WWboutonRetour);
+  gtk_box_pack_start (GTK_BOX (WWhboxBoutonsBas), WWboutonRetour, FALSE, TRUE, 0);
+
+  WWboutonRetour_al = gtk_alignment_new (0.5, 0.5, 0, 0);
+  gtk_widget_show (WWboutonRetour_al);
+  gtk_container_add (GTK_CONTAINER (WWboutonRetour), WWboutonRetour_al);
+
+  WWboutonRetour_hb = gtk_hbox_new (FALSE, 4);
+  gtk_widget_show (WWboutonRetour_hb);
+  gtk_container_add (GTK_CONTAINER (WWboutonRetour_al), WWboutonRetour_hb);
+
+  WWboutonRetour_img = gtk_image_new_from_stock ("gtk-go-back", GTK_ICON_SIZE_BUTTON);
+  gtk_widget_show (WWboutonRetour_img);
+  gtk_box_pack_start (GTK_BOX (WWboutonRetour_hb), WWboutonRetour_img, FALSE, TRUE, 0);
+
+  WWboutonRetour_lab = gtk_label_new (_("Retour"));
+  gtk_widget_show (WWboutonRetour_lab);
+  gtk_box_pack_start (GTK_BOX (WWboutonRetour_hb), WWboutonRetour_lab, FALSE, TRUE, 0);
+  gtk_misc_set_alignment (GTK_MISC (WWboutonRetour_lab), 0, 0.5);
 
   window_espace_passager_onglet3 = gtk_hbox_new (FALSE, 6);
   gtk_widget_show (window_espace_passager_onglet3);
@@ -5660,8 +6785,16 @@ create_window_espace_passager (void)
   GLADE_HOOKUP_OBJECT (window_espace_passager, window_espace_passager_sw3, "window_espace_passager_sw3");
   GLADE_HOOKUP_OBJECT (window_espace_passager, window_espace_passager_vp3, "window_espace_passager_vp3");
   GLADE_HOOKUP_OBJECT (window_espace_passager, WWvboxEspacePassager, "WWvboxEspacePassager");
+  GLADE_HOOKUP_OBJECT (window_espace_passager, WWesp_entete, "WWesp_entete");
+  GLADE_HOOKUP_OBJECT (window_espace_passager, WWesp_logo, "WWesp_logo");
+  GLADE_HOOKUP_OBJECT (window_espace_passager, WWesp_titres, "WWesp_titres");
+  GLADE_HOOKUP_OBJECT (window_espace_passager, WWesp_titre, "WWesp_titre");
+  GLADE_HOOKUP_OBJECT (window_espace_passager, WWesp_sous_titre, "WWesp_sous_titre");
+  GLADE_HOOKUP_OBJECT (window_espace_passager, WWesp_droite, "WWesp_droite");
+  GLADE_HOOKUP_OBJECT (window_espace_passager, WWesp_sep, "WWesp_sep");
+  GLADE_HOOKUP_OBJECT (window_espace_passager, WWframeInfos, "WWframeInfos");
+  GLADE_HOOKUP_OBJECT (window_espace_passager, WWvboxInfos, "WWvboxInfos");
   GLADE_HOOKUP_OBJECT (window_espace_passager, WWtableInfos, "WWtableInfos");
-  GLADE_HOOKUP_OBJECT (window_espace_passager, WWlabelTitreInfos, "WWlabelTitreInfos");
   GLADE_HOOKUP_OBJECT (window_espace_passager, WWlabelCINEsp, "WWlabelCINEsp");
   GLADE_HOOKUP_OBJECT (window_espace_passager, WWtextCINEsp, "WWtextCINEsp");
   GLADE_HOOKUP_OBJECT (window_espace_passager, WWlabelVilleEsp, "WWlabelVilleEsp");
@@ -5683,8 +6816,21 @@ create_window_espace_passager (void)
   GLADE_HOOKUP_OBJECT (window_espace_passager, WWcheckPMREsp, "WWcheckPMREsp");
   GLADE_HOOKUP_OBJECT (window_espace_passager, WWcheckNewsletterEsp, "WWcheckNewsletterEsp");
   GLADE_HOOKUP_OBJECT (window_espace_passager, WWhboxBoutonsInfos, "WWhboxBoutonsInfos");
+  GLADE_HOOKUP_OBJECT (window_espace_passager, WWlabelMessageEsp, "WWlabelMessageEsp");
   GLADE_HOOKUP_OBJECT (window_espace_passager, WWboutonMettreAJour, "WWboutonMettreAJour");
-  GLADE_HOOKUP_OBJECT (window_espace_passager, WWlabelTitreFidelite, "WWlabelTitreFidelite");
+  GLADE_HOOKUP_OBJECT (window_espace_passager, WWboutonMettreAJour_al, "WWboutonMettreAJour_al");
+  GLADE_HOOKUP_OBJECT (window_espace_passager, WWboutonMettreAJour_hb, "WWboutonMettreAJour_hb");
+  GLADE_HOOKUP_OBJECT (window_espace_passager, WWboutonMettreAJour_img, "WWboutonMettreAJour_img");
+  GLADE_HOOKUP_OBJECT (window_espace_passager, WWboutonMettreAJour_lab, "WWboutonMettreAJour_lab");
+  GLADE_HOOKUP_OBJECT (window_espace_passager, WWlabelTitreInfos, "WWlabelTitreInfos");
+  GLADE_HOOKUP_OBJECT (window_espace_passager, WWframeFidelite, "WWframeFidelite");
+  GLADE_HOOKUP_OBJECT (window_espace_passager, WWvboxFidelite, "WWvboxFidelite");
+  GLADE_HOOKUP_OBJECT (window_espace_passager, WWhboxCarteFidelite, "WWhboxCarteFidelite");
+  GLADE_HOOKUP_OBJECT (window_espace_passager, WWimageFidelite, "WWimageFidelite");
+  GLADE_HOOKUP_OBJECT (window_espace_passager, WWvboxCarteTxt, "WWvboxCarteTxt");
+  GLADE_HOOKUP_OBJECT (window_espace_passager, WWlabelCarteTitre, "WWlabelCarteTitre");
+  GLADE_HOOKUP_OBJECT (window_espace_passager, WWlabelCarteSous, "WWlabelCarteSous");
+  GLADE_HOOKUP_OBJECT (window_espace_passager, WWsepFidelite, "WWsepFidelite");
   GLADE_HOOKUP_OBJECT (window_espace_passager, WWtableFidelite, "WWtableFidelite");
   GLADE_HOOKUP_OBJECT (window_espace_passager, WWlabelPointsEsp, "WWlabelPointsEsp");
   GLADE_HOOKUP_OBJECT (window_espace_passager, WWlabelPointsValeurEsp, "WWlabelPointsValeurEsp");
@@ -5692,8 +6838,17 @@ create_window_espace_passager (void)
   GLADE_HOOKUP_OBJECT (window_espace_passager, WWlabelNiveauValeurEsp, "WWlabelNiveauValeurEsp");
   GLADE_HOOKUP_OBJECT (window_espace_passager, WWlabelAvantageEsp, "WWlabelAvantageEsp");
   GLADE_HOOKUP_OBJECT (window_espace_passager, WWlabelAvantageValeurEsp, "WWlabelAvantageValeurEsp");
+  GLADE_HOOKUP_OBJECT (window_espace_passager, WWlabelProgression, "WWlabelProgression");
+  GLADE_HOOKUP_OBJECT (window_espace_passager, WWprogressFidelite, "WWprogressFidelite");
+  GLADE_HOOKUP_OBJECT (window_espace_passager, WWlabelBareme, "WWlabelBareme");
+  GLADE_HOOKUP_OBJECT (window_espace_passager, WWlabelTitreFidelite, "WWlabelTitreFidelite");
   GLADE_HOOKUP_OBJECT (window_espace_passager, WWhboxBoutonsBas, "WWhboxBoutonsBas");
+  GLADE_HOOKUP_OBJECT (window_espace_passager, WWlabelVideBas, "WWlabelVideBas");
   GLADE_HOOKUP_OBJECT (window_espace_passager, WWboutonRetour, "WWboutonRetour");
+  GLADE_HOOKUP_OBJECT (window_espace_passager, WWboutonRetour_al, "WWboutonRetour_al");
+  GLADE_HOOKUP_OBJECT (window_espace_passager, WWboutonRetour_hb, "WWboutonRetour_hb");
+  GLADE_HOOKUP_OBJECT (window_espace_passager, WWboutonRetour_img, "WWboutonRetour_img");
+  GLADE_HOOKUP_OBJECT (window_espace_passager, WWboutonRetour_lab, "WWboutonRetour_lab");
   GLADE_HOOKUP_OBJECT (window_espace_passager, window_espace_passager_onglet3, "window_espace_passager_onglet3");
   GLADE_HOOKUP_OBJECT (window_espace_passager, window_espace_passager_onglet3_img, "window_espace_passager_onglet3_img");
   GLADE_HOOKUP_OBJECT (window_espace_passager, window_espace_passager_onglet3_lbl, "window_espace_passager_onglet3_lbl");
@@ -5818,6 +6973,385 @@ create_login_window (void)
   GLADE_HOOKUP_OBJECT (login_window, btn_login_connexion, "btn_login_connexion");
 
   return login_window;
+}
+
+GtkWidget*
+create_av_win_modifier (void)
+{
+  GtkWidget *av_win_modifier;
+  GtkWidget *avmod_principal;
+  GtkWidget *avmod_entete;
+  GtkWidget *avmod_icone;
+  GtkWidget *avmod_titre;
+  GtkWidget *avmod_sep1;
+  GtkWidget *avmod_f_recherche;
+  GtkWidget *avmod_rech;
+  GtkWidget *avmod_l_id;
+  GtkWidget *avmod_entry_id;
+  GtkWidget *avmod_btn_charger;
+  GtkWidget *avmod_f_recherche_titre;
+  GtkWidget *avmod_f_fiche;
+  GtkWidget *avmod_table;
+  GtkWidget *avmod_l_immat_1;
+  GtkWidget *avmod_entry_immat;
+  GtkWidget *avmod_l_immat_2;
+  GtkWidget *avmod_entry_modele;
+  GtkWidget *avmod_l_capacite_1;
+  GtkObject *avmod_spin_capacite_adj;
+  GtkWidget *avmod_spin_capacite;
+  GtkWidget *avmod_l_capacite_2;
+  GtkObject *avmod_spin_reservees_adj;
+  GtkWidget *avmod_spin_reservees;
+  GtkWidget *avmod_l_heures_1;
+  GtkObject *avmod_spin_heures_adj;
+  GtkWidget *avmod_spin_heures;
+  GtkWidget *avmod_l_heures_2;
+  GtkWidget *avmod_combo_etat;
+  GtkWidget *avmod_l_rev_1;
+  GtkWidget *avmod_rev_box;
+  GtkObject *avmod_rev_j_adj;
+  GtkWidget *avmod_rev_j;
+  GtkWidget *avmod_rev_s1;
+  GtkObject *avmod_rev_m_adj;
+  GtkWidget *avmod_rev_m;
+  GtkWidget *avmod_rev_s2;
+  GtkObject *avmod_rev_a_adj;
+  GtkWidget *avmod_rev_a;
+  GtkWidget *avmod_l_rev_2;
+  GtkWidget *avmod_ech_box;
+  GtkObject *avmod_ech_j_adj;
+  GtkWidget *avmod_ech_j;
+  GtkWidget *avmod_ech_s1;
+  GtkObject *avmod_ech_m_adj;
+  GtkWidget *avmod_ech_m;
+  GtkWidget *avmod_ech_s2;
+  GtkObject *avmod_ech_a_adj;
+  GtkWidget *avmod_ech_a;
+  GtkWidget *avmod_f_fiche_titre;
+  GtkWidget *avmod_label_message;
+  GtkWidget *avmod_boutons;
+  GtkWidget *avmod_btn_annuler;
+  GtkWidget *avmod_btn_valider;
+
+  av_win_modifier = gtk_window_new (GTK_WINDOW_TOPLEVEL);
+  gtk_window_set_title (GTK_WINDOW (av_win_modifier), _("Modifier un avion"));
+  gtk_window_set_position (GTK_WINDOW (av_win_modifier), GTK_WIN_POS_CENTER);
+  gtk_window_set_default_size (GTK_WINDOW (av_win_modifier), 820, 520);
+
+  avmod_principal = gtk_vbox_new (FALSE, 8);
+  gtk_widget_show (avmod_principal);
+  gtk_container_add (GTK_CONTAINER (av_win_modifier), avmod_principal);
+  gtk_container_set_border_width (GTK_CONTAINER (avmod_principal), 12);
+
+  avmod_entete = gtk_hbox_new (FALSE, 10);
+  gtk_widget_show (avmod_entete);
+  gtk_box_pack_start (GTK_BOX (avmod_principal), avmod_entete, FALSE, TRUE, 0);
+
+  avmod_icone = gtk_image_new_from_stock ("gtk-edit", GTK_ICON_SIZE_DIALOG);
+  gtk_widget_show (avmod_icone);
+  gtk_box_pack_start (GTK_BOX (avmod_entete), avmod_icone, FALSE, FALSE, 0);
+
+  avmod_titre = gtk_label_new (_("<span size=\"large\" weight=\"bold\" foreground=\"#C55A11\">Modifier un avion</span>"));
+  gtk_widget_show (avmod_titre);
+  gtk_box_pack_start (GTK_BOX (avmod_entete), avmod_titre, TRUE, TRUE, 0);
+  gtk_label_set_use_markup (GTK_LABEL (avmod_titre), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (avmod_titre), 0, 0.5);
+
+  avmod_sep1 = gtk_hseparator_new ();
+  gtk_widget_show (avmod_sep1);
+  gtk_box_pack_start (GTK_BOX (avmod_principal), avmod_sep1, FALSE, TRUE, 0);
+
+  avmod_f_recherche = gtk_frame_new (NULL);
+  gtk_widget_show (avmod_f_recherche);
+  gtk_box_pack_start (GTK_BOX (avmod_principal), avmod_f_recherche, FALSE, TRUE, 0);
+
+  avmod_rech = gtk_hbox_new (FALSE, 8);
+  gtk_widget_show (avmod_rech);
+  gtk_container_add (GTK_CONTAINER (avmod_f_recherche), avmod_rech);
+  gtk_container_set_border_width (GTK_CONTAINER (avmod_rech), 6);
+
+  avmod_l_id = gtk_label_new (_("ID de l'avion :"));
+  gtk_widget_show (avmod_l_id);
+  gtk_box_pack_start (GTK_BOX (avmod_rech), avmod_l_id, FALSE, TRUE, 0);
+  gtk_misc_set_alignment (GTK_MISC (avmod_l_id), 0, 0.5);
+
+  avmod_entry_id = gtk_entry_new ();
+  gtk_widget_show (avmod_entry_id);
+  gtk_box_pack_start (GTK_BOX (avmod_rech), avmod_entry_id, TRUE, TRUE, 0);
+
+  avmod_btn_charger = gtk_button_new_with_mnemonic (_("Charger ses informations"));
+  gtk_widget_show (avmod_btn_charger);
+  gtk_box_pack_start (GTK_BOX (avmod_rech), avmod_btn_charger, FALSE, TRUE, 0);
+
+  avmod_f_recherche_titre = gtk_label_new (_("<b><span foreground=\"#1F4E79\">1. Choisir l'avion \303\240 modifier</span></b>"));
+  gtk_widget_show (avmod_f_recherche_titre);
+  gtk_frame_set_label_widget (GTK_FRAME (avmod_f_recherche), avmod_f_recherche_titre);
+  gtk_label_set_use_markup (GTK_LABEL (avmod_f_recherche_titre), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (avmod_f_recherche_titre), 0, 0.5);
+
+  avmod_f_fiche = gtk_frame_new (NULL);
+  gtk_widget_show (avmod_f_fiche);
+  gtk_box_pack_start (GTK_BOX (avmod_principal), avmod_f_fiche, FALSE, TRUE, 0);
+
+  avmod_table = gtk_table_new (4, 4, FALSE);
+  gtk_widget_show (avmod_table);
+  gtk_container_add (GTK_CONTAINER (avmod_f_fiche), avmod_table);
+  gtk_container_set_border_width (GTK_CONTAINER (avmod_table), 6);
+  gtk_table_set_row_spacings (GTK_TABLE (avmod_table), 6);
+  gtk_table_set_col_spacings (GTK_TABLE (avmod_table), 10);
+
+  avmod_l_immat_1 = gtk_label_new (_("Immatriculation * :"));
+  gtk_widget_show (avmod_l_immat_1);
+  gtk_table_attach (GTK_TABLE (avmod_table), avmod_l_immat_1, 0, 1, 0, 1,
+                    (GtkAttachOptions) (GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+  gtk_misc_set_alignment (GTK_MISC (avmod_l_immat_1), 0, 0.5);
+
+  avmod_entry_immat = gtk_entry_new ();
+  gtk_widget_show (avmod_entry_immat);
+  gtk_table_attach (GTK_TABLE (avmod_table), avmod_entry_immat, 1, 2, 0, 1,
+                    (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+
+  avmod_l_immat_2 = gtk_label_new (_("Mod\303\250le * :"));
+  gtk_widget_show (avmod_l_immat_2);
+  gtk_table_attach (GTK_TABLE (avmod_table), avmod_l_immat_2, 2, 3, 0, 1,
+                    (GtkAttachOptions) (GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+  gtk_misc_set_alignment (GTK_MISC (avmod_l_immat_2), 0, 0.5);
+
+  avmod_entry_modele = gtk_entry_new ();
+  gtk_widget_show (avmod_entry_modele);
+  gtk_table_attach (GTK_TABLE (avmod_table), avmod_entry_modele, 3, 4, 0, 1,
+                    (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+
+  avmod_l_capacite_1 = gtk_label_new (_("Capacit\303\251 max :"));
+  gtk_widget_show (avmod_l_capacite_1);
+  gtk_table_attach (GTK_TABLE (avmod_table), avmod_l_capacite_1, 0, 1, 1, 2,
+                    (GtkAttachOptions) (GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+  gtk_misc_set_alignment (GTK_MISC (avmod_l_capacite_1), 0, 0.5);
+
+  avmod_spin_capacite_adj = gtk_adjustment_new (180, 1, 900, 1, 10, 10);
+  avmod_spin_capacite = gtk_spin_button_new (GTK_ADJUSTMENT (avmod_spin_capacite_adj), 1, 0);
+  gtk_widget_show (avmod_spin_capacite);
+  gtk_table_attach (GTK_TABLE (avmod_table), avmod_spin_capacite, 1, 2, 1, 2,
+                    (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+  gtk_spin_button_set_numeric (GTK_SPIN_BUTTON (avmod_spin_capacite), TRUE);
+
+  avmod_l_capacite_2 = gtk_label_new (_("Places r\303\251serv\303\251es :"));
+  gtk_widget_show (avmod_l_capacite_2);
+  gtk_table_attach (GTK_TABLE (avmod_table), avmod_l_capacite_2, 2, 3, 1, 2,
+                    (GtkAttachOptions) (GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+  gtk_misc_set_alignment (GTK_MISC (avmod_l_capacite_2), 0, 0.5);
+
+  avmod_spin_reservees_adj = gtk_adjustment_new (0, 0, 900, 1, 10, 10);
+  avmod_spin_reservees = gtk_spin_button_new (GTK_ADJUSTMENT (avmod_spin_reservees_adj), 1, 0);
+  gtk_widget_show (avmod_spin_reservees);
+  gtk_table_attach (GTK_TABLE (avmod_table), avmod_spin_reservees, 3, 4, 1, 2,
+                    (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+  gtk_spin_button_set_numeric (GTK_SPIN_BUTTON (avmod_spin_reservees), TRUE);
+
+  avmod_l_heures_1 = gtk_label_new (_("Heures de vol :"));
+  gtk_widget_show (avmod_l_heures_1);
+  gtk_table_attach (GTK_TABLE (avmod_table), avmod_l_heures_1, 0, 1, 2, 3,
+                    (GtkAttachOptions) (GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+  gtk_misc_set_alignment (GTK_MISC (avmod_l_heures_1), 0, 0.5);
+
+  avmod_spin_heures_adj = gtk_adjustment_new (0, 0, 2000000, 1, 10, 10);
+  avmod_spin_heures = gtk_spin_button_new (GTK_ADJUSTMENT (avmod_spin_heures_adj), 1, 0);
+  gtk_widget_show (avmod_spin_heures);
+  gtk_table_attach (GTK_TABLE (avmod_table), avmod_spin_heures, 1, 2, 2, 3,
+                    (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+  gtk_spin_button_set_numeric (GTK_SPIN_BUTTON (avmod_spin_heures), TRUE);
+
+  avmod_l_heures_2 = gtk_label_new (_("\303\211tat * :"));
+  gtk_widget_show (avmod_l_heures_2);
+  gtk_table_attach (GTK_TABLE (avmod_table), avmod_l_heures_2, 2, 3, 2, 3,
+                    (GtkAttachOptions) (GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+  gtk_misc_set_alignment (GTK_MISC (avmod_l_heures_2), 0, 0.5);
+
+  avmod_combo_etat = gtk_combo_box_new_text ();
+  gtk_widget_show (avmod_combo_etat);
+  gtk_table_attach (GTK_TABLE (avmod_table), avmod_combo_etat, 3, 4, 2, 3,
+                    (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+  gtk_combo_box_append_text (GTK_COMBO_BOX (avmod_combo_etat), _("Op\303\251rationnel"));
+  gtk_combo_box_append_text (GTK_COMBO_BOX (avmod_combo_etat), _("En maintenance"));
+  gtk_combo_box_append_text (GTK_COMBO_BOX (avmod_combo_etat), _("Indisponible"));
+
+  avmod_l_rev_1 = gtk_label_new (_("Derni\303\250re r\303\251vision :"));
+  gtk_widget_show (avmod_l_rev_1);
+  gtk_table_attach (GTK_TABLE (avmod_table), avmod_l_rev_1, 0, 1, 3, 4,
+                    (GtkAttachOptions) (GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+  gtk_misc_set_alignment (GTK_MISC (avmod_l_rev_1), 0, 0.5);
+
+  avmod_rev_box = gtk_hbox_new (FALSE, 4);
+  gtk_widget_show (avmod_rev_box);
+  gtk_table_attach (GTK_TABLE (avmod_table), avmod_rev_box, 1, 2, 3, 4,
+                    (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+
+  avmod_rev_j_adj = gtk_adjustment_new (1, 1, 31, 1, 10, 0);
+  avmod_rev_j = gtk_spin_button_new (GTK_ADJUSTMENT (avmod_rev_j_adj), 1, 0);
+  gtk_widget_show (avmod_rev_j);
+  gtk_box_pack_start (GTK_BOX (avmod_rev_box), avmod_rev_j, FALSE, TRUE, 0);
+  gtk_spin_button_set_numeric (GTK_SPIN_BUTTON (avmod_rev_j), TRUE);
+
+  avmod_rev_s1 = gtk_label_new (_("/"));
+  gtk_widget_show (avmod_rev_s1);
+  gtk_box_pack_start (GTK_BOX (avmod_rev_box), avmod_rev_s1, FALSE, TRUE, 0);
+  gtk_misc_set_alignment (GTK_MISC (avmod_rev_s1), 0, 0.5);
+
+  avmod_rev_m_adj = gtk_adjustment_new (1, 1, 12, 1, 10, 0);
+  avmod_rev_m = gtk_spin_button_new (GTK_ADJUSTMENT (avmod_rev_m_adj), 1, 0);
+  gtk_widget_show (avmod_rev_m);
+  gtk_box_pack_start (GTK_BOX (avmod_rev_box), avmod_rev_m, FALSE, TRUE, 0);
+  gtk_spin_button_set_numeric (GTK_SPIN_BUTTON (avmod_rev_m), TRUE);
+
+  avmod_rev_s2 = gtk_label_new (_("/"));
+  gtk_widget_show (avmod_rev_s2);
+  gtk_box_pack_start (GTK_BOX (avmod_rev_box), avmod_rev_s2, FALSE, TRUE, 0);
+  gtk_misc_set_alignment (GTK_MISC (avmod_rev_s2), 0, 0.5);
+
+  avmod_rev_a_adj = gtk_adjustment_new (2026, 2000, 2100, 1, 10, 0);
+  avmod_rev_a = gtk_spin_button_new (GTK_ADJUSTMENT (avmod_rev_a_adj), 1, 0);
+  gtk_widget_show (avmod_rev_a);
+  gtk_box_pack_start (GTK_BOX (avmod_rev_box), avmod_rev_a, FALSE, TRUE, 0);
+  gtk_spin_button_set_numeric (GTK_SPIN_BUTTON (avmod_rev_a), TRUE);
+
+  avmod_l_rev_2 = gtk_label_new (_("Prochaine \303\251ch\303\251ance :"));
+  gtk_widget_show (avmod_l_rev_2);
+  gtk_table_attach (GTK_TABLE (avmod_table), avmod_l_rev_2, 2, 3, 3, 4,
+                    (GtkAttachOptions) (GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+  gtk_misc_set_alignment (GTK_MISC (avmod_l_rev_2), 0, 0.5);
+
+  avmod_ech_box = gtk_hbox_new (FALSE, 4);
+  gtk_widget_show (avmod_ech_box);
+  gtk_table_attach (GTK_TABLE (avmod_table), avmod_ech_box, 3, 4, 3, 4,
+                    (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+
+  avmod_ech_j_adj = gtk_adjustment_new (1, 1, 31, 1, 10, 0);
+  avmod_ech_j = gtk_spin_button_new (GTK_ADJUSTMENT (avmod_ech_j_adj), 1, 0);
+  gtk_widget_show (avmod_ech_j);
+  gtk_box_pack_start (GTK_BOX (avmod_ech_box), avmod_ech_j, FALSE, TRUE, 0);
+  gtk_spin_button_set_numeric (GTK_SPIN_BUTTON (avmod_ech_j), TRUE);
+
+  avmod_ech_s1 = gtk_label_new (_("/"));
+  gtk_widget_show (avmod_ech_s1);
+  gtk_box_pack_start (GTK_BOX (avmod_ech_box), avmod_ech_s1, FALSE, TRUE, 0);
+  gtk_misc_set_alignment (GTK_MISC (avmod_ech_s1), 0, 0.5);
+
+  avmod_ech_m_adj = gtk_adjustment_new (1, 1, 12, 1, 10, 0);
+  avmod_ech_m = gtk_spin_button_new (GTK_ADJUSTMENT (avmod_ech_m_adj), 1, 0);
+  gtk_widget_show (avmod_ech_m);
+  gtk_box_pack_start (GTK_BOX (avmod_ech_box), avmod_ech_m, FALSE, TRUE, 0);
+  gtk_spin_button_set_numeric (GTK_SPIN_BUTTON (avmod_ech_m), TRUE);
+
+  avmod_ech_s2 = gtk_label_new (_("/"));
+  gtk_widget_show (avmod_ech_s2);
+  gtk_box_pack_start (GTK_BOX (avmod_ech_box), avmod_ech_s2, FALSE, TRUE, 0);
+  gtk_misc_set_alignment (GTK_MISC (avmod_ech_s2), 0, 0.5);
+
+  avmod_ech_a_adj = gtk_adjustment_new (2026, 2000, 2100, 1, 10, 0);
+  avmod_ech_a = gtk_spin_button_new (GTK_ADJUSTMENT (avmod_ech_a_adj), 1, 0);
+  gtk_widget_show (avmod_ech_a);
+  gtk_box_pack_start (GTK_BOX (avmod_ech_box), avmod_ech_a, FALSE, TRUE, 0);
+  gtk_spin_button_set_numeric (GTK_SPIN_BUTTON (avmod_ech_a), TRUE);
+
+  avmod_f_fiche_titre = gtk_label_new (_("<b><span foreground=\"#1F4E79\">2. Modifier ses informations</span></b>"));
+  gtk_widget_show (avmod_f_fiche_titre);
+  gtk_frame_set_label_widget (GTK_FRAME (avmod_f_fiche), avmod_f_fiche_titre);
+  gtk_label_set_use_markup (GTK_LABEL (avmod_f_fiche_titre), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (avmod_f_fiche_titre), 0, 0.5);
+
+  avmod_label_message = gtk_label_new ("");
+  gtk_widget_show (avmod_label_message);
+  gtk_box_pack_start (GTK_BOX (avmod_principal), avmod_label_message, FALSE, TRUE, 0);
+  gtk_label_set_use_markup (GTK_LABEL (avmod_label_message), TRUE);
+
+  avmod_boutons = gtk_hbutton_box_new ();
+  gtk_widget_show (avmod_boutons);
+  gtk_box_pack_start (GTK_BOX (avmod_principal), avmod_boutons, FALSE, TRUE, 0);
+  gtk_button_box_set_layout (GTK_BUTTON_BOX (avmod_boutons), GTK_BUTTONBOX_END);
+  gtk_box_set_spacing (GTK_BOX (avmod_boutons), 10);
+
+  avmod_btn_annuler = gtk_button_new_from_stock ("gtk-cancel");
+  gtk_widget_show (avmod_btn_annuler);
+  gtk_container_add (GTK_CONTAINER (avmod_boutons), avmod_btn_annuler);
+
+  avmod_btn_valider = gtk_button_new_with_mnemonic (_("Enregistrer les modifications"));
+  gtk_widget_show (avmod_btn_valider);
+  gtk_container_add (GTK_CONTAINER (avmod_boutons), avmod_btn_valider);
+
+  g_signal_connect ((gpointer) avmod_btn_charger, "clicked",
+                    G_CALLBACK (on_avmod_btn_charger_clicked),
+                    NULL);
+  g_signal_connect ((gpointer) avmod_btn_annuler, "clicked",
+                    G_CALLBACK (on_avmod_btn_annuler_clicked),
+                    NULL);
+  g_signal_connect ((gpointer) avmod_btn_valider, "clicked",
+                    G_CALLBACK (on_avmod_btn_valider_clicked),
+                    NULL);
+
+  /* Store pointers to all widgets, for use by lookup_widget(). */
+  GLADE_HOOKUP_OBJECT_NO_REF (av_win_modifier, av_win_modifier, "av_win_modifier");
+  GLADE_HOOKUP_OBJECT (av_win_modifier, avmod_principal, "avmod_principal");
+  GLADE_HOOKUP_OBJECT (av_win_modifier, avmod_entete, "avmod_entete");
+  GLADE_HOOKUP_OBJECT (av_win_modifier, avmod_icone, "avmod_icone");
+  GLADE_HOOKUP_OBJECT (av_win_modifier, avmod_titre, "avmod_titre");
+  GLADE_HOOKUP_OBJECT (av_win_modifier, avmod_sep1, "avmod_sep1");
+  GLADE_HOOKUP_OBJECT (av_win_modifier, avmod_f_recherche, "avmod_f_recherche");
+  GLADE_HOOKUP_OBJECT (av_win_modifier, avmod_rech, "avmod_rech");
+  GLADE_HOOKUP_OBJECT (av_win_modifier, avmod_l_id, "avmod_l_id");
+  GLADE_HOOKUP_OBJECT (av_win_modifier, avmod_entry_id, "avmod_entry_id");
+  GLADE_HOOKUP_OBJECT (av_win_modifier, avmod_btn_charger, "avmod_btn_charger");
+  GLADE_HOOKUP_OBJECT (av_win_modifier, avmod_f_recherche_titre, "avmod_f_recherche_titre");
+  GLADE_HOOKUP_OBJECT (av_win_modifier, avmod_f_fiche, "avmod_f_fiche");
+  GLADE_HOOKUP_OBJECT (av_win_modifier, avmod_table, "avmod_table");
+  GLADE_HOOKUP_OBJECT (av_win_modifier, avmod_l_immat_1, "avmod_l_immat_1");
+  GLADE_HOOKUP_OBJECT (av_win_modifier, avmod_entry_immat, "avmod_entry_immat");
+  GLADE_HOOKUP_OBJECT (av_win_modifier, avmod_l_immat_2, "avmod_l_immat_2");
+  GLADE_HOOKUP_OBJECT (av_win_modifier, avmod_entry_modele, "avmod_entry_modele");
+  GLADE_HOOKUP_OBJECT (av_win_modifier, avmod_l_capacite_1, "avmod_l_capacite_1");
+  GLADE_HOOKUP_OBJECT (av_win_modifier, avmod_spin_capacite, "avmod_spin_capacite");
+  GLADE_HOOKUP_OBJECT (av_win_modifier, avmod_l_capacite_2, "avmod_l_capacite_2");
+  GLADE_HOOKUP_OBJECT (av_win_modifier, avmod_spin_reservees, "avmod_spin_reservees");
+  GLADE_HOOKUP_OBJECT (av_win_modifier, avmod_l_heures_1, "avmod_l_heures_1");
+  GLADE_HOOKUP_OBJECT (av_win_modifier, avmod_spin_heures, "avmod_spin_heures");
+  GLADE_HOOKUP_OBJECT (av_win_modifier, avmod_l_heures_2, "avmod_l_heures_2");
+  GLADE_HOOKUP_OBJECT (av_win_modifier, avmod_combo_etat, "avmod_combo_etat");
+  GLADE_HOOKUP_OBJECT (av_win_modifier, avmod_l_rev_1, "avmod_l_rev_1");
+  GLADE_HOOKUP_OBJECT (av_win_modifier, avmod_rev_box, "avmod_rev_box");
+  GLADE_HOOKUP_OBJECT (av_win_modifier, avmod_rev_j, "avmod_rev_j");
+  GLADE_HOOKUP_OBJECT (av_win_modifier, avmod_rev_s1, "avmod_rev_s1");
+  GLADE_HOOKUP_OBJECT (av_win_modifier, avmod_rev_m, "avmod_rev_m");
+  GLADE_HOOKUP_OBJECT (av_win_modifier, avmod_rev_s2, "avmod_rev_s2");
+  GLADE_HOOKUP_OBJECT (av_win_modifier, avmod_rev_a, "avmod_rev_a");
+  GLADE_HOOKUP_OBJECT (av_win_modifier, avmod_l_rev_2, "avmod_l_rev_2");
+  GLADE_HOOKUP_OBJECT (av_win_modifier, avmod_ech_box, "avmod_ech_box");
+  GLADE_HOOKUP_OBJECT (av_win_modifier, avmod_ech_j, "avmod_ech_j");
+  GLADE_HOOKUP_OBJECT (av_win_modifier, avmod_ech_s1, "avmod_ech_s1");
+  GLADE_HOOKUP_OBJECT (av_win_modifier, avmod_ech_m, "avmod_ech_m");
+  GLADE_HOOKUP_OBJECT (av_win_modifier, avmod_ech_s2, "avmod_ech_s2");
+  GLADE_HOOKUP_OBJECT (av_win_modifier, avmod_ech_a, "avmod_ech_a");
+  GLADE_HOOKUP_OBJECT (av_win_modifier, avmod_f_fiche_titre, "avmod_f_fiche_titre");
+  GLADE_HOOKUP_OBJECT (av_win_modifier, avmod_label_message, "avmod_label_message");
+  GLADE_HOOKUP_OBJECT (av_win_modifier, avmod_boutons, "avmod_boutons");
+  GLADE_HOOKUP_OBJECT (av_win_modifier, avmod_btn_annuler, "avmod_btn_annuler");
+  GLADE_HOOKUP_OBJECT (av_win_modifier, avmod_btn_valider, "avmod_btn_valider");
+
+  return av_win_modifier;
 }
 
 GtkWidget*
@@ -6596,11 +8130,6 @@ create_win_pers_espace (void)
   GtkWidget *hbox_pers_recherche;
   GtkWidget *table_pers_recherche;
   GtkWidget *label_pers_l_rech;
-  GtkWidget *entry_pers_numero_vol;
-  GtkWidget *label_pers_l_dep;
-  GtkWidget *entry_pers_aeroport_depart;
-  GtkWidget *label_pers_l_arr;
-  GtkWidget *entry_pers_aeroport_arrivee;
   GtkWidget *label_pers_l_classe;
   GtkWidget *hbox_pers_radios;
   GtkWidget *radio_pers_tous_vols;
@@ -6608,12 +8137,19 @@ create_win_pers_espace (void)
   GtkWidget *radio_pers_ma_base;
   GtkWidget *label_pers_l_duree;
   GtkWidget *scale_pers_duree;
+  GtkWidget *combo_pers_critere;
+  GtkWidget *label_pers_l_valeur;
+  GtkWidget *entry_pers_valeur_vol;
+  GtkWidget *vbox_pers_boutons_rech;
   GtkWidget *btn_pers_rechercher_vol;
+  GtkWidget *btn_pers_tous_vols;
   GtkWidget *label_pers_vol_info;
   GtkWidget *sw_pers_vols;
   GtkWidget *treeview_pers_vols;
   GtkWidget *bbox_pers_vol;
   GtkWidget *btn_pers_affectation_vol;
+  GtkWidget *label_pers_vol_choisi;
+  GtkWidget *label_pers_message_vol;
   GtkWidget *hbox_pers_nb_planifies;
   GtkWidget *label_pers_l_nbplan;
   GtkWidget *label_pers_nb_planifies;
@@ -6643,6 +8179,7 @@ create_win_pers_espace (void)
   GtkWidget *avc_radio_maintenance;
   GtkWidget *avc_check_places;
   GtkWidget *avc_f_recherche_titre;
+  GtkWidget *avc_label_message;
   GtkWidget *avc_paned;
   GtkWidget *avc_f_liste;
   GtkWidget *avc_v_liste;
@@ -6729,7 +8266,7 @@ create_win_pers_espace (void)
   gtk_widget_show (mi_pers_rechercher);
   gtk_container_add (GTK_CONTAINER (m_pers_vols_menu), mi_pers_rechercher);
 
-  mi_pers_affectation = gtk_menu_item_new_with_mnemonic (_("Demande d'_affectation"));
+  mi_pers_affectation = gtk_menu_item_new_with_mnemonic (_("_Choisir un vol"));
   gtk_widget_show (mi_pers_affectation);
   gtk_container_add (GTK_CONTAINER (m_pers_vols_menu), mi_pers_affectation);
 
@@ -7500,62 +9037,30 @@ create_win_pers_espace (void)
   gtk_widget_show (hbox_pers_recherche);
   gtk_box_pack_start (GTK_BOX (vbox_pers_contenu_vol), hbox_pers_recherche, FALSE, TRUE, 0);
 
-  table_pers_recherche = gtk_table_new (3, 4, FALSE);
+  table_pers_recherche = gtk_table_new (2, 4, FALSE);
   gtk_widget_show (table_pers_recherche);
   gtk_box_pack_start (GTK_BOX (hbox_pers_recherche), table_pers_recherche, TRUE, TRUE, 0);
   gtk_container_set_border_width (GTK_CONTAINER (table_pers_recherche), 4);
   gtk_table_set_row_spacings (GTK_TABLE (table_pers_recherche), 6);
   gtk_table_set_col_spacings (GTK_TABLE (table_pers_recherche), 10);
 
-  label_pers_l_rech = gtk_label_new (_("Recherche :"));
+  label_pers_l_rech = gtk_label_new (_("Rechercher selon :"));
   gtk_widget_show (label_pers_l_rech);
   gtk_table_attach (GTK_TABLE (table_pers_recherche), label_pers_l_rech, 0, 1, 0, 1,
                     (GtkAttachOptions) (GTK_FILL),
                     (GtkAttachOptions) (0), 0, 0);
   gtk_misc_set_alignment (GTK_MISC (label_pers_l_rech), 0, 0.5);
 
-  entry_pers_numero_vol = gtk_entry_new ();
-  gtk_widget_show (entry_pers_numero_vol);
-  gtk_table_attach (GTK_TABLE (table_pers_recherche), entry_pers_numero_vol, 1, 4, 0, 1,
-                    (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
-                    (GtkAttachOptions) (0), 0, 0);
-
-  label_pers_l_dep = gtk_label_new (_("A\303\251roport d\303\251part :"));
-  gtk_widget_show (label_pers_l_dep);
-  gtk_table_attach (GTK_TABLE (table_pers_recherche), label_pers_l_dep, 0, 1, 1, 2,
-                    (GtkAttachOptions) (GTK_FILL),
-                    (GtkAttachOptions) (0), 0, 0);
-  gtk_misc_set_alignment (GTK_MISC (label_pers_l_dep), 0, 0.5);
-
-  entry_pers_aeroport_depart = gtk_entry_new ();
-  gtk_widget_show (entry_pers_aeroport_depart);
-  gtk_table_attach (GTK_TABLE (table_pers_recherche), entry_pers_aeroport_depart, 1, 2, 1, 2,
-                    (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
-                    (GtkAttachOptions) (0), 0, 0);
-
-  label_pers_l_arr = gtk_label_new (_("A\303\251roport arriv\303\251e :"));
-  gtk_widget_show (label_pers_l_arr);
-  gtk_table_attach (GTK_TABLE (table_pers_recherche), label_pers_l_arr, 2, 3, 1, 2,
-                    (GtkAttachOptions) (GTK_FILL),
-                    (GtkAttachOptions) (0), 0, 0);
-  gtk_misc_set_alignment (GTK_MISC (label_pers_l_arr), 0, 0.5);
-
-  entry_pers_aeroport_arrivee = gtk_entry_new ();
-  gtk_widget_show (entry_pers_aeroport_arrivee);
-  gtk_table_attach (GTK_TABLE (table_pers_recherche), entry_pers_aeroport_arrivee, 3, 4, 1, 2,
-                    (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
-                    (GtkAttachOptions) (0), 0, 0);
-
   label_pers_l_classe = gtk_label_new (_("Afficher :"));
   gtk_widget_show (label_pers_l_classe);
-  gtk_table_attach (GTK_TABLE (table_pers_recherche), label_pers_l_classe, 0, 1, 2, 3,
+  gtk_table_attach (GTK_TABLE (table_pers_recherche), label_pers_l_classe, 0, 1, 1, 2,
                     (GtkAttachOptions) (GTK_FILL),
                     (GtkAttachOptions) (0), 0, 0);
   gtk_misc_set_alignment (GTK_MISC (label_pers_l_classe), 0, 0.5);
 
   hbox_pers_radios = gtk_hbox_new (FALSE, 10);
   gtk_widget_show (hbox_pers_radios);
-  gtk_table_attach (GTK_TABLE (table_pers_recherche), hbox_pers_radios, 1, 2, 2, 3,
+  gtk_table_attach (GTK_TABLE (table_pers_recherche), hbox_pers_radios, 1, 2, 1, 2,
                     (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
                     (GtkAttachOptions) (0), 0, 0);
 
@@ -7574,24 +9079,56 @@ create_win_pers_espace (void)
 
   label_pers_l_duree = gtk_label_new (_("Dur\303\251e max (h) :"));
   gtk_widget_show (label_pers_l_duree);
-  gtk_table_attach (GTK_TABLE (table_pers_recherche), label_pers_l_duree, 2, 3, 2, 3,
+  gtk_table_attach (GTK_TABLE (table_pers_recherche), label_pers_l_duree, 2, 3, 1, 2,
                     (GtkAttachOptions) (GTK_FILL),
                     (GtkAttachOptions) (0), 0, 0);
   gtk_misc_set_alignment (GTK_MISC (label_pers_l_duree), 0, 0.5);
 
   scale_pers_duree = gtk_hscale_new (GTK_ADJUSTMENT (gtk_adjustment_new (12, 1, 16, 1, 10, 0)));
   gtk_widget_show (scale_pers_duree);
-  gtk_table_attach (GTK_TABLE (table_pers_recherche), scale_pers_duree, 3, 4, 2, 3,
+  gtk_table_attach (GTK_TABLE (table_pers_recherche), scale_pers_duree, 3, 4, 1, 2,
                     (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
                     (GtkAttachOptions) (0), 0, 0);
   gtk_scale_set_value_pos (GTK_SCALE (scale_pers_duree), GTK_POS_RIGHT);
   gtk_scale_set_digits (GTK_SCALE (scale_pers_duree), 0);
 
+  combo_pers_critere = gtk_combo_box_new_text ();
+  gtk_widget_show (combo_pers_critere);
+  gtk_table_attach (GTK_TABLE (table_pers_recherche), combo_pers_critere, 1, 2, 0, 1,
+                    (GtkAttachOptions) (GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+  gtk_combo_box_append_text (GTK_COMBO_BOX (combo_pers_critere), _("Num\303\251ro de vol"));
+  gtk_combo_box_append_text (GTK_COMBO_BOX (combo_pers_critere), _("A\303\251roport de d\303\251part"));
+  gtk_combo_box_append_text (GTK_COMBO_BOX (combo_pers_critere), _("A\303\251roport d'arriv\303\251e"));
+  gtk_combo_box_append_text (GTK_COMBO_BOX (combo_pers_critere), _("Date (jj/mm/aaaa)"));
+  gtk_combo_box_append_text (GTK_COMBO_BOX (combo_pers_critere), _("Avion"));
+
+  label_pers_l_valeur = gtk_label_new (_("Valeur :"));
+  gtk_widget_show (label_pers_l_valeur);
+  gtk_table_attach (GTK_TABLE (table_pers_recherche), label_pers_l_valeur, 2, 3, 0, 1,
+                    (GtkAttachOptions) (GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+  gtk_misc_set_alignment (GTK_MISC (label_pers_l_valeur), 0, 0.5);
+
+  entry_pers_valeur_vol = gtk_entry_new ();
+  gtk_widget_show (entry_pers_valeur_vol);
+  gtk_table_attach (GTK_TABLE (table_pers_recherche), entry_pers_valeur_vol, 3, 4, 0, 1,
+                    (GtkAttachOptions) (GTK_EXPAND | GTK_FILL),
+                    (GtkAttachOptions) (0), 0, 0);
+
+  vbox_pers_boutons_rech = gtk_vbox_new (TRUE, 6);
+  gtk_widget_show (vbox_pers_boutons_rech);
+  gtk_box_pack_start (GTK_BOX (hbox_pers_recherche), vbox_pers_boutons_rech, FALSE, TRUE, 0);
+
   btn_pers_rechercher_vol = gtk_button_new_from_stock ("gtk-find");
   gtk_widget_show (btn_pers_rechercher_vol);
-  gtk_box_pack_start (GTK_BOX (hbox_pers_recherche), btn_pers_rechercher_vol, FALSE, TRUE, 0);
+  gtk_box_pack_start (GTK_BOX (vbox_pers_boutons_rech), btn_pers_rechercher_vol, FALSE, TRUE, 0);
 
-  label_pers_vol_info = gtk_label_new (_("Liste des vols disponibles pour les 30 prochains jours"));
+  btn_pers_tous_vols = gtk_button_new_with_mnemonic (_("Tout afficher"));
+  gtk_widget_show (btn_pers_tous_vols);
+  gtk_box_pack_start (GTK_BOX (vbox_pers_boutons_rech), btn_pers_tous_vols, FALSE, TRUE, 0);
+
+  label_pers_vol_info = gtk_label_new (_("Vols disponibles pour vous (les vols d\303\251j\303\240 choisis ou d\303\251j\303\240 complets pour votre fonction ne sont pas affich\303\251s)"));
   gtk_widget_show (label_pers_vol_info);
   gtk_box_pack_start (GTK_BOX (vbox_pers_contenu_vol), label_pers_vol_info, FALSE, TRUE, 0);
   gtk_misc_set_alignment (GTK_MISC (label_pers_vol_info), 0, 0.5);
@@ -7613,9 +9150,21 @@ create_win_pers_espace (void)
   gtk_button_box_set_layout (GTK_BUTTON_BOX (bbox_pers_vol), GTK_BUTTONBOX_SPREAD);
   gtk_box_set_spacing (GTK_BOX (bbox_pers_vol), 10);
 
-  btn_pers_affectation_vol = gtk_button_new_with_mnemonic (_("Demande d'affectation vol"));
+  btn_pers_affectation_vol = gtk_button_new_with_mnemonic (_("Choisir ce vol"));
   gtk_widget_show (btn_pers_affectation_vol);
   gtk_container_add (GTK_CONTAINER (bbox_pers_vol), btn_pers_affectation_vol);
+
+  label_pers_vol_choisi = gtk_label_new (_("Vol choisi : aucun"));
+  gtk_widget_show (label_pers_vol_choisi);
+  gtk_box_pack_start (GTK_BOX (vbox_pers_contenu_vol), label_pers_vol_choisi, FALSE, TRUE, 0);
+  gtk_label_set_use_markup (GTK_LABEL (label_pers_vol_choisi), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_pers_vol_choisi), 0, 0.5);
+
+  label_pers_message_vol = gtk_label_new ("");
+  gtk_widget_show (label_pers_message_vol);
+  gtk_box_pack_start (GTK_BOX (vbox_pers_contenu_vol), label_pers_message_vol, FALSE, TRUE, 0);
+  gtk_label_set_use_markup (GTK_LABEL (label_pers_message_vol), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (label_pers_message_vol), 0, 0.5);
 
   hbox_pers_nb_planifies = gtk_hbox_new (FALSE, 8);
   gtk_widget_show (hbox_pers_nb_planifies);
@@ -7635,7 +9184,7 @@ create_win_pers_espace (void)
   gtk_widget_show (eventbox_pers_aide);
   gtk_box_pack_start (GTK_BOX (hbox_pers_nb_planifies), eventbox_pers_aide, FALSE, TRUE, 0);
 
-  label_pers_aide = gtk_label_new (_("  (s\303\251lectionnez un vol puis cliquez sur Demande d'affectation)"));
+  label_pers_aide = gtk_label_new (_("  (s\303\251lectionnez un vol, cliquez sur \302\253 Choisir ce vol \302\273 puis sur \302\253 Confirmer \302\273)"));
   gtk_widget_show (label_pers_aide);
   gtk_container_add (GTK_CONTAINER (eventbox_pers_aide), label_pers_aide);
   gtk_misc_set_alignment (GTK_MISC (label_pers_aide), 0, 0.5);
@@ -7706,9 +9255,9 @@ create_win_pers_espace (void)
   gtk_table_attach (GTK_TABLE (avc_t_recherche), avc_combo_critere, 1, 2, 0, 1,
                     (GtkAttachOptions) (GTK_FILL),
                     (GtkAttachOptions) (0), 0, 0);
+  gtk_combo_box_append_text (GTK_COMBO_BOX (avc_combo_critere), _("ID de l'avion"));
   gtk_combo_box_append_text (GTK_COMBO_BOX (avc_combo_critere), _("Immatriculation"));
   gtk_combo_box_append_text (GTK_COMBO_BOX (avc_combo_critere), _("Mod\303\250le"));
-  gtk_combo_box_append_text (GTK_COMBO_BOX (avc_combo_critere), _("ID de l'avion"));
 
   avc_entry_recherche = gtk_entry_new ();
   gtk_widget_show (avc_entry_recherche);
@@ -7771,6 +9320,12 @@ create_win_pers_espace (void)
   gtk_frame_set_label_widget (GTK_FRAME (avc_f_recherche), avc_f_recherche_titre);
   gtk_label_set_use_markup (GTK_LABEL (avc_f_recherche_titre), TRUE);
   gtk_misc_set_alignment (GTK_MISC (avc_f_recherche_titre), 0, 0.5);
+
+  avc_label_message = gtk_label_new ("");
+  gtk_widget_show (avc_label_message);
+  gtk_box_pack_start (GTK_BOX (avc_principal), avc_label_message, FALSE, TRUE, 0);
+  gtk_label_set_use_markup (GTK_LABEL (avc_label_message), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (avc_label_message), 0, 0.5);
 
   avc_paned = gtk_hpaned_new ();
   gtk_widget_show (avc_paned);
@@ -8063,8 +9618,14 @@ create_win_pers_espace (void)
   g_signal_connect ((gpointer) btn_pers_quitter_vol, "clicked",
                     G_CALLBACK (on_btn_pers_quitter_clicked),
                     NULL);
+  g_signal_connect ((gpointer) entry_pers_valeur_vol, "activate",
+                    G_CALLBACK (on_btn_pers_rechercher_vol_clicked),
+                    NULL);
   g_signal_connect ((gpointer) btn_pers_rechercher_vol, "clicked",
                     G_CALLBACK (on_btn_pers_rechercher_vol_clicked),
+                    NULL);
+  g_signal_connect ((gpointer) btn_pers_tous_vols, "clicked",
+                    G_CALLBACK (on_btn_pers_tous_vols_clicked),
                     NULL);
   g_signal_connect ((gpointer) btn_pers_affectation_vol, "clicked",
                     G_CALLBACK (on_btn_pers_affectation_vol_clicked),
@@ -8244,23 +9805,25 @@ create_win_pers_espace (void)
   GLADE_HOOKUP_OBJECT (win_pers_espace, hbox_pers_recherche, "hbox_pers_recherche");
   GLADE_HOOKUP_OBJECT (win_pers_espace, table_pers_recherche, "table_pers_recherche");
   GLADE_HOOKUP_OBJECT (win_pers_espace, label_pers_l_rech, "label_pers_l_rech");
-  GLADE_HOOKUP_OBJECT (win_pers_espace, entry_pers_numero_vol, "entry_pers_numero_vol");
-  GLADE_HOOKUP_OBJECT (win_pers_espace, label_pers_l_dep, "label_pers_l_dep");
-  GLADE_HOOKUP_OBJECT (win_pers_espace, entry_pers_aeroport_depart, "entry_pers_aeroport_depart");
-  GLADE_HOOKUP_OBJECT (win_pers_espace, label_pers_l_arr, "label_pers_l_arr");
-  GLADE_HOOKUP_OBJECT (win_pers_espace, entry_pers_aeroport_arrivee, "entry_pers_aeroport_arrivee");
   GLADE_HOOKUP_OBJECT (win_pers_espace, label_pers_l_classe, "label_pers_l_classe");
   GLADE_HOOKUP_OBJECT (win_pers_espace, hbox_pers_radios, "hbox_pers_radios");
   GLADE_HOOKUP_OBJECT (win_pers_espace, radio_pers_tous_vols, "radio_pers_tous_vols");
   GLADE_HOOKUP_OBJECT (win_pers_espace, radio_pers_ma_base, "radio_pers_ma_base");
   GLADE_HOOKUP_OBJECT (win_pers_espace, label_pers_l_duree, "label_pers_l_duree");
   GLADE_HOOKUP_OBJECT (win_pers_espace, scale_pers_duree, "scale_pers_duree");
+  GLADE_HOOKUP_OBJECT (win_pers_espace, combo_pers_critere, "combo_pers_critere");
+  GLADE_HOOKUP_OBJECT (win_pers_espace, label_pers_l_valeur, "label_pers_l_valeur");
+  GLADE_HOOKUP_OBJECT (win_pers_espace, entry_pers_valeur_vol, "entry_pers_valeur_vol");
+  GLADE_HOOKUP_OBJECT (win_pers_espace, vbox_pers_boutons_rech, "vbox_pers_boutons_rech");
   GLADE_HOOKUP_OBJECT (win_pers_espace, btn_pers_rechercher_vol, "btn_pers_rechercher_vol");
+  GLADE_HOOKUP_OBJECT (win_pers_espace, btn_pers_tous_vols, "btn_pers_tous_vols");
   GLADE_HOOKUP_OBJECT (win_pers_espace, label_pers_vol_info, "label_pers_vol_info");
   GLADE_HOOKUP_OBJECT (win_pers_espace, sw_pers_vols, "sw_pers_vols");
   GLADE_HOOKUP_OBJECT (win_pers_espace, treeview_pers_vols, "treeview_pers_vols");
   GLADE_HOOKUP_OBJECT (win_pers_espace, bbox_pers_vol, "bbox_pers_vol");
   GLADE_HOOKUP_OBJECT (win_pers_espace, btn_pers_affectation_vol, "btn_pers_affectation_vol");
+  GLADE_HOOKUP_OBJECT (win_pers_espace, label_pers_vol_choisi, "label_pers_vol_choisi");
+  GLADE_HOOKUP_OBJECT (win_pers_espace, label_pers_message_vol, "label_pers_message_vol");
   GLADE_HOOKUP_OBJECT (win_pers_espace, hbox_pers_nb_planifies, "hbox_pers_nb_planifies");
   GLADE_HOOKUP_OBJECT (win_pers_espace, label_pers_l_nbplan, "label_pers_l_nbplan");
   GLADE_HOOKUP_OBJECT (win_pers_espace, label_pers_nb_planifies, "label_pers_nb_planifies");
@@ -8289,6 +9852,7 @@ create_win_pers_espace (void)
   GLADE_HOOKUP_OBJECT (win_pers_espace, avc_radio_maintenance, "avc_radio_maintenance");
   GLADE_HOOKUP_OBJECT (win_pers_espace, avc_check_places, "avc_check_places");
   GLADE_HOOKUP_OBJECT (win_pers_espace, avc_f_recherche_titre, "avc_f_recherche_titre");
+  GLADE_HOOKUP_OBJECT (win_pers_espace, avc_label_message, "avc_label_message");
   GLADE_HOOKUP_OBJECT (win_pers_espace, avc_paned, "avc_paned");
   GLADE_HOOKUP_OBJECT (win_pers_espace, avc_f_liste, "avc_f_liste");
   GLADE_HOOKUP_OBJECT (win_pers_espace, avc_v_liste, "avc_v_liste");

@@ -356,3 +356,52 @@ void statistiques_personnel(char *fichier, int *total, int *pilotes,
     }
     fclose(f);
 }
+
+int deja_affecte_vol(char *fichier, char *id_personnel, char *numero_vol)
+{
+    AffectationPersonnel a;
+    FILE *f = fopen(fichier, "r");
+    if (f == NULL) return 0;
+    while (lire_affectation_personnel(f, &a))
+    {
+        if (strcmp(a.id_personnel, id_personnel) == 0 && strcmp(a.numero_vol, numero_vol) == 0 && a.statut != 3)
+        {
+            fclose(f);
+            return 1;
+        }
+    }
+    fclose(f);
+    return 0;
+}
+
+static int meme_poste(char *f1, char *f2)
+{
+    int cabine1 = (strcmp(f1, "Hotesse") == 0 || strcmp(f1, "Steward") == 0);
+    int cabine2 = (strcmp(f2, "Hotesse") == 0 || strcmp(f2, "Steward") == 0);
+    if (cabine1 || cabine2) return cabine1 && cabine2;
+    return strcmp(f1, f2) == 0;
+}
+
+int places_poste_vol(char *fonction)
+{
+    if (strcmp(fonction, "Hotesse") == 0 || strcmp(fonction, "Steward") == 0) return 4;
+    return 1;
+}
+
+int nombre_affectes_vol(char *fichier_affectations, char *fichier_personnel, char *numero_vol, char *fonction)
+{
+    AffectationPersonnel a;
+    Personnel p;
+    int n = 0;
+    FILE *f = fopen(fichier_affectations, "r");
+    if (f == NULL) return 0;
+    while (lire_affectation_personnel(f, &a))
+    {
+        if (strcmp(a.numero_vol, numero_vol) == 0 && a.statut != 3
+            && chercher_personnel(fichier_personnel, a.id_personnel, &p)
+            && meme_poste(p.fonction, fonction))
+            n++;
+    }
+    fclose(f);
+    return n;
+}

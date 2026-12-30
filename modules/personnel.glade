@@ -42,7 +42,7 @@
 <property name="visible">True</property>
 <property name="label" translatable="yes">gtk-new</property>
 <property name="use_stock">True</property>
-<signal name="activate" handler="on_btn_ajouter_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT"/>
+<signal name="activate" handler="on_btn_ajouter_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT" />
 </widget>
 </child>
 <child>
@@ -50,7 +50,7 @@
 <property name="visible">True</property>
 <property name="label" translatable="yes">gtk-refresh</property>
 <property name="use_stock">True</property>
-<signal name="activate" handler="on_btn_rechercher_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT"/>
+<signal name="activate" handler="on_btn_rechercher_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT" />
 </widget>
 </child>
 <child>
@@ -63,7 +63,7 @@
 <property name="visible">True</property>
 <property name="label" translatable="yes">gtk-go-back</property>
 <property name="use_stock">True</property>
-<signal name="activate" handler="on_btn_retour_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT"/>
+<signal name="activate" handler="on_btn_retour_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT" />
 </widget>
 </child>
 </widget>
@@ -82,7 +82,7 @@
 <property name="visible">True</property>
 <property name="label" translatable="yes">gtk-edit</property>
 <property name="use_stock">True</property>
-<signal name="activate" handler="on_btn_modifier_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT"/>
+<signal name="activate" handler="on_btn_modifier_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT" />
 </widget>
 </child>
 <child>
@@ -90,7 +90,7 @@
 <property name="visible">True</property>
 <property name="label" translatable="yes">gtk-delete</property>
 <property name="use_stock">True</property>
-<signal name="activate" handler="on_btn_supprimer_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT"/>
+<signal name="activate" handler="on_btn_supprimer_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT" />
 </widget>
 </child>
 </widget>
@@ -109,7 +109,7 @@
 <property name="visible">True</property>
 <property name="label" translatable="yes">Suivi des _licences</property>
 <property name="use_underline">True</property>
-<signal name="activate" handler="on_padm_btn_licences_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT"/>
+<signal name="activate" handler="on_padm_btn_licences_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT" />
 </widget>
 </child>
 <child>
@@ -117,7 +117,7 @@
 <property name="visible">True</property>
 <property name="label" translatable="yes">_Statistiques</property>
 <property name="use_underline">True</property>
-<signal name="activate" handler="on_padm_mi_stats_activate" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT"/>
+<signal name="activate" handler="on_padm_mi_stats_activate" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT" />
 </widget>
 </child>
 </widget>
@@ -136,7 +136,7 @@
 <property name="visible">True</property>
 <property name="label" translatable="yes">gtk-about</property>
 <property name="use_stock">True</property>
-<signal name="activate" handler="on_padm_mi_apropos_activate" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT"/>
+<signal name="activate" handler="on_padm_mi_apropos_activate" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT" />
 </widget>
 </child>
 </widget>
@@ -172,7 +172,7 @@
 <property name="visible_horizontal">True</property>
 <property name="visible_vertical">True</property>
 <property name="is_important">True</property>
-<signal name="clicked" handler="on_btn_ajouter_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT"/>
+<signal name="clicked" handler="on_btn_ajouter_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT" />
 </widget>
 <packing>
 <property name="expand">False</property>
@@ -188,7 +188,7 @@
 <property name="visible_horizontal">True</property>
 <property name="visible_vertical">True</property>
 <property name="is_important">True</property>
-<signal name="clicked" handler="on_btn_modifier_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT"/>
+<signal name="clicked" handler="on_btn_modifier_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT" />
 </widget>
 <packing>
 <property name="expand">False</property>
@@ -204,7 +204,7 @@
 <property name="visible_horizontal">True</property>
 <property name="visible_vertical">True</property>
 <property name="is_important">True</property>
-<signal name="clicked" handler="on_btn_supprimer_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT"/>
+<signal name="clicked" handler="on_btn_supprimer_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT" />
 </widget>
 <packing>
 <property name="expand">False</property>
@@ -232,7 +232,7 @@
 <property name="visible_horizontal">True</property>
 <property name="visible_vertical">True</property>
 <property name="is_important">True</property>
-<signal name="clicked" handler="on_btn_rechercher_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT"/>
+<signal name="clicked" handler="on_btn_rechercher_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT" />
 </widget>
 <packing>
 <property name="expand">False</property>
@@ -249,7 +249,7 @@
 <property name="visible_vertical">True</property>
 <property name="is_important">True</property>
 <property name="active">False</property>
-<signal name="toggled" handler="on_padm_tb_disponibles_toggled" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT"/>
+<signal name="toggled" handler="on_padm_tb_disponibles_toggled" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT" />
 </widget>
 <packing>
 <property name="expand">False</property>
@@ -277,7 +277,7 @@
 <property name="visible_horizontal">True</property>
 <property name="visible_vertical">True</property>
 <property name="is_important">True</property>
-<signal name="clicked" handler="on_padm_btn_licences_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT"/>
+<signal name="clicked" handler="on_padm_btn_licences_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT" />
 </widget>
 <packing>
 <property name="expand">False</property>
@@ -433,7 +433,7 @@
 <property name="editable">True</property>
 <property name="visibility">True</property>
 <property name="max_length">0</property>
-<property name="text" translatable="yes"></property>
+<property name="text" translatable="yes" />
 <property name="has_frame">True</property>
 <property name="invisible_char">*</property>
 <property name="activates_default">False</property>
@@ -642,7 +642,7 @@ Sfax (SFA)</property>
 <property name="use_stock">True</property>
 <property name="relief">GTK_RELIEF_NORMAL</property>
 <property name="focus_on_click">True</property>
-<signal name="clicked" handler="on_btn_rechercher_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT"/>
+<signal name="clicked" handler="on_btn_rechercher_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT" />
 </widget>
 <packing>
 <property name="padding">0</property>
@@ -712,7 +712,7 @@ Sfax (SFA)</property>
 <property name="top_attach">0</property>
 <property name="bottom_attach">1</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -735,7 +735,7 @@ Sfax (SFA)</property>
 <property name="top_attach">0</property>
 <property name="bottom_attach">1</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -758,7 +758,7 @@ Sfax (SFA)</property>
 <property name="top_attach">1</property>
 <property name="bottom_attach">2</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -781,7 +781,7 @@ Sfax (SFA)</property>
 <property name="top_attach">1</property>
 <property name="bottom_attach">2</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -804,7 +804,7 @@ Sfax (SFA)</property>
 <property name="top_attach">2</property>
 <property name="bottom_attach">3</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -827,7 +827,7 @@ Sfax (SFA)</property>
 <property name="top_attach">2</property>
 <property name="bottom_attach">3</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -850,7 +850,7 @@ Sfax (SFA)</property>
 <property name="top_attach">3</property>
 <property name="bottom_attach">4</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -873,7 +873,7 @@ Sfax (SFA)</property>
 <property name="top_attach">3</property>
 <property name="bottom_attach">4</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -896,7 +896,7 @@ Sfax (SFA)</property>
 <property name="top_attach">4</property>
 <property name="bottom_attach">5</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -914,7 +914,7 @@ Sfax (SFA)</property>
 <property name="top_attach">4</property>
 <property name="bottom_attach">5</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -937,7 +937,7 @@ Sfax (SFA)</property>
 <property name="top_attach">5</property>
 <property name="bottom_attach">6</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -965,7 +965,7 @@ Sfax (SFA)</property>
 <property name="top_attach">5</property>
 <property name="bottom_attach">6</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 </widget>
@@ -1067,7 +1067,7 @@ Sfax (SFA)</property>
 <property name="use_stock">True</property>
 <property name="relief">GTK_RELIEF_NORMAL</property>
 <property name="focus_on_click">True</property>
-<signal name="clicked" handler="on_btn_ajouter_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT"/>
+<signal name="clicked" handler="on_btn_ajouter_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT" />
 </widget>
 </child>
 <child>
@@ -1078,7 +1078,7 @@ Sfax (SFA)</property>
 <property name="use_stock">True</property>
 <property name="relief">GTK_RELIEF_NORMAL</property>
 <property name="focus_on_click">True</property>
-<signal name="clicked" handler="on_btn_modifier_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT"/>
+<signal name="clicked" handler="on_btn_modifier_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT" />
 </widget>
 </child>
 <child>
@@ -1089,7 +1089,7 @@ Sfax (SFA)</property>
 <property name="use_stock">True</property>
 <property name="relief">GTK_RELIEF_NORMAL</property>
 <property name="focus_on_click">True</property>
-<signal name="clicked" handler="on_btn_supprimer_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT"/>
+<signal name="clicked" handler="on_btn_supprimer_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT" />
 </widget>
 </child>
 <child>
@@ -1100,7 +1100,7 @@ Sfax (SFA)</property>
 <property name="use_stock">True</property>
 <property name="relief">GTK_RELIEF_NORMAL</property>
 <property name="focus_on_click">True</property>
-<signal name="clicked" handler="on_btn_retour_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT"/>
+<signal name="clicked" handler="on_btn_retour_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT" />
 </widget>
 </child>
 </widget>
@@ -1236,7 +1236,7 @@ Sfax (SFA)</property>
 <property name="top_attach">0</property>
 <property name="bottom_attach">1</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -1246,7 +1246,7 @@ Sfax (SFA)</property>
 <property name="editable">True</property>
 <property name="visibility">True</property>
 <property name="max_length">10</property>
-<property name="text" translatable="yes"></property>
+<property name="text" translatable="yes" />
 <property name="has_frame">True</property>
 <property name="invisible_char">*</property>
 <property name="activates_default">False</property>
@@ -1258,7 +1258,7 @@ Sfax (SFA)</property>
 <property name="top_attach">0</property>
 <property name="bottom_attach">1</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -1281,7 +1281,7 @@ Sfax (SFA)</property>
 <property name="top_attach">1</property>
 <property name="bottom_attach">2</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -1291,7 +1291,7 @@ Sfax (SFA)</property>
 <property name="editable">True</property>
 <property name="visibility">True</property>
 <property name="max_length">0</property>
-<property name="text" translatable="yes"></property>
+<property name="text" translatable="yes" />
 <property name="has_frame">True</property>
 <property name="invisible_char">*</property>
 <property name="activates_default">False</property>
@@ -1303,7 +1303,7 @@ Sfax (SFA)</property>
 <property name="top_attach">1</property>
 <property name="bottom_attach">2</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -1326,7 +1326,7 @@ Sfax (SFA)</property>
 <property name="top_attach">2</property>
 <property name="bottom_attach">3</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -1336,7 +1336,7 @@ Sfax (SFA)</property>
 <property name="editable">True</property>
 <property name="visibility">True</property>
 <property name="max_length">0</property>
-<property name="text" translatable="yes"></property>
+<property name="text" translatable="yes" />
 <property name="has_frame">True</property>
 <property name="invisible_char">*</property>
 <property name="activates_default">False</property>
@@ -1348,7 +1348,7 @@ Sfax (SFA)</property>
 <property name="top_attach">2</property>
 <property name="bottom_attach">3</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -1371,7 +1371,7 @@ Sfax (SFA)</property>
 <property name="top_attach">3</property>
 <property name="bottom_attach">4</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -1381,7 +1381,7 @@ Sfax (SFA)</property>
 <property name="editable">True</property>
 <property name="visibility">True</property>
 <property name="max_length">0</property>
-<property name="text" translatable="yes"></property>
+<property name="text" translatable="yes" />
 <property name="has_frame">True</property>
 <property name="invisible_char">*</property>
 <property name="activates_default">False</property>
@@ -1393,7 +1393,7 @@ Sfax (SFA)</property>
 <property name="top_attach">3</property>
 <property name="bottom_attach">4</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -1416,7 +1416,7 @@ Sfax (SFA)</property>
 <property name="top_attach">4</property>
 <property name="bottom_attach">5</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -1426,7 +1426,7 @@ Sfax (SFA)</property>
 <property name="editable">True</property>
 <property name="visibility">True</property>
 <property name="max_length">8</property>
-<property name="text" translatable="yes"></property>
+<property name="text" translatable="yes" />
 <property name="has_frame">True</property>
 <property name="invisible_char">*</property>
 <property name="activates_default">False</property>
@@ -1438,7 +1438,7 @@ Sfax (SFA)</property>
 <property name="top_attach">4</property>
 <property name="bottom_attach">5</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -1461,7 +1461,7 @@ Sfax (SFA)</property>
 <property name="top_attach">5</property>
 <property name="bottom_attach">6</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -1570,7 +1570,7 @@ Sfax (SFA)</property>
 <property name="top_attach">5</property>
 <property name="bottom_attach">6</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 </widget>
@@ -1635,7 +1635,7 @@ Sfax (SFA)</property>
 <property name="top_attach">0</property>
 <property name="bottom_attach">1</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -1645,7 +1645,7 @@ Sfax (SFA)</property>
 <property name="editable">True</property>
 <property name="visibility">True</property>
 <property name="max_length">8</property>
-<property name="text" translatable="yes"></property>
+<property name="text" translatable="yes" />
 <property name="has_frame">True</property>
 <property name="invisible_char">*</property>
 <property name="activates_default">False</property>
@@ -1657,7 +1657,7 @@ Sfax (SFA)</property>
 <property name="top_attach">0</property>
 <property name="bottom_attach">1</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -1680,7 +1680,7 @@ Sfax (SFA)</property>
 <property name="top_attach">1</property>
 <property name="bottom_attach">2</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -1690,7 +1690,7 @@ Sfax (SFA)</property>
 <property name="editable">True</property>
 <property name="visibility">True</property>
 <property name="max_length">0</property>
-<property name="text" translatable="yes"></property>
+<property name="text" translatable="yes" />
 <property name="has_frame">True</property>
 <property name="invisible_char">*</property>
 <property name="activates_default">False</property>
@@ -1702,7 +1702,7 @@ Sfax (SFA)</property>
 <property name="top_attach">1</property>
 <property name="bottom_attach">2</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 </widget>
@@ -1789,7 +1789,7 @@ Sfax (SFA)</property>
 <property name="top_attach">0</property>
 <property name="bottom_attach">1</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -1808,7 +1808,7 @@ Steward</property>
 <property name="top_attach">0</property>
 <property name="bottom_attach">1</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -1831,7 +1831,7 @@ Steward</property>
 <property name="top_attach">1</property>
 <property name="bottom_attach">2</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -1851,7 +1851,7 @@ Personnel de cabine</property>
 <property name="top_attach">1</property>
 <property name="bottom_attach">2</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -1874,7 +1874,7 @@ Personnel de cabine</property>
 <property name="top_attach">2</property>
 <property name="bottom_attach">3</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -1894,7 +1894,7 @@ Sfax (SFA)</property>
 <property name="top_attach">2</property>
 <property name="bottom_attach">3</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -1917,7 +1917,7 @@ Sfax (SFA)</property>
 <property name="top_attach">3</property>
 <property name="bottom_attach">4</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -1938,7 +1938,7 @@ Sfax (SFA)</property>
 <property name="top_attach">3</property>
 <property name="bottom_attach">4</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -1961,7 +1961,7 @@ Sfax (SFA)</property>
 <property name="top_attach">4</property>
 <property name="bottom_attach">5</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -2013,7 +2013,7 @@ Sfax (SFA)</property>
 <property name="top_attach">4</property>
 <property name="bottom_attach">5</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -2034,7 +2034,7 @@ Sfax (SFA)</property>
 <property name="top_attach">5</property>
 <property name="bottom_attach">6</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 </widget>
@@ -2080,7 +2080,7 @@ Sfax (SFA)</property>
 <property name="visible">True</property>
 <property name="can_focus">True</property>
 <property name="display_options">GTK_CALENDAR_SHOW_HEADING|GTK_CALENDAR_SHOW_DAY_NAMES</property>
-<signal name="day_selected" handler="on_pform_calendar_embauche_day_selected" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT"/>
+<signal name="day_selected" handler="on_pform_calendar_embauche_day_selected" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT" />
 </widget>
 <packing>
 <property name="padding">0</property>
@@ -2314,7 +2314,7 @@ Sfax (SFA)</property>
 <property name="left_margin">4</property>
 <property name="right_margin">4</property>
 <property name="indent">0</property>
-<property name="text" translatable="yes"></property>
+<property name="text" translatable="yes" />
 </widget>
 </child>
 </widget>
@@ -2361,7 +2361,7 @@ Sfax (SFA)</property>
 <child>
 <widget class="GtkLabel" id="label_from_message">
 <property name="visible">True</property>
-<property name="label" translatable="yes"></property>
+<property name="label" translatable="yes" />
 <property name="use_underline">False</property>
 <property name="use_markup">True</property>
 <property name="justify">GTK_JUSTIFY_LEFT</property>
@@ -2391,7 +2391,7 @@ Sfax (SFA)</property>
 <property name="use_stock">True</property>
 <property name="relief">GTK_RELIEF_NORMAL</property>
 <property name="focus_on_click">True</property>
-<signal name="clicked" handler="on_btn_form_annuler_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT"/>
+<signal name="clicked" handler="on_btn_form_annuler_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT" />
 </widget>
 </child>
 <child>
@@ -2402,7 +2402,7 @@ Sfax (SFA)</property>
 <property name="use_stock">True</property>
 <property name="relief">GTK_RELIEF_NORMAL</property>
 <property name="focus_on_click">True</property>
-<signal name="clicked" handler="on_btn_form_enregistrer_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT"/>
+<signal name="clicked" handler="on_btn_form_enregistrer_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT" />
 </widget>
 </child>
 </widget>
@@ -2455,7 +2455,7 @@ Sfax (SFA)</property>
 <property name="visible">True</property>
 <property name="label" translatable="yes">_Déconnexion</property>
 <property name="use_underline">True</property>
-<signal name="activate" handler="on_btn_pers_deconnexion_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT"/>
+<signal name="activate" handler="on_btn_pers_deconnexion_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT" />
 </widget>
 </child>
 <child>
@@ -2468,7 +2468,7 @@ Sfax (SFA)</property>
 <property name="visible">True</property>
 <property name="label" translatable="yes">gtk-quit</property>
 <property name="use_stock">True</property>
-<signal name="activate" handler="on_btn_pers_quitter_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT"/>
+<signal name="activate" handler="on_btn_pers_quitter_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT" />
 </widget>
 </child>
 </widget>
@@ -2487,15 +2487,15 @@ Sfax (SFA)</property>
 <property name="visible">True</property>
 <property name="label" translatable="yes">gtk-find</property>
 <property name="use_stock">True</property>
-<signal name="activate" handler="on_btn_pers_rechercher_vol_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT"/>
+<signal name="activate" handler="on_btn_pers_rechercher_vol_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT" />
 </widget>
 </child>
 <child>
 <widget class="GtkMenuItem" id="mi_pers_affectation">
 <property name="visible">True</property>
-<property name="label" translatable="yes">Demande d'_affectation</property>
+<property name="label" translatable="yes">_Choisir un vol</property>
 <property name="use_underline">True</property>
-<signal name="activate" handler="on_btn_pers_affectation_vol_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT"/>
+<signal name="activate" handler="on_btn_pers_affectation_vol_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT" />
 </widget>
 </child>
 </widget>
@@ -2514,7 +2514,7 @@ Sfax (SFA)</property>
 <property name="visible">True</property>
 <property name="label" translatable="yes">gtk-about</property>
 <property name="use_stock">True</property>
-<signal name="activate" handler="on_pers_mi_apropos_activate" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT"/>
+<signal name="activate" handler="on_pers_mi_apropos_activate" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT" />
 </widget>
 </child>
 </widget>
@@ -2609,7 +2609,7 @@ AIRWAYS&lt;/span&gt;</property>
 <child>
 <widget class="GtkLabel" id="label_pers_vide_profil">
 <property name="visible">True</property>
-<property name="label" translatable="yes"></property>
+<property name="label" translatable="yes" />
 <property name="use_underline">False</property>
 <property name="use_markup">False</property>
 <property name="justify">GTK_JUSTIFY_LEFT</property>
@@ -2637,7 +2637,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="can_focus">True</property>
 <property name="relief">GTK_RELIEF_NORMAL</property>
 <property name="focus_on_click">True</property>
-<signal name="clicked" handler="on_btn_pers_confirmer_profil_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT"/>
+<signal name="clicked" handler="on_btn_pers_confirmer_profil_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT" />
 <child>
 <widget class="GtkHBox" id="btn_pers_confirmer_profil_hbox">
 <property name="visible">True</property>
@@ -2689,7 +2689,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="can_focus">True</property>
 <property name="relief">GTK_RELIEF_NORMAL</property>
 <property name="focus_on_click">True</property>
-<signal name="clicked" handler="on_btn_pers_quitter_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT"/>
+<signal name="clicked" handler="on_btn_pers_quitter_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT" />
 <child>
 <widget class="GtkHBox" id="btn_pers_quitter_profil_hbox">
 <property name="visible">True</property>
@@ -2899,7 +2899,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">0</property>
 <property name="bottom_attach">1</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -2909,7 +2909,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="editable">True</property>
 <property name="visibility">True</property>
 <property name="max_length">0</property>
-<property name="text" translatable="yes"></property>
+<property name="text" translatable="yes" />
 <property name="has_frame">True</property>
 <property name="invisible_char">*</property>
 <property name="activates_default">False</property>
@@ -2921,7 +2921,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">0</property>
 <property name="bottom_attach">1</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -2944,7 +2944,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">0</property>
 <property name="bottom_attach">1</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -2954,7 +2954,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="editable">True</property>
 <property name="visibility">True</property>
 <property name="max_length">0</property>
-<property name="text" translatable="yes"></property>
+<property name="text" translatable="yes" />
 <property name="has_frame">True</property>
 <property name="invisible_char">*</property>
 <property name="activates_default">False</property>
@@ -2966,7 +2966,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">0</property>
 <property name="bottom_attach">1</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -2989,7 +2989,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">1</property>
 <property name="bottom_attach">2</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -2999,7 +2999,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="editable">True</property>
 <property name="visibility">True</property>
 <property name="max_length">8</property>
-<property name="text" translatable="yes"></property>
+<property name="text" translatable="yes" />
 <property name="has_frame">True</property>
 <property name="invisible_char">*</property>
 <property name="activates_default">False</property>
@@ -3011,7 +3011,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">1</property>
 <property name="bottom_attach">2</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -3034,7 +3034,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">1</property>
 <property name="bottom_attach">2</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -3044,7 +3044,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="editable">True</property>
 <property name="visibility">True</property>
 <property name="max_length">0</property>
-<property name="text" translatable="yes"></property>
+<property name="text" translatable="yes" />
 <property name="has_frame">True</property>
 <property name="invisible_char">*</property>
 <property name="activates_default">False</property>
@@ -3056,7 +3056,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">1</property>
 <property name="bottom_attach">2</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -3079,7 +3079,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">2</property>
 <property name="bottom_attach">3</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -3188,7 +3188,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">2</property>
 <property name="bottom_attach">3</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -3211,7 +3211,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">2</property>
 <property name="bottom_attach">3</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -3221,7 +3221,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="editable">True</property>
 <property name="visibility">True</property>
 <property name="max_length">8</property>
-<property name="text" translatable="yes"></property>
+<property name="text" translatable="yes" />
 <property name="has_frame">True</property>
 <property name="invisible_char">*</property>
 <property name="activates_default">False</property>
@@ -3233,7 +3233,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">2</property>
 <property name="bottom_attach">3</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -3256,7 +3256,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">3</property>
 <property name="bottom_attach">4</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -3279,7 +3279,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">3</property>
 <property name="bottom_attach">4</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -3302,7 +3302,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">3</property>
 <property name="bottom_attach">4</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -3325,7 +3325,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">3</property>
 <property name="bottom_attach">4</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -3348,7 +3348,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">4</property>
 <property name="bottom_attach">5</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -3371,7 +3371,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">4</property>
 <property name="bottom_attach">5</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -3394,7 +3394,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">4</property>
 <property name="bottom_attach">5</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -3417,7 +3417,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">4</property>
 <property name="bottom_attach">5</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 </widget>
@@ -3487,7 +3487,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">0</property>
 <property name="bottom_attach">1</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -3504,7 +3504,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">0</property>
 <property name="bottom_attach">1</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -3527,7 +3527,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">0</property>
 <property name="bottom_attach">1</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -3546,7 +3546,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">0</property>
 <property name="bottom_attach">1</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -3569,7 +3569,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">1</property>
 <property name="bottom_attach">2</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -3588,7 +3588,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">1</property>
 <property name="bottom_attach">2</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -3601,7 +3601,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="focus_on_click">True</property>
 <property name="active">False</property>
 <property name="inconsistent">False</property>
-<signal name="toggled" handler="on_toggle_pers_edition_toggled" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT"/>
+<signal name="toggled" handler="on_toggle_pers_edition_toggled" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT" />
 </widget>
 <packing>
 <property name="left_attach">3</property>
@@ -3609,7 +3609,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">1</property>
 <property name="bottom_attach">2</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 </widget>
@@ -3693,7 +3693,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="use_underline">True</property>
 <property name="relief">GTK_RELIEF_NORMAL</property>
 <property name="focus_on_click">True</property>
-<signal name="clicked" handler="on_btn_pers_modifier_infos_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT"/>
+<signal name="clicked" handler="on_btn_pers_modifier_infos_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT" />
 </widget>
 </child>
 <child>
@@ -3704,7 +3704,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="use_underline">True</property>
 <property name="relief">GTK_RELIEF_NORMAL</property>
 <property name="focus_on_click">True</property>
-<signal name="clicked" handler="on_btn_pers_deconnexion_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT"/>
+<signal name="clicked" handler="on_btn_pers_deconnexion_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT" />
 </widget>
 </child>
 </widget>
@@ -3809,7 +3809,7 @@ AIRWAYS&lt;/span&gt;</property>
 <child>
 <widget class="GtkLabel" id="label_pers_vide_planning">
 <property name="visible">True</property>
-<property name="label" translatable="yes"></property>
+<property name="label" translatable="yes" />
 <property name="use_underline">False</property>
 <property name="use_markup">False</property>
 <property name="justify">GTK_JUSTIFY_LEFT</property>
@@ -3837,7 +3837,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="can_focus">True</property>
 <property name="relief">GTK_RELIEF_NORMAL</property>
 <property name="focus_on_click">True</property>
-<signal name="clicked" handler="on_btn_pers_confirmer_planning_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT"/>
+<signal name="clicked" handler="on_btn_pers_confirmer_planning_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT" />
 <child>
 <widget class="GtkHBox" id="btn_pers_confirmer_planning_hbox">
 <property name="visible">True</property>
@@ -3889,7 +3889,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="can_focus">True</property>
 <property name="relief">GTK_RELIEF_NORMAL</property>
 <property name="focus_on_click">True</property>
-<signal name="clicked" handler="on_btn_pers_quitter_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT"/>
+<signal name="clicked" handler="on_btn_pers_quitter_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT" />
 <child>
 <widget class="GtkHBox" id="btn_pers_quitter_planning_hbox">
 <property name="visible">True</property>
@@ -4071,7 +4071,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="visible">True</property>
 <property name="can_focus">True</property>
 <property name="display_options">GTK_CALENDAR_SHOW_HEADING|GTK_CALENDAR_SHOW_DAY_NAMES</property>
-<signal name="day_selected" handler="on_calendar_pers_planning_day_selected" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT"/>
+<signal name="day_selected" handler="on_calendar_pers_planning_day_selected" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT" />
 </widget>
 <packing>
 <property name="padding">0</property>
@@ -4182,7 +4182,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="use_underline">True</property>
 <property name="relief">GTK_RELIEF_NORMAL</property>
 <property name="focus_on_click">True</property>
-<signal name="clicked" handler="on_btn_pers_demande_affectation_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT"/>
+<signal name="clicked" handler="on_btn_pers_demande_affectation_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT" />
 </widget>
 </child>
 <child>
@@ -4193,7 +4193,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="use_underline">True</property>
 <property name="relief">GTK_RELIEF_NORMAL</property>
 <property name="focus_on_click">True</property>
-<signal name="clicked" handler="on_btn_pers_demande_modification_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT"/>
+<signal name="clicked" handler="on_btn_pers_demande_modification_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT" />
 </widget>
 </child>
 </widget>
@@ -4238,7 +4238,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">0</property>
 <property name="bottom_attach">1</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -4261,7 +4261,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">0</property>
 <property name="bottom_attach">1</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -4284,7 +4284,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">0</property>
 <property name="bottom_attach">1</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -4307,7 +4307,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">0</property>
 <property name="bottom_attach">1</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -4330,7 +4330,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">1</property>
 <property name="bottom_attach">2</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -4353,7 +4353,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">1</property>
 <property name="bottom_attach">2</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -4376,7 +4376,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">1</property>
 <property name="bottom_attach">2</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -4399,7 +4399,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">1</property>
 <property name="bottom_attach">2</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -4422,7 +4422,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">2</property>
 <property name="bottom_attach">3</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -4445,7 +4445,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">2</property>
 <property name="bottom_attach">3</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -4468,7 +4468,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">2</property>
 <property name="bottom_attach">3</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -4491,7 +4491,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">2</property>
 <property name="bottom_attach">3</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 </widget>
@@ -4612,7 +4612,7 @@ AIRWAYS&lt;/span&gt;</property>
 <child>
 <widget class="GtkLabel" id="label_pers_vide_vol">
 <property name="visible">True</property>
-<property name="label" translatable="yes"></property>
+<property name="label" translatable="yes" />
 <property name="use_underline">False</property>
 <property name="use_markup">False</property>
 <property name="justify">GTK_JUSTIFY_LEFT</property>
@@ -4640,7 +4640,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="can_focus">True</property>
 <property name="relief">GTK_RELIEF_NORMAL</property>
 <property name="focus_on_click">True</property>
-<signal name="clicked" handler="on_btn_pers_confirmer_vol_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT"/>
+<signal name="clicked" handler="on_btn_pers_confirmer_vol_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT" />
 <child>
 <widget class="GtkHBox" id="btn_pers_confirmer_vol_hbox">
 <property name="visible">True</property>
@@ -4692,7 +4692,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="can_focus">True</property>
 <property name="relief">GTK_RELIEF_NORMAL</property>
 <property name="focus_on_click">True</property>
-<signal name="clicked" handler="on_btn_pers_quitter_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT"/>
+<signal name="clicked" handler="on_btn_pers_quitter_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT" />
 <child>
 <widget class="GtkHBox" id="btn_pers_quitter_vol_hbox">
 <property name="visible">True</property>
@@ -4828,7 +4828,7 @@ AIRWAYS&lt;/span&gt;</property>
 <widget class="GtkTable" id="table_pers_recherche">
 <property name="visible">True</property>
 <property name="border_width">4</property>
-<property name="n_rows">3</property>
+<property name="n_rows">2</property>
 <property name="n_columns">4</property>
 <property name="homogeneous">False</property>
 <property name="row_spacing">6</property>
@@ -4836,7 +4836,7 @@ AIRWAYS&lt;/span&gt;</property>
 <child>
 <widget class="GtkLabel" id="label_pers_l_rech">
 <property name="visible">True</property>
-<property name="label" translatable="yes">Recherche :</property>
+<property name="label" translatable="yes">Rechercher selon :</property>
 <property name="use_underline">False</property>
 <property name="use_markup">False</property>
 <property name="justify">GTK_JUSTIFY_LEFT</property>
@@ -4853,119 +4853,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">0</property>
 <property name="bottom_attach">1</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
-</packing>
-</child>
-<child>
-<widget class="GtkEntry" id="entry_pers_numero_vol">
-<property name="visible">True</property>
-<property name="can_focus">True</property>
-<property name="editable">True</property>
-<property name="visibility">True</property>
-<property name="max_length">0</property>
-<property name="text" translatable="yes"></property>
-<property name="has_frame">True</property>
-<property name="invisible_char">*</property>
-<property name="activates_default">False</property>
-<property name="width_chars">-1</property>
-</widget>
-<packing>
-<property name="left_attach">1</property>
-<property name="right_attach">4</property>
-<property name="top_attach">0</property>
-<property name="bottom_attach">1</property>
-<property name="x_options">expand|fill</property>
-<property name="y_options"></property>
-</packing>
-</child>
-<child>
-<widget class="GtkLabel" id="label_pers_l_dep">
-<property name="visible">True</property>
-<property name="label" translatable="yes">Aéroport départ :</property>
-<property name="use_underline">False</property>
-<property name="use_markup">False</property>
-<property name="justify">GTK_JUSTIFY_LEFT</property>
-<property name="wrap">False</property>
-<property name="selectable">False</property>
-<property name="xalign">0</property>
-<property name="yalign">0.5</property>
-<property name="xpad">0</property>
-<property name="ypad">0</property>
-</widget>
-<packing>
-<property name="left_attach">0</property>
-<property name="right_attach">1</property>
-<property name="top_attach">1</property>
-<property name="bottom_attach">2</property>
-<property name="x_options">fill</property>
-<property name="y_options"></property>
-</packing>
-</child>
-<child>
-<widget class="GtkEntry" id="entry_pers_aeroport_depart">
-<property name="visible">True</property>
-<property name="can_focus">True</property>
-<property name="editable">True</property>
-<property name="visibility">True</property>
-<property name="max_length">0</property>
-<property name="text" translatable="yes"></property>
-<property name="has_frame">True</property>
-<property name="invisible_char">*</property>
-<property name="activates_default">False</property>
-<property name="width_chars">-1</property>
-</widget>
-<packing>
-<property name="left_attach">1</property>
-<property name="right_attach">2</property>
-<property name="top_attach">1</property>
-<property name="bottom_attach">2</property>
-<property name="x_options">expand|fill</property>
-<property name="y_options"></property>
-</packing>
-</child>
-<child>
-<widget class="GtkLabel" id="label_pers_l_arr">
-<property name="visible">True</property>
-<property name="label" translatable="yes">Aéroport arrivée :</property>
-<property name="use_underline">False</property>
-<property name="use_markup">False</property>
-<property name="justify">GTK_JUSTIFY_LEFT</property>
-<property name="wrap">False</property>
-<property name="selectable">False</property>
-<property name="xalign">0</property>
-<property name="yalign">0.5</property>
-<property name="xpad">0</property>
-<property name="ypad">0</property>
-</widget>
-<packing>
-<property name="left_attach">2</property>
-<property name="right_attach">3</property>
-<property name="top_attach">1</property>
-<property name="bottom_attach">2</property>
-<property name="x_options">fill</property>
-<property name="y_options"></property>
-</packing>
-</child>
-<child>
-<widget class="GtkEntry" id="entry_pers_aeroport_arrivee">
-<property name="visible">True</property>
-<property name="can_focus">True</property>
-<property name="editable">True</property>
-<property name="visibility">True</property>
-<property name="max_length">0</property>
-<property name="text" translatable="yes"></property>
-<property name="has_frame">True</property>
-<property name="invisible_char">*</property>
-<property name="activates_default">False</property>
-<property name="width_chars">-1</property>
-</widget>
-<packing>
-<property name="left_attach">3</property>
-<property name="right_attach">4</property>
-<property name="top_attach">1</property>
-<property name="bottom_attach">2</property>
-<property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -4985,10 +4873,10 @@ AIRWAYS&lt;/span&gt;</property>
 <packing>
 <property name="left_attach">0</property>
 <property name="right_attach">1</property>
-<property name="top_attach">2</property>
-<property name="bottom_attach">3</property>
+<property name="top_attach">1</property>
+<property name="bottom_attach">2</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -5037,10 +4925,10 @@ AIRWAYS&lt;/span&gt;</property>
 <packing>
 <property name="left_attach">1</property>
 <property name="right_attach">2</property>
-<property name="top_attach">2</property>
-<property name="bottom_attach">3</property>
+<property name="top_attach">1</property>
+<property name="bottom_attach">2</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -5060,10 +4948,10 @@ AIRWAYS&lt;/span&gt;</property>
 <packing>
 <property name="left_attach">2</property>
 <property name="right_attach">3</property>
-<property name="top_attach">2</property>
-<property name="bottom_attach">3</property>
+<property name="top_attach">1</property>
+<property name="bottom_attach">2</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -5080,36 +4968,33 @@ AIRWAYS&lt;/span&gt;</property>
 <packing>
 <property name="left_attach">3</property>
 <property name="right_attach">4</property>
-<property name="top_attach">2</property>
-<property name="bottom_attach">3</property>
+<property name="top_attach">1</property>
+<property name="bottom_attach">2</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
-</widget>
+<child><widget class="GtkComboBox" id="combo_pers_critere"><property name="visible">True</property><property name="items" translatable="yes">Numéro de vol
+Aéroport de départ
+Aéroport d'arrivée
+Date (jj/mm/aaaa)
+Avion</property><property name="add_tearoffs">False</property><property name="focus_on_click">True</property></widget><packing><property name="left_attach">1</property><property name="right_attach">2</property><property name="top_attach">0</property><property name="bottom_attach">1</property><property name="x_options">fill</property><property name="y_options" /></packing></child><child><widget class="GtkLabel" id="label_pers_l_valeur"><property name="visible">True</property><property name="label" translatable="yes">Valeur :</property><property name="use_underline">False</property><property name="use_markup">False</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="left_attach">2</property><property name="right_attach">3</property><property name="top_attach">0</property><property name="bottom_attach">1</property><property name="x_options">fill</property><property name="y_options" /></packing></child><child><widget class="GtkEntry" id="entry_pers_valeur_vol"><property name="visible">True</property><property name="can_focus">True</property><property name="editable">True</property><property name="visibility">True</property><property name="max_length">0</property><property name="text" translatable="yes" /><property name="has_frame">True</property><property name="invisible_char">*</property><property name="activates_default">False</property><signal name="activate" handler="on_btn_pers_rechercher_vol_clicked" last_modification_time="Wed, 30 Dec 2026 09:00:00 GMT" /></widget><packing><property name="left_attach">3</property><property name="right_attach">4</property><property name="top_attach">0</property><property name="bottom_attach">1</property><property name="x_options">expand|fill</property><property name="y_options" /></packing></child></widget>
 <packing>
 <property name="padding">0</property>
 <property name="expand">True</property>
 <property name="fill">True</property>
 </packing>
 </child>
-<child>
-<widget class="GtkButton" id="btn_pers_rechercher_vol">
+<child><widget class="GtkVBox" id="vbox_pers_boutons_rech"><property name="visible">True</property><property name="homogeneous">True</property><property name="spacing">6</property><child><widget class="GtkButton" id="btn_pers_rechercher_vol">
 <property name="visible">True</property>
 <property name="can_focus">True</property>
 <property name="label" translatable="yes">gtk-find</property>
 <property name="use_stock">True</property>
 <property name="relief">GTK_RELIEF_NORMAL</property>
 <property name="focus_on_click">True</property>
-<signal name="clicked" handler="on_btn_pers_rechercher_vol_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT"/>
+<signal name="clicked" handler="on_btn_pers_rechercher_vol_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT" />
 </widget>
-<packing>
-<property name="padding">0</property>
-<property name="expand">False</property>
-<property name="fill">True</property>
-</packing>
-</child>
-</widget>
+<packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child><child><widget class="GtkButton" id="btn_pers_tous_vols"><property name="visible">True</property><property name="can_focus">True</property><property name="label" translatable="yes">Tout afficher</property><property name="use_stock">False</property><property name="relief">GTK_RELIEF_NORMAL</property><property name="focus_on_click">True</property><signal name="clicked" handler="on_btn_pers_tous_vols_clicked" last_modification_time="Wed, 30 Dec 2026 09:00:00 GMT" /></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child></widget>
 <packing>
 <property name="padding">0</property>
 <property name="expand">False</property>
@@ -5119,7 +5004,7 @@ AIRWAYS&lt;/span&gt;</property>
 <child>
 <widget class="GtkLabel" id="label_pers_vol_info">
 <property name="visible">True</property>
-<property name="label" translatable="yes">Liste des vols disponibles pour les 30 prochains jours</property>
+<property name="label" translatable="yes">Vols disponibles pour vous (les vols déjà choisis ou déjà complets pour votre fonction ne sont pas affichés)</property>
 <property name="use_underline">False</property>
 <property name="use_markup">False</property>
 <property name="justify">GTK_JUSTIFY_LEFT</property>
@@ -5173,11 +5058,11 @@ AIRWAYS&lt;/span&gt;</property>
 <widget class="GtkButton" id="btn_pers_affectation_vol">
 <property name="visible">True</property>
 <property name="can_focus">True</property>
-<property name="label" translatable="yes">Demande d'affectation vol</property>
+<property name="label" translatable="yes">Choisir ce vol</property>
 <property name="use_underline">True</property>
 <property name="relief">GTK_RELIEF_NORMAL</property>
 <property name="focus_on_click">True</property>
-<signal name="clicked" handler="on_btn_pers_affectation_vol_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT"/>
+<signal name="clicked" handler="on_btn_pers_affectation_vol_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT" />
 </widget>
 </child>
 </widget>
@@ -5187,7 +5072,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="fill">True</property>
 </packing>
 </child>
-<child>
+<child><widget class="GtkLabel" id="label_pers_vol_choisi"><property name="visible">True</property><property name="label" translatable="yes">Vol choisi : aucun</property><property name="use_underline">False</property><property name="use_markup">True</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child><child><widget class="GtkLabel" id="label_pers_message_vol"><property name="visible">True</property><property name="label" translatable="yes" /><property name="use_underline">False</property><property name="use_markup">True</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child><child>
 <widget class="GtkHBox" id="hbox_pers_nb_planifies">
 <property name="visible">True</property>
 <property name="homogeneous">False</property>
@@ -5240,7 +5125,7 @@ AIRWAYS&lt;/span&gt;</property>
 <child>
 <widget class="GtkLabel" id="label_pers_aide">
 <property name="visible">True</property>
-<property name="label" translatable="yes">  (sélectionnez un vol puis cliquez sur Demande d'affectation)</property>
+<property name="label" translatable="yes">  (sélectionnez un vol, cliquez sur « Choisir ce vol » puis sur « Confirmer »)</property>
 <property name="use_underline">False</property>
 <property name="use_markup">False</property>
 <property name="justify">GTK_JUSTIFY_LEFT</property>
@@ -5614,7 +5499,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="editable">True</property>
 <property name="visibility">True</property>
 <property name="max_length">0</property>
-<property name="text" translatable="yes"></property>
+<property name="text" translatable="yes" />
 <property name="has_frame">True</property>
 <property name="invisible_char">*</property>
 <property name="activates_default">False</property>
@@ -5634,7 +5519,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="use_underline">True</property>
 <property name="relief">GTK_RELIEF_NORMAL</property>
 <property name="focus_on_click">True</property>
-<signal name="clicked" handler="on_pmod_btn_charger_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT"/>
+<signal name="clicked" handler="on_pmod_btn_charger_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT" />
 </widget>
 <packing>
 <property name="padding">0</property>
@@ -5704,7 +5589,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">0</property>
 <property name="bottom_attach">1</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -5714,7 +5599,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="editable">True</property>
 <property name="visibility">True</property>
 <property name="max_length">0</property>
-<property name="text" translatable="yes"></property>
+<property name="text" translatable="yes" />
 <property name="has_frame">True</property>
 <property name="invisible_char">*</property>
 <property name="activates_default">False</property>
@@ -5726,7 +5611,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">0</property>
 <property name="bottom_attach">1</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -5749,7 +5634,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">0</property>
 <property name="bottom_attach">1</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -5759,7 +5644,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="editable">True</property>
 <property name="visibility">True</property>
 <property name="max_length">8</property>
-<property name="text" translatable="yes"></property>
+<property name="text" translatable="yes" />
 <property name="has_frame">True</property>
 <property name="invisible_char">*</property>
 <property name="activates_default">False</property>
@@ -5771,7 +5656,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">0</property>
 <property name="bottom_attach">1</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -5794,7 +5679,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">1</property>
 <property name="bottom_attach">2</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -5804,7 +5689,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="editable">True</property>
 <property name="visibility">True</property>
 <property name="max_length">0</property>
-<property name="text" translatable="yes"></property>
+<property name="text" translatable="yes" />
 <property name="has_frame">True</property>
 <property name="invisible_char">*</property>
 <property name="activates_default">False</property>
@@ -5816,7 +5701,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">1</property>
 <property name="bottom_attach">2</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -5839,7 +5724,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">1</property>
 <property name="bottom_attach">2</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -5849,7 +5734,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="editable">True</property>
 <property name="visibility">True</property>
 <property name="max_length">0</property>
-<property name="text" translatable="yes"></property>
+<property name="text" translatable="yes" />
 <property name="has_frame">True</property>
 <property name="invisible_char">*</property>
 <property name="activates_default">False</property>
@@ -5861,7 +5746,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">1</property>
 <property name="bottom_attach">2</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -5884,7 +5769,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">2</property>
 <property name="bottom_attach">3</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -5993,7 +5878,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">2</property>
 <property name="bottom_attach">3</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -6016,7 +5901,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">2</property>
 <property name="bottom_attach">3</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -6125,7 +6010,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">2</property>
 <property name="bottom_attach">3</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -6148,7 +6033,7 @@ AIRWAYS&lt;/span&gt;</property>
 <property name="top_attach">3</property>
 <property name="bottom_attach">4</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -6167,7 +6052,7 @@ Steward</property>
 <property name="top_attach">3</property>
 <property name="bottom_attach">4</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -6190,7 +6075,7 @@ Steward</property>
 <property name="top_attach">3</property>
 <property name="bottom_attach">4</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -6210,7 +6095,7 @@ Personnel de cabine</property>
 <property name="top_attach">3</property>
 <property name="bottom_attach">4</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -6233,7 +6118,7 @@ Personnel de cabine</property>
 <property name="top_attach">4</property>
 <property name="bottom_attach">5</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -6253,7 +6138,7 @@ Sfax (SFA)</property>
 <property name="top_attach">4</property>
 <property name="bottom_attach">5</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -6276,7 +6161,7 @@ Sfax (SFA)</property>
 <property name="top_attach">4</property>
 <property name="bottom_attach">5</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -6297,7 +6182,7 @@ Sfax (SFA)</property>
 <property name="top_attach">4</property>
 <property name="bottom_attach">5</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -6320,7 +6205,7 @@ Sfax (SFA)</property>
 <property name="top_attach">5</property>
 <property name="bottom_attach">6</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -6330,7 +6215,7 @@ Sfax (SFA)</property>
 <property name="editable">True</property>
 <property name="visibility">True</property>
 <property name="max_length">8</property>
-<property name="text" translatable="yes"></property>
+<property name="text" translatable="yes" />
 <property name="has_frame">True</property>
 <property name="invisible_char">*</property>
 <property name="activates_default">False</property>
@@ -6342,7 +6227,7 @@ Sfax (SFA)</property>
 <property name="top_attach">5</property>
 <property name="bottom_attach">6</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -6365,7 +6250,7 @@ Sfax (SFA)</property>
 <property name="top_attach">5</property>
 <property name="bottom_attach">6</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -6375,7 +6260,7 @@ Sfax (SFA)</property>
 <property name="editable">True</property>
 <property name="visibility">True</property>
 <property name="max_length">0</property>
-<property name="text" translatable="yes"></property>
+<property name="text" translatable="yes" />
 <property name="has_frame">True</property>
 <property name="invisible_char">*</property>
 <property name="activates_default">False</property>
@@ -6387,7 +6272,7 @@ Sfax (SFA)</property>
 <property name="top_attach">5</property>
 <property name="bottom_attach">6</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -6408,7 +6293,7 @@ Sfax (SFA)</property>
 <property name="top_attach">6</property>
 <property name="bottom_attach">7</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 </widget>
@@ -6441,7 +6326,7 @@ Sfax (SFA)</property>
 <child>
 <widget class="GtkLabel" id="pmod_label_message">
 <property name="visible">True</property>
-<property name="label" translatable="yes"></property>
+<property name="label" translatable="yes" />
 <property name="use_underline">False</property>
 <property name="use_markup">True</property>
 <property name="justify">GTK_JUSTIFY_LEFT</property>
@@ -6471,7 +6356,7 @@ Sfax (SFA)</property>
 <property name="use_stock">True</property>
 <property name="relief">GTK_RELIEF_NORMAL</property>
 <property name="focus_on_click">True</property>
-<signal name="clicked" handler="on_pmod_btn_annuler_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT"/>
+<signal name="clicked" handler="on_pmod_btn_annuler_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT" />
 </widget>
 </child>
 <child>
@@ -6482,7 +6367,7 @@ Sfax (SFA)</property>
 <property name="use_underline">True</property>
 <property name="relief">GTK_RELIEF_NORMAL</property>
 <property name="focus_on_click">True</property>
-<signal name="clicked" handler="on_pmod_btn_valider_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT"/>
+<signal name="clicked" handler="on_pmod_btn_valider_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT" />
 </widget>
 </child>
 </widget>
@@ -6616,7 +6501,7 @@ Sfax (SFA)</property>
 <property name="editable">True</property>
 <property name="visibility">True</property>
 <property name="max_length">0</property>
-<property name="text" translatable="yes"></property>
+<property name="text" translatable="yes" />
 <property name="has_frame">True</property>
 <property name="invisible_char">*</property>
 <property name="activates_default">False</property>
@@ -6636,7 +6521,7 @@ Sfax (SFA)</property>
 <property name="use_stock">True</property>
 <property name="relief">GTK_RELIEF_NORMAL</property>
 <property name="focus_on_click">True</property>
-<signal name="clicked" handler="on_psup_btn_chercher_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT"/>
+<signal name="clicked" handler="on_psup_btn_chercher_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT" />
 </widget>
 <packing>
 <property name="padding">0</property>
@@ -6706,7 +6591,7 @@ Sfax (SFA)</property>
 <property name="top_attach">0</property>
 <property name="bottom_attach">1</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -6729,7 +6614,7 @@ Sfax (SFA)</property>
 <property name="top_attach">0</property>
 <property name="bottom_attach">1</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -6752,7 +6637,7 @@ Sfax (SFA)</property>
 <property name="top_attach">1</property>
 <property name="bottom_attach">2</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -6775,7 +6660,7 @@ Sfax (SFA)</property>
 <property name="top_attach">1</property>
 <property name="bottom_attach">2</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -6798,7 +6683,7 @@ Sfax (SFA)</property>
 <property name="top_attach">2</property>
 <property name="bottom_attach">3</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -6821,7 +6706,7 @@ Sfax (SFA)</property>
 <property name="top_attach">2</property>
 <property name="bottom_attach">3</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -6844,7 +6729,7 @@ Sfax (SFA)</property>
 <property name="top_attach">3</property>
 <property name="bottom_attach">4</property>
 <property name="x_options">fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 <child>
@@ -6867,7 +6752,7 @@ Sfax (SFA)</property>
 <property name="top_attach">3</property>
 <property name="bottom_attach">4</property>
 <property name="x_options">expand|fill</property>
-<property name="y_options"></property>
+<property name="y_options" />
 </packing>
 </child>
 </widget>
@@ -6918,7 +6803,7 @@ Sfax (SFA)</property>
 <child>
 <widget class="GtkLabel" id="psup_label_message">
 <property name="visible">True</property>
-<property name="label" translatable="yes"></property>
+<property name="label" translatable="yes" />
 <property name="use_underline">False</property>
 <property name="use_markup">True</property>
 <property name="justify">GTK_JUSTIFY_LEFT</property>
@@ -6948,7 +6833,7 @@ Sfax (SFA)</property>
 <property name="use_stock">True</property>
 <property name="relief">GTK_RELIEF_NORMAL</property>
 <property name="focus_on_click">True</property>
-<signal name="clicked" handler="on_psup_btn_annuler_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT"/>
+<signal name="clicked" handler="on_psup_btn_annuler_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT" />
 </widget>
 </child>
 <child>
@@ -6959,7 +6844,7 @@ Sfax (SFA)</property>
 <property name="use_stock">True</property>
 <property name="relief">GTK_RELIEF_NORMAL</property>
 <property name="focus_on_click">True</property>
-<signal name="clicked" handler="on_psup_btn_supprimer_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT"/>
+<signal name="clicked" handler="on_psup_btn_supprimer_clicked" last_modification_time="Tue, 10 Nov 2026 14:00:00 GMT" />
 </widget>
 </child>
 </widget>
