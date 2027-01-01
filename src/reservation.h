@@ -2,6 +2,7 @@
 #ifndef RESERVATION_H_INCLUDED
 #define RESERVATION_H_INCLUDED
 #include <stdio.h>
+#include "vol.h"
 
 
 #define FICHIER_RESERVATIONS "reservations.txt"
@@ -18,19 +19,6 @@
 #define MAX_BAGAGES       3
 #define PRIX_PAR_MINUTE   2.0
 
-
-typedef struct
-{
-    int jour;
-    int mois;
-    int annee;
-} Date;
-
-typedef struct
-{
-    int heure;
-    int minute;
-} Heure;
 
 typedef struct
 {
@@ -59,7 +47,7 @@ typedef struct
     Heure heure_depart;
     Heure heure_arrivee;
     float prix;
-} Vol;
+} VolReservation;
 /*CRUD*/
 int  ajouter_reservation  (char *fichier, Reservation r);
 int  modifier_reservation (char *fichier, char *id, Reservation nouv);
@@ -85,8 +73,8 @@ void generer_id           (char *fichier, char *id);
 float calculer_prix(float prix_base, char *classe, int repas, int pmr, int nb_bagages);
 
 /*Lien avec le module "vols"*/
-int  lire_vol_reservation (FILE *f, Vol *v);
-int  chercher_vol         (char *fichier_vols, char *id_vol, Vol *v);
+int  lire_vol_reservation (FILE *f, VolReservation *v);
+int  chercher_vol_reservation (char *fichier_vols, char *id_vol, VolReservation *v);
 int  charger_infos_vol    (char *fichier_vols, Reservation *r);
 
 /*Espace passager*/

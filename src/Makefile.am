@@ -12,7 +12,7 @@ carthage_SOURCES = \
 	support.c support.h \
 	interface.c interface.h \
 	callbacks.c callbacks.h \
-	outils.c outils.h personnel.c personnel.h utilisateur.c utilisateur.h avion.c avion.h reservation.c reservation.h
+	outils.c outils.h personnel.c personnel.h utilisateur.c utilisateur.h avion.c avion.h reservation.c reservation.h vol.c vol.h vol_interface.c vol_interface.h passager.c passager.h passager_ui.c passager_ui.h
 
 carthage_LDADD = @PACKAGE_LIBS@ $(INTLLIBS)
 

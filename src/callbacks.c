@@ -17,6 +17,10 @@
 #include "personnel.h"
 #include "avion.h"
 #include "reservation.h"
+#include "vol.h"
+#include "vol_interface.h"
+#include "passager.h"
+#include "passager_ui.h"
 
 typedef struct {
     char numero[10], depart[30], destination[30], avion[15], statut[15];
@@ -25,9 +29,19 @@ typedef struct {
 
 static int lire_vol_personnel(FILE *f, VolPersonnel *v)
 {
-    return fscanf(f, "%9s %29s %29s %d/%d/%d %d:%d %d:%d %d %d %14s %14s",
-                  v->numero, v->depart, v->destination, &v->jour, &v->mois, &v->annee,
-                  &v->hd, &v->md, &v->ha, &v->ma, &v->duree, &v->passagers, v->avion, v->statut) == 14;
+    Vol x;
+    if (lire_vol(f, &x) == 0) return 0;
+    strcpy(v->numero, x.numero);
+    strcpy(v->depart, x.depart);
+    strcpy(v->destination, x.destination);
+    strcpy(v->avion, x.avion);
+    strcpy(v->statut, x.statut);
+    v->jour = x.date.jour; v->mois = x.date.mois; v->annee = x.date.annee;
+    v->hd = x.heure_dep.heure; v->md = x.heure_dep.minute;
+    v->ha = x.heure_arr.heure; v->ma = x.heure_arr.minute;
+    v->duree = x.duree;
+    v->passagers = x.passagers;
+    return 1;
 }
 
 static char vol_choisi_pers[20] = "";
@@ -113,6 +127,18 @@ void actualiser_tableau_de_bord(GtkWidget *w)
     ecrire_stat(w, "window_admin_stat_avions", compter_lignes(FICHIER_AVIONS));
 }
 
+static void passagers_afficher_admin(GtkWidget *w)
+{
+    GtkWidget *tv = lookup_widget(w, "WWtreeviewPassagers");
+    GtkTreeModel *m;
+    char t[40];
+    if (tv == NULL) return;
+    afficher_passagers(tv, FICHIER_PASSAGERS);
+    m = gtk_tree_view_get_model(GTK_TREE_VIEW(tv));
+    sprintf(t, "%d passager(s)", m ? gtk_tree_model_iter_n_children(m, NULL) : 0);
+    ecrire_label(w, "WWlabelNbPassagers", t);
+}
+
 void remplir_espace_admin(GtkWidget *fenetre)
 {
     char texte[80];
@@ -126,6 +152,8 @@ void remplir_espace_admin(GtkWidget *fenetre)
     }
     avions_afficher_admin(fenetre);
     initialiser_admin(fenetre);
+    vol_remplir_admin(fenetre);
+    passagers_afficher_admin(fenetre);
 }
 
 void remplir_espace_passager(GtkWidget *fenetre)
@@ -134,6 +162,8 @@ void remplir_espace_passager(GtkWidget *fenetre)
     sprintf(texte, "Passager connecté : %s", utilisateur_connecte);
     ecrire_label(fenetre, "window_espace_passager_connecte", texte);
     initialiser_passager(fenetre, utilisateur_connecte);
+    vol_remplir_passager(fenetre);
+    passager_ui_espace(fenetre, utilisateur_connecte);
 }
 
 void remplir_espace_personnel(GtkWidget *fenetre)
@@ -935,7 +965,7 @@ void initialiser_passager(GtkWidget *fenetre, char *id_passager)
 {
     GtkWidget *combo = lookup_widget(fenetre, "combobox_vols");
     FILE *f;
-    Vol v;
+    VolReservation v;
     char ligne[100];
 
     if (combo == NULL) return;
@@ -965,157 +995,162 @@ on_window_admin_deconnexion_clicked (GtkWidget *objet_graphique, gpointer user_d
 void
 on_buttonVFermer_clicked (GtkWidget *objet_graphique, gpointer user_data)
 {
-
+    aller_onglet(objet_graphique, 0);
 }
 
 void
 on_entryVRecherche_activate (GtkWidget *objet_graphique, gpointer user_data)
 {
-
+    vol_rechercher(objet_graphique);
 }
 
 void
 on_buttonVRechercher_clicked (GtkWidget *objet_graphique, gpointer user_data)
 {
-
+    vol_rechercher(objet_graphique);
 }
 
 void
 on_buttonVToutAfficher_clicked (GtkWidget *objet_graphique, gpointer user_data)
 {
-
+    vol_tout_afficher(objet_graphique);
 }
 
 void
 on_checkVFiltreDepart_toggled (GtkWidget *objet_graphique, gpointer user_data)
 {
-
+    vol_activer_ville(objet_graphique, "comboVFiltreDepart");
 }
 
 void
 on_checkVFiltreDestination_toggled (GtkWidget *objet_graphique, gpointer user_data)
 {
-
+    vol_activer_ville(objet_graphique, "comboVFiltreDestination");
 }
 
 void
 on_checkVFiltreDate_toggled (GtkWidget *objet_graphique, gpointer user_data)
 {
-
+    vol_activer_date(objet_graphique, "VFiltre");
 }
 
 void
 on_buttonVFiltrer_clicked (GtkWidget *objet_graphique, gpointer user_data)
 {
-
+    vol_filtrer(objet_graphique);
 }
 
 void
 on_treeviewVVols_cursor_changed (GtkWidget *objet_graphique, gpointer user_data)
 {
-
+    vol_selectionner(objet_graphique);
 }
 
 void
 on_spinVPassagers_value_changed (GtkWidget *objet_graphique, gpointer user_data)
 {
-
+    vol_maj_coherence(objet_graphique);
+    vol_maj_affectation(objet_graphique);
 }
 
 void
 on_comboVVilles_changed (GtkWidget *objet_graphique, gpointer user_data)
 {
-
+    vol_maj_coherence(objet_graphique);
 }
 
 void
 on_spinHoraireV_value_changed (GtkWidget *objet_graphique, gpointer user_data)
 {
-
+    vol_maj_coherence(objet_graphique);
 }
 
 void
 on_spinDateV_value_changed (GtkWidget *objet_graphique, gpointer user_data)
 {
-
+    vol_date_depart_changee(objet_graphique);
 }
 
 void
 on_buttonVAjouter_clicked (GtkWidget *objet_graphique, gpointer user_data)
 {
-
+    vol_ajouter(objet_graphique);
+    actualiser_tableau_de_bord(objet_graphique);
 }
 
 void
 on_buttonVModifier_clicked (GtkWidget *objet_graphique, gpointer user_data)
 {
-
+    vol_modifier(objet_graphique);
 }
 
 void
 on_buttonVSupprimer_clicked (GtkWidget *objet_graphique, gpointer user_data)
 {
-
+    vol_supprimer(objet_graphique);
+    actualiser_tableau_de_bord(objet_graphique);
 }
 
 void
 on_buttonVAnnulerVol_clicked (GtkWidget *objet_graphique, gpointer user_data)
 {
-
+    vol_ouvrir_annulation(objet_graphique);
 }
 
 void
 on_comboVAvion_changed (GtkWidget *objet_graphique, gpointer user_data)
 {
-
+    vol_maj_affectation(objet_graphique);
 }
 
 void
 on_buttonVAffecter_clicked (GtkWidget *objet_graphique, gpointer user_data)
 {
-
+    vol_affecter_avion(objet_graphique);
 }
 
 void
 on_WWboutonRechercher_clicked (GtkWidget *objet_graphique, gpointer user_data)
 {
-
+    passager_ui_rechercher(objet_graphique);
 }
 
 void
 on_WWboutonTrier_clicked (GtkWidget *objet_graphique, gpointer user_data)
 {
-
+    passager_ui_trier(objet_graphique);
 }
 
 void
 on_WWtreeviewPassagers_row_activated (GtkWidget *objet_graphique, GtkTreePath *path, GtkTreeViewColumn *column, gpointer user_data)
 {
-
+    passager_ui_ligne(GTK_TREE_VIEW(objet_graphique), path);
 }
 
 void
 on_WWboutonAjouter_clicked (GtkWidget *objet_graphique, gpointer user_data)
 {
-
+    passager_ui_ajouter(objet_graphique);
+    actualiser_tableau_de_bord(objet_graphique);
 }
 
 void
 on_WWboutonModifier_clicked (GtkWidget *objet_graphique, gpointer user_data)
 {
-
+    passager_ui_modifier(objet_graphique);
 }
 
 void
 on_WWboutonSupprimer_clicked (GtkWidget *objet_graphique, gpointer user_data)
 {
-
+    passager_ui_supprimer(objet_graphique);
+    actualiser_tableau_de_bord(objet_graphique);
 }
 
 void
 on_WWboutonQuitter_clicked (GtkWidget *objet_graphique, gpointer user_data)
 {
-
+    aller_onglet(objet_graphique, 0);
 }
 
 void
@@ -1142,11 +1177,11 @@ on_button_chercher_id_clicked (GtkWidget *objet_graphique, gpointer user_data)
 void
 on_button_charger_vol_clicked (GtkWidget *objet_graphique, gpointer user_data)
 {
-    Vol v;
+    VolReservation v;
     char id_vol[20];
     GtkWidget *calendar = lookup_widget(objet_graphique, "calendar_date_vol");
     strcpy(id_vol, gtk_entry_get_text(GTK_ENTRY(lookup_widget(objet_graphique, "entry_vol"))));
-    if (chercher_vol(FICHIER_VOLS, id_vol, &v) == 1)
+    if (chercher_vol_reservation(FICHIER_VOLS, id_vol, &v) == 1)
     {
         gtk_calendar_select_month(GTK_CALENDAR(calendar), v.date.mois - 1, v.date.annee);
         gtk_calendar_select_day(GTK_CALENDAR(calendar), v.date.jour);
@@ -1410,31 +1445,31 @@ on_window_espace_passager_deconnexion_clicked (GtkWidget *objet_graphique, gpoin
 void
 on_checkVPassDepart_toggled (GtkWidget *objet_graphique, gpointer user_data)
 {
-
+    vol_activer_ville(objet_graphique, "comboVPassDepart");
 }
 
 void
 on_checkVPassDestination_toggled (GtkWidget *objet_graphique, gpointer user_data)
 {
-
+    vol_activer_ville(objet_graphique, "comboVPassDestination");
 }
 
 void
 on_checkVPassDate_toggled (GtkWidget *objet_graphique, gpointer user_data)
 {
-
+    vol_activer_date(objet_graphique, "VPass");
 }
 
 void
 on_buttonVPassRechercher_clicked (GtkWidget *objet_graphique, gpointer user_data)
 {
-
+    vol_rechercher_passager(objet_graphique);
 }
 
 void
 on_treeviewVPassVols_cursor_changed (GtkWidget *objet_graphique, gpointer user_data)
 {
-
+    vol_detail_passager(objet_graphique);
 }
 
 void
@@ -1446,9 +1481,9 @@ on_button_deconnexion_passager_clicked (GtkWidget *objet_graphique, gpointer use
 void
 on_combobox_vols_changed (GtkWidget *objet_graphique, gpointer user_data)
 {
-    Vol v;
+    VolReservation v;
     char id_vol[20], texte[200];
-    if (vol_choisi(objet_graphique, id_vol) && chercher_vol(FICHIER_VOLS, id_vol, &v) == 1)
+    if (vol_choisi(objet_graphique, id_vol) && chercher_vol_reservation(FICHIER_VOLS, id_vol, &v) == 1)
     {
         sprintf(texte, "%s -> %s, le %02d/%02d/%d\nDepart %02d:%02d, arrivee %02d:%02d\nPrix de base : %.2f DT",
                 v.ville_depart, v.destination, v.date.jour, v.date.mois, v.date.annee,
@@ -1462,10 +1497,10 @@ void
 on_button_p_calculer_clicked (GtkWidget *objet_graphique, gpointer user_data)
 {
     Reservation r;
-    Vol v;
+    VolReservation v;
     char texte[50];
     lire_choix_passager(objet_graphique, &r);
-    if (chercher_vol(FICHIER_VOLS, r.id_vol, &v) == 1)
+    if (chercher_vol_reservation(FICHIER_VOLS, r.id_vol, &v) == 1)
     {
         r.prix_total = calculer_prix(v.prix, r.classe, r.repas, r.pmr, r.nb_bagages);
         sprintf(texte, "%.2f DT", r.prix_total);
@@ -1547,13 +1582,13 @@ on_button_p_annuler_clicked (GtkWidget *objet_graphique, gpointer user_data)
 void
 on_WWboutonMettreAJour_clicked (GtkWidget *objet_graphique, gpointer user_data)
 {
-
+    passager_ui_maj_espace(objet_graphique);
 }
 
 void
 on_WWboutonRetour_clicked (GtkWidget *objet_graphique, gpointer user_data)
 {
-
+    gtk_notebook_set_current_page(GTK_NOTEBOOK(lookup_widget(objet_graphique, "window_espace_passager_notebook")), 0);
 }
 
 void
@@ -2023,13 +2058,13 @@ on_windowAnnulationVol_delete_event (GtkWidget *objet_graphique, GdkEvent *event
 void
 on_buttonVConfirmerAnnulation_clicked (GtkWidget *objet_graphique, gpointer user_data)
 {
-
+    vol_confirmer_annulation(objet_graphique);
 }
 
 void
 on_buttonVRetourAnnulation_clicked (GtkWidget *objet_graphique, gpointer user_data)
 {
-
+    gtk_widget_destroy(gtk_widget_get_toplevel(objet_graphique));
 }
 
 void
@@ -2400,4 +2435,16 @@ on_av_places_changed (GtkWidget *objet_graphique, gpointer user_data)
     if (dispo < 0) sprintf(t, "<span foreground=\"#C62828\"><b>%d</b></span>", dispo);
     else sprintf(t, "<b>%d</b>", dispo);
     ecrire_markup(objet_graphique, "av_lab_dispo", t);
+}
+
+void
+on_spinDateVArr_value_changed (GtkWidget *objet_graphique, gpointer user_data)
+{
+    vol_maj_coherence(objet_graphique);
+}
+
+void
+on_buttonVPassToutAfficher_clicked (GtkWidget *objet_graphique, gpointer user_data)
+{
+    vol_tout_afficher_passager(objet_graphique);
 }

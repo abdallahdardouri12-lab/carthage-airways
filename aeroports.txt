@@ -1,0 +1,10 @@
+TUN Tunis 1
+MIR Monastir 1
+DJE Djerba 1
+SFA Sfax 1
+NBE Enfidha 1
+TOE Tozeur 1
+CDG Paris 1
+LYS Lyon 1
+FCO Rome 1
+IST Istanbul 1

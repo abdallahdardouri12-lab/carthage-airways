@@ -1,0 +1,2 @@
+12345678 Ben_Ali Sami 12 5 1995 Masculin Tunis sami.benali@mail.tn 22123456 0 1 520
+87654321 Trabelsi Ines 3 9 2000 Feminin Sousse ines.trabelsi@mail.tn 98765432 1 0 150

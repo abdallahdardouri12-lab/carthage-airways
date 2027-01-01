@@ -160,12 +160,19 @@ create_window_admin (void)
   GtkWidget *spinMinuteVArr;
   GtkWidget *labelMinVArr;
   GtkWidget *capDate;
+  GtkWidget *capDateArr;
   GtkObject *spinJourV_adj;
   GtkWidget *spinJourV;
+  GtkObject *spinJourVArr_adj;
+  GtkWidget *spinJourVArr;
   GtkObject *spinMoisV_adj;
   GtkWidget *spinMoisV;
+  GtkObject *spinMoisVArr_adj;
+  GtkWidget *spinMoisVArr;
   GtkObject *spinAnneeV_adj;
   GtkWidget *spinAnneeV;
+  GtkObject *spinAnneeVArr_adj;
+  GtkWidget *spinAnneeVArr;
   GtkWidget *capDuree;
   GtkWidget *labelVDuree;
   GtkWidget *buttonVAjouter;
@@ -1081,7 +1088,7 @@ create_window_admin (void)
   fixedVolsAdmin = gtk_fixed_new ();
   gtk_widget_show (fixedVolsAdmin);
   gtk_container_add (GTK_CONTAINER (window_admin_vp2), fixedVolsAdmin);
-  gtk_widget_set_size_request (fixedVolsAdmin, 1000, 700);
+  gtk_widget_set_size_request (fixedVolsAdmin, 1000, 750);
 
   imageBannerAdmin = gtk_image_new_from_stock ("gtk-go-forward", GTK_ICON_SIZE_DIALOG);
   gtk_widget_show (imageBannerAdmin);
@@ -1313,7 +1320,7 @@ create_window_admin (void)
   frameVFiche = gtk_frame_new (NULL);
   gtk_widget_show (frameVFiche);
   gtk_fixed_put (GTK_FIXED (fixedVolsAdmin), frameVFiche, 20, 376);
-  gtk_widget_set_size_request (frameVFiche, 470, 304);
+  gtk_widget_set_size_request (frameVFiche, 470, 352);
   gtk_frame_set_label_align (GTK_FRAME (frameVFiche), 0.02, 0.5);
 
   fixedVFiche = gtk_fixed_new ();
@@ -1393,7 +1400,7 @@ create_window_admin (void)
 
   capHeureDepart = gtk_label_new (_("<span size=\"small\" weight=\"bold\" foreground=\"#526273\">HEURE DE D\303\211PART *</span>"));
   gtk_widget_show (capHeureDepart);
-  gtk_fixed_put (GTK_FIXED (fixedVFiche), capHeureDepart, 15, 120);
+  gtk_fixed_put (GTK_FIXED (fixedVFiche), capHeureDepart, 15, 176);
   gtk_widget_set_size_request (capHeureDepart, 210, 18);
   gtk_label_set_use_markup (GTK_LABEL (capHeureDepart), TRUE);
   gtk_misc_set_alignment (GTK_MISC (capHeureDepart), 0, 0.5);
@@ -1401,32 +1408,32 @@ create_window_admin (void)
   spinHeureVDep_adj = gtk_adjustment_new (0, 0, 23, 1, 10, 0);
   spinHeureVDep = gtk_spin_button_new (GTK_ADJUSTMENT (spinHeureVDep_adj), 1, 0);
   gtk_widget_show (spinHeureVDep);
-  gtk_fixed_put (GTK_FIXED (fixedVFiche), spinHeureVDep, 15, 140);
+  gtk_fixed_put (GTK_FIXED (fixedVFiche), spinHeureVDep, 15, 196);
   gtk_widget_set_size_request (spinHeureVDep, 64, 30);
   gtk_spin_button_set_numeric (GTK_SPIN_BUTTON (spinHeureVDep), TRUE);
 
   labelHVDep = gtk_label_new (_("h"));
   gtk_widget_show (labelHVDep);
-  gtk_fixed_put (GTK_FIXED (fixedVFiche), labelHVDep, 83, 140);
+  gtk_fixed_put (GTK_FIXED (fixedVFiche), labelHVDep, 83, 196);
   gtk_widget_set_size_request (labelHVDep, 14, 30);
   gtk_misc_set_alignment (GTK_MISC (labelHVDep), 0, 0.5);
 
   spinMinuteVDep_adj = gtk_adjustment_new (0, 0, 59, 1, 10, 0);
   spinMinuteVDep = gtk_spin_button_new (GTK_ADJUSTMENT (spinMinuteVDep_adj), 1, 0);
   gtk_widget_show (spinMinuteVDep);
-  gtk_fixed_put (GTK_FIXED (fixedVFiche), spinMinuteVDep, 99, 140);
+  gtk_fixed_put (GTK_FIXED (fixedVFiche), spinMinuteVDep, 99, 196);
   gtk_widget_set_size_request (spinMinuteVDep, 64, 30);
   gtk_spin_button_set_numeric (GTK_SPIN_BUTTON (spinMinuteVDep), TRUE);
 
   labelMinVDep = gtk_label_new (_("min"));
   gtk_widget_show (labelMinVDep);
-  gtk_fixed_put (GTK_FIXED (fixedVFiche), labelMinVDep, 167, 140);
+  gtk_fixed_put (GTK_FIXED (fixedVFiche), labelMinVDep, 167, 196);
   gtk_widget_set_size_request (labelMinVDep, 30, 30);
   gtk_misc_set_alignment (GTK_MISC (labelMinVDep), 0, 0.5);
 
   capHeureArrivee = gtk_label_new (_("<span size=\"small\" weight=\"bold\" foreground=\"#526273\">HEURE D'ARRIV\303\211E *</span>"));
   gtk_widget_show (capHeureArrivee);
-  gtk_fixed_put (GTK_FIXED (fixedVFiche), capHeureArrivee, 240, 120);
+  gtk_fixed_put (GTK_FIXED (fixedVFiche), capHeureArrivee, 240, 176);
   gtk_widget_set_size_request (capHeureArrivee, 210, 18);
   gtk_label_set_use_markup (GTK_LABEL (capHeureArrivee), TRUE);
   gtk_misc_set_alignment (GTK_MISC (capHeureArrivee), 0, 0.5);
@@ -1434,75 +1441,103 @@ create_window_admin (void)
   spinHeureVArr_adj = gtk_adjustment_new (0, 0, 23, 1, 10, 0);
   spinHeureVArr = gtk_spin_button_new (GTK_ADJUSTMENT (spinHeureVArr_adj), 1, 0);
   gtk_widget_show (spinHeureVArr);
-  gtk_fixed_put (GTK_FIXED (fixedVFiche), spinHeureVArr, 240, 140);
+  gtk_fixed_put (GTK_FIXED (fixedVFiche), spinHeureVArr, 240, 196);
   gtk_widget_set_size_request (spinHeureVArr, 64, 30);
   gtk_spin_button_set_numeric (GTK_SPIN_BUTTON (spinHeureVArr), TRUE);
 
   labelHVArr = gtk_label_new (_("h"));
   gtk_widget_show (labelHVArr);
-  gtk_fixed_put (GTK_FIXED (fixedVFiche), labelHVArr, 308, 140);
+  gtk_fixed_put (GTK_FIXED (fixedVFiche), labelHVArr, 308, 196);
   gtk_widget_set_size_request (labelHVArr, 14, 30);
   gtk_misc_set_alignment (GTK_MISC (labelHVArr), 0, 0.5);
 
   spinMinuteVArr_adj = gtk_adjustment_new (0, 0, 59, 1, 10, 0);
   spinMinuteVArr = gtk_spin_button_new (GTK_ADJUSTMENT (spinMinuteVArr_adj), 1, 0);
   gtk_widget_show (spinMinuteVArr);
-  gtk_fixed_put (GTK_FIXED (fixedVFiche), spinMinuteVArr, 324, 140);
+  gtk_fixed_put (GTK_FIXED (fixedVFiche), spinMinuteVArr, 324, 196);
   gtk_widget_set_size_request (spinMinuteVArr, 64, 30);
   gtk_spin_button_set_numeric (GTK_SPIN_BUTTON (spinMinuteVArr), TRUE);
 
   labelMinVArr = gtk_label_new (_("min"));
   gtk_widget_show (labelMinVArr);
-  gtk_fixed_put (GTK_FIXED (fixedVFiche), labelMinVArr, 392, 140);
+  gtk_fixed_put (GTK_FIXED (fixedVFiche), labelMinVArr, 392, 196);
   gtk_widget_set_size_request (labelMinVArr, 30, 30);
   gtk_misc_set_alignment (GTK_MISC (labelMinVArr), 0, 0.5);
 
-  capDate = gtk_label_new (_("<span size=\"small\" weight=\"bold\" foreground=\"#526273\">DATE DU VOL *</span>"));
+  capDate = gtk_label_new (_("<span size=\"small\" weight=\"bold\" foreground=\"#526273\">DATE DE D\303\211PART *</span>"));
   gtk_widget_show (capDate);
-  gtk_fixed_put (GTK_FIXED (fixedVFiche), capDate, 15, 176);
+  gtk_fixed_put (GTK_FIXED (fixedVFiche), capDate, 15, 120);
   gtk_widget_set_size_request (capDate, 210, 18);
   gtk_label_set_use_markup (GTK_LABEL (capDate), TRUE);
   gtk_misc_set_alignment (GTK_MISC (capDate), 0, 0.5);
 
+  capDateArr = gtk_label_new (_("<span size=\"small\" weight=\"bold\" foreground=\"#526273\">DATE D'ARRIV\303\211E *</span>"));
+  gtk_widget_show (capDateArr);
+  gtk_fixed_put (GTK_FIXED (fixedVFiche), capDateArr, 240, 120);
+  gtk_widget_set_size_request (capDateArr, 210, 18);
+  gtk_label_set_use_markup (GTK_LABEL (capDateArr), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (capDateArr), 0, 0.5);
+
   spinJourV_adj = gtk_adjustment_new (1, 1, 31, 1, 10, 0);
   spinJourV = gtk_spin_button_new (GTK_ADJUSTMENT (spinJourV_adj), 1, 0);
   gtk_widget_show (spinJourV);
-  gtk_fixed_put (GTK_FIXED (fixedVFiche), spinJourV, 15, 196);
+  gtk_fixed_put (GTK_FIXED (fixedVFiche), spinJourV, 15, 140);
   gtk_widget_set_size_request (spinJourV, 58, 30);
   gtk_spin_button_set_numeric (GTK_SPIN_BUTTON (spinJourV), TRUE);
+
+  spinJourVArr_adj = gtk_adjustment_new (1, 1, 31, 1, 10, 0);
+  spinJourVArr = gtk_spin_button_new (GTK_ADJUSTMENT (spinJourVArr_adj), 1, 0);
+  gtk_widget_show (spinJourVArr);
+  gtk_fixed_put (GTK_FIXED (fixedVFiche), spinJourVArr, 240, 140);
+  gtk_widget_set_size_request (spinJourVArr, 58, 30);
+  gtk_spin_button_set_numeric (GTK_SPIN_BUTTON (spinJourVArr), TRUE);
 
   spinMoisV_adj = gtk_adjustment_new (1, 1, 12, 1, 10, 0);
   spinMoisV = gtk_spin_button_new (GTK_ADJUSTMENT (spinMoisV_adj), 1, 0);
   gtk_widget_show (spinMoisV);
-  gtk_fixed_put (GTK_FIXED (fixedVFiche), spinMoisV, 77, 196);
+  gtk_fixed_put (GTK_FIXED (fixedVFiche), spinMoisV, 77, 140);
   gtk_widget_set_size_request (spinMoisV, 58, 30);
   gtk_spin_button_set_numeric (GTK_SPIN_BUTTON (spinMoisV), TRUE);
+
+  spinMoisVArr_adj = gtk_adjustment_new (1, 1, 12, 1, 10, 0);
+  spinMoisVArr = gtk_spin_button_new (GTK_ADJUSTMENT (spinMoisVArr_adj), 1, 0);
+  gtk_widget_show (spinMoisVArr);
+  gtk_fixed_put (GTK_FIXED (fixedVFiche), spinMoisVArr, 302, 140);
+  gtk_widget_set_size_request (spinMoisVArr, 58, 30);
+  gtk_spin_button_set_numeric (GTK_SPIN_BUTTON (spinMoisVArr), TRUE);
 
   spinAnneeV_adj = gtk_adjustment_new (2026, 2026, 2035, 1, 10, 0);
   spinAnneeV = gtk_spin_button_new (GTK_ADJUSTMENT (spinAnneeV_adj), 1, 0);
   gtk_widget_show (spinAnneeV);
-  gtk_fixed_put (GTK_FIXED (fixedVFiche), spinAnneeV, 139, 196);
+  gtk_fixed_put (GTK_FIXED (fixedVFiche), spinAnneeV, 139, 140);
   gtk_widget_set_size_request (spinAnneeV, 86, 30);
   gtk_spin_button_set_numeric (GTK_SPIN_BUTTON (spinAnneeV), TRUE);
 
+  spinAnneeVArr_adj = gtk_adjustment_new (2026, 2026, 2035, 1, 10, 0);
+  spinAnneeVArr = gtk_spin_button_new (GTK_ADJUSTMENT (spinAnneeVArr_adj), 1, 0);
+  gtk_widget_show (spinAnneeVArr);
+  gtk_fixed_put (GTK_FIXED (fixedVFiche), spinAnneeVArr, 364, 140);
+  gtk_widget_set_size_request (spinAnneeVArr, 86, 30);
+  gtk_spin_button_set_numeric (GTK_SPIN_BUTTON (spinAnneeVArr), TRUE);
+
   capDuree = gtk_label_new (_("<span size=\"small\" weight=\"bold\" foreground=\"#526273\">DUR\303\211E (AUTOMATIQUE)</span>"));
   gtk_widget_show (capDuree);
-  gtk_fixed_put (GTK_FIXED (fixedVFiche), capDuree, 240, 176);
+  gtk_fixed_put (GTK_FIXED (fixedVFiche), capDuree, 15, 238);
   gtk_widget_set_size_request (capDuree, 210, 18);
   gtk_label_set_use_markup (GTK_LABEL (capDuree), TRUE);
   gtk_misc_set_alignment (GTK_MISC (capDuree), 0, 0.5);
 
   labelVDuree = gtk_label_new (_("<span size=\"large\" weight=\"bold\" foreground=\"#0F8B8D\">-- h --</span>"));
   gtk_widget_show (labelVDuree);
-  gtk_fixed_put (GTK_FIXED (fixedVFiche), labelVDuree, 240, 196);
+  gtk_fixed_put (GTK_FIXED (fixedVFiche), labelVDuree, 240, 232);
   gtk_widget_set_size_request (labelVDuree, 210, 30);
   gtk_label_set_use_markup (GTK_LABEL (labelVDuree), TRUE);
   gtk_misc_set_alignment (GTK_MISC (labelVDuree), 0, 0.5);
 
   buttonVAjouter = gtk_button_new ();
   gtk_widget_show (buttonVAjouter);
-  gtk_fixed_put (GTK_FIXED (fixedVFiche), buttonVAjouter, 15, 238);
-  gtk_widget_set_size_request (buttonVAjouter, 105, 36);
+  gtk_fixed_put (GTK_FIXED (fixedVFiche), buttonVAjouter, 15, 272);
+  gtk_widget_set_size_request (buttonVAjouter, 92, 36);
 
   alignmentBtnVAjouter = gtk_alignment_new (0.5, 0.5, 0, 0);
   gtk_widget_show (alignmentBtnVAjouter);
@@ -1522,8 +1557,8 @@ create_window_admin (void)
 
   buttonVModifier = gtk_button_new ();
   gtk_widget_show (buttonVModifier);
-  gtk_fixed_put (GTK_FIXED (fixedVFiche), buttonVModifier, 125, 238);
-  gtk_widget_set_size_request (buttonVModifier, 105, 36);
+  gtk_fixed_put (GTK_FIXED (fixedVFiche), buttonVModifier, 111, 272);
+  gtk_widget_set_size_request (buttonVModifier, 100, 36);
 
   alignmentBtnVModifier = gtk_alignment_new (0.5, 0.5, 0, 0);
   gtk_widget_show (alignmentBtnVModifier);
@@ -1543,8 +1578,8 @@ create_window_admin (void)
 
   buttonVSupprimer = gtk_button_new ();
   gtk_widget_show (buttonVSupprimer);
-  gtk_fixed_put (GTK_FIXED (fixedVFiche), buttonVSupprimer, 235, 238);
-  gtk_widget_set_size_request (buttonVSupprimer, 105, 36);
+  gtk_fixed_put (GTK_FIXED (fixedVFiche), buttonVSupprimer, 215, 272);
+  gtk_widget_set_size_request (buttonVSupprimer, 110, 36);
 
   alignmentBtnVSupprimer = gtk_alignment_new (0.5, 0.5, 0, 0);
   gtk_widget_show (alignmentBtnVSupprimer);
@@ -1564,16 +1599,16 @@ create_window_admin (void)
 
   labelVMessage = gtk_label_new (_("<span size=\"small\" foreground=\"#526273\">* obligatoire  \342\200\242  num\303\251ro de vol unique</span>"));
   gtk_widget_show (labelVMessage);
-  gtk_fixed_put (GTK_FIXED (fixedVFiche), labelVMessage, 15, 276);
-  gtk_widget_set_size_request (labelVMessage, 430, 20);
+  gtk_fixed_put (GTK_FIXED (fixedVFiche), labelVMessage, 15, 312);
+  gtk_widget_set_size_request (labelVMessage, 440, 20);
   gtk_label_set_use_markup (GTK_LABEL (labelVMessage), TRUE);
   gtk_label_set_line_wrap (GTK_LABEL (labelVMessage), TRUE);
   gtk_misc_set_alignment (GTK_MISC (labelVMessage), 0, 0);
 
   buttonVAnnulerVol = gtk_button_new ();
   gtk_widget_show (buttonVAnnulerVol);
-  gtk_fixed_put (GTK_FIXED (fixedVFiche), buttonVAnnulerVol, 345, 238);
-  gtk_widget_set_size_request (buttonVAnnulerVol, 105, 36);
+  gtk_fixed_put (GTK_FIXED (fixedVFiche), buttonVAnnulerVol, 329, 272);
+  gtk_widget_set_size_request (buttonVAnnulerVol, 126, 36);
 
   alignmentBtnVAnnulerVol = gtk_alignment_new (0.5, 0.5, 0, 0);
   gtk_widget_show (alignmentBtnVAnnulerVol);
@@ -1599,7 +1634,7 @@ create_window_admin (void)
   frameVAffectation = gtk_frame_new (NULL);
   gtk_widget_show (frameVAffectation);
   gtk_fixed_put (GTK_FIXED (fixedVolsAdmin), frameVAffectation, 500, 376);
-  gtk_widget_set_size_request (frameVAffectation, 230, 304);
+  gtk_widget_set_size_request (frameVAffectation, 230, 352);
   gtk_frame_set_label_align (GTK_FRAME (frameVAffectation), 0.02, 0.5);
 
   fixedVAffectation = gtk_fixed_new ();
@@ -1659,7 +1694,7 @@ create_window_admin (void)
 
   buttonVAffecter = gtk_button_new ();
   gtk_widget_show (buttonVAffecter);
-  gtk_fixed_put (GTK_FIXED (fixedVAffectation), buttonVAffecter, 12, 238);
+  gtk_fixed_put (GTK_FIXED (fixedVAffectation), buttonVAffecter, 12, 272);
   gtk_widget_set_size_request (buttonVAffecter, 200, 36);
 
   alignmentBtnVAffecter = gtk_alignment_new (0.5, 0.5, 0, 0);
@@ -1686,7 +1721,7 @@ create_window_admin (void)
   frameVCoherence = gtk_frame_new (NULL);
   gtk_widget_show (frameVCoherence);
   gtk_fixed_put (GTK_FIXED (fixedVolsAdmin), frameVCoherence, 740, 376);
-  gtk_widget_set_size_request (frameVCoherence, 240, 304);
+  gtk_widget_set_size_request (frameVCoherence, 240, 352);
   gtk_frame_set_label_align (GTK_FRAME (frameVCoherence), 0.02, 0.5);
 
   fixedVCoherence = gtk_fixed_new ();
@@ -1711,7 +1746,7 @@ create_window_admin (void)
   gtk_fixed_put (GTK_FIXED (fixedVCoherence), imageVCohHoraires, 10, 62);
   gtk_widget_set_size_request (imageVCohHoraires, 24, 24);
 
-  labelVCohHoraires = gtk_label_new (_("<span size=\"small\" foreground=\"#526273\">Heure d'arriv\303\251e post\303\251rieure \303\240 l'heure de d\303\251part</span>"));
+  labelVCohHoraires = gtk_label_new (_("<span size=\"small\" foreground=\"#526273\">Arriv\303\251e (date et heure) post\303\251rieure au d\303\251part</span>"));
   gtk_widget_show (labelVCohHoraires);
   gtk_fixed_put (GTK_FIXED (fixedVCoherence), labelVCohHoraires, 40, 58);
   gtk_widget_set_size_request (labelVCohHoraires, 185, 40);
@@ -1737,7 +1772,7 @@ create_window_admin (void)
   gtk_fixed_put (GTK_FIXED (fixedVCoherence), imageVCohDuree, 10, 166);
   gtk_widget_set_size_request (imageVCohDuree, 24, 24);
 
-  labelVCohDuree = gtk_label_new (_("<span size=\"small\" foreground=\"#526273\">Dur\303\251e calcul\303\251e \303\240 partir des horaires</span>"));
+  labelVCohDuree = gtk_label_new (_("<span size=\"small\" foreground=\"#526273\">Dur\303\251e calcul\303\251e \303\240 partir des dates et horaires</span>"));
   gtk_widget_show (labelVCohDuree);
   gtk_fixed_put (GTK_FIXED (fixedVCoherence), labelVCohDuree, 40, 162);
   gtk_widget_set_size_request (labelVCohDuree, 185, 40);
@@ -4429,11 +4464,20 @@ create_window_admin (void)
   g_signal_connect ((gpointer) spinJourV, "value_changed",
                     G_CALLBACK (on_spinDateV_value_changed),
                     NULL);
+  g_signal_connect ((gpointer) spinJourVArr, "value_changed",
+                    G_CALLBACK (on_spinDateVArr_value_changed),
+                    NULL);
   g_signal_connect ((gpointer) spinMoisV, "value_changed",
                     G_CALLBACK (on_spinDateV_value_changed),
                     NULL);
+  g_signal_connect ((gpointer) spinMoisVArr, "value_changed",
+                    G_CALLBACK (on_spinDateVArr_value_changed),
+                    NULL);
   g_signal_connect ((gpointer) spinAnneeV, "value_changed",
                     G_CALLBACK (on_spinDateV_value_changed),
+                    NULL);
+  g_signal_connect ((gpointer) spinAnneeVArr, "value_changed",
+                    G_CALLBACK (on_spinDateVArr_value_changed),
                     NULL);
   g_signal_connect ((gpointer) buttonVAjouter, "clicked",
                     G_CALLBACK (on_buttonVAjouter_clicked),
@@ -4728,9 +4772,13 @@ create_window_admin (void)
   GLADE_HOOKUP_OBJECT (window_admin, spinMinuteVArr, "spinMinuteVArr");
   GLADE_HOOKUP_OBJECT (window_admin, labelMinVArr, "labelMinVArr");
   GLADE_HOOKUP_OBJECT (window_admin, capDate, "capDate");
+  GLADE_HOOKUP_OBJECT (window_admin, capDateArr, "capDateArr");
   GLADE_HOOKUP_OBJECT (window_admin, spinJourV, "spinJourV");
+  GLADE_HOOKUP_OBJECT (window_admin, spinJourVArr, "spinJourVArr");
   GLADE_HOOKUP_OBJECT (window_admin, spinMoisV, "spinMoisV");
+  GLADE_HOOKUP_OBJECT (window_admin, spinMoisVArr, "spinMoisVArr");
   GLADE_HOOKUP_OBJECT (window_admin, spinAnneeV, "spinAnneeV");
+  GLADE_HOOKUP_OBJECT (window_admin, spinAnneeVArr, "spinAnneeVArr");
   GLADE_HOOKUP_OBJECT (window_admin, capDuree, "capDuree");
   GLADE_HOOKUP_OBJECT (window_admin, labelVDuree, "labelVDuree");
   GLADE_HOOKUP_OBJECT (window_admin, buttonVAjouter, "buttonVAjouter");
@@ -5306,6 +5354,11 @@ create_window_espace_passager (void)
   GtkWidget *hboxBtnVPassRechercher;
   GtkWidget *imageBtnVPassRechercher;
   GtkWidget *labelBtnVPassRechercher;
+  GtkWidget *buttonVPassToutAfficher;
+  GtkWidget *alignmentBtnVPassToutAfficher;
+  GtkWidget *hboxBtnVPassToutAfficher;
+  GtkWidget *imageBtnVPassToutAfficher;
+  GtkWidget *labelBtnVPassToutAfficher;
   GtkWidget *labelFrameVCriteres;
   GtkWidget *frameVResultats;
   GtkWidget *fixedVResultats;
@@ -5316,6 +5369,7 @@ create_window_espace_passager (void)
   GtkWidget *fixedVDetail;
   GtkWidget *labelVDetNum;
   GtkWidget *labelVDetDate;
+  GtkWidget *labelVDetDateArr;
   GtkWidget *capVDetDepart;
   GtkWidget *capVDetArrivee;
   GtkWidget *labelVDetVilleDepart;
@@ -5669,7 +5723,7 @@ create_window_espace_passager (void)
 
   buttonVPassRechercher = gtk_button_new ();
   gtk_widget_show (buttonVPassRechercher);
-  gtk_fixed_put (GTK_FIXED (fixedVCriteres), buttonVPassRechercher, 12, 420);
+  gtk_fixed_put (GTK_FIXED (fixedVCriteres), buttonVPassRechercher, 12, 366);
   gtk_widget_set_size_request (buttonVPassRechercher, 240, 44);
 
   alignmentBtnVPassRechercher = gtk_alignment_new (0.5, 0.5, 0, 0);
@@ -5687,6 +5741,27 @@ create_window_espace_passager (void)
   labelBtnVPassRechercher = gtk_label_new_with_mnemonic (_("Rechercher"));
   gtk_widget_show (labelBtnVPassRechercher);
   gtk_box_pack_start (GTK_BOX (hboxBtnVPassRechercher), labelBtnVPassRechercher, FALSE, FALSE, 0);
+
+  buttonVPassToutAfficher = gtk_button_new ();
+  gtk_widget_show (buttonVPassToutAfficher);
+  gtk_fixed_put (GTK_FIXED (fixedVCriteres), buttonVPassToutAfficher, 12, 420);
+  gtk_widget_set_size_request (buttonVPassToutAfficher, 240, 44);
+
+  alignmentBtnVPassToutAfficher = gtk_alignment_new (0.5, 0.5, 0, 0);
+  gtk_widget_show (alignmentBtnVPassToutAfficher);
+  gtk_container_add (GTK_CONTAINER (buttonVPassToutAfficher), alignmentBtnVPassToutAfficher);
+
+  hboxBtnVPassToutAfficher = gtk_hbox_new (FALSE, 6);
+  gtk_widget_show (hboxBtnVPassToutAfficher);
+  gtk_container_add (GTK_CONTAINER (alignmentBtnVPassToutAfficher), hboxBtnVPassToutAfficher);
+
+  imageBtnVPassToutAfficher = gtk_image_new_from_stock ("gtk-refresh", GTK_ICON_SIZE_BUTTON);
+  gtk_widget_show (imageBtnVPassToutAfficher);
+  gtk_box_pack_start (GTK_BOX (hboxBtnVPassToutAfficher), imageBtnVPassToutAfficher, FALSE, FALSE, 0);
+
+  labelBtnVPassToutAfficher = gtk_label_new_with_mnemonic (_("Tout afficher"));
+  gtk_widget_show (labelBtnVPassToutAfficher);
+  gtk_box_pack_start (GTK_BOX (hboxBtnVPassToutAfficher), labelBtnVPassToutAfficher, FALSE, FALSE, 0);
 
   labelFrameVCriteres = gtk_label_new (_("<span size=\"small\" weight=\"bold\" foreground=\"#123B5D\"> RECHERCHER PAR </span>"));
   gtk_widget_show (labelFrameVCriteres);
@@ -5723,7 +5798,7 @@ create_window_espace_passager (void)
   frameVDetail = gtk_frame_new (NULL);
   gtk_widget_show (frameVDetail);
   gtk_fixed_put (GTK_FIXED (fixedVolsPassager), frameVDetail, 350, 390);
-  gtk_widget_set_size_request (frameVDetail, 580, 240);
+  gtk_widget_set_size_request (frameVDetail, 580, 264);
   gtk_frame_set_label_align (GTK_FRAME (frameVDetail), 0.02, 0.5);
 
   fixedVDetail = gtk_fixed_new ();
@@ -5739,10 +5814,17 @@ create_window_espace_passager (void)
 
   labelVDetDate = gtk_label_new (_("<span foreground=\"#526273\">--/--/----</span>"));
   gtk_widget_show (labelVDetDate);
-  gtk_fixed_put (GTK_FIXED (fixedVDetail), labelVDetDate, 330, 10);
-  gtk_widget_set_size_request (labelVDetDate, 230, 28);
+  gtk_fixed_put (GTK_FIXED (fixedVDetail), labelVDetDate, 15, 104);
+  gtk_widget_set_size_request (labelVDetDate, 200, 22);
   gtk_label_set_use_markup (GTK_LABEL (labelVDetDate), TRUE);
-  gtk_misc_set_alignment (GTK_MISC (labelVDetDate), 1, 0.5);
+  gtk_misc_set_alignment (GTK_MISC (labelVDetDate), 0, 0.5);
+
+  labelVDetDateArr = gtk_label_new (_("<span foreground=\"#526273\">--/--/----</span>"));
+  gtk_widget_show (labelVDetDateArr);
+  gtk_fixed_put (GTK_FIXED (fixedVDetail), labelVDetDateArr, 365, 104);
+  gtk_widget_set_size_request (labelVDetDateArr, 200, 22);
+  gtk_label_set_use_markup (GTK_LABEL (labelVDetDateArr), TRUE);
+  gtk_misc_set_alignment (GTK_MISC (labelVDetDateArr), 1, 0.5);
 
   capVDetDepart = gtk_label_new (_("<span size=\"small\" weight=\"bold\" foreground=\"#526273\">D\303\211PART</span>"));
   gtk_widget_show (capVDetDepart);
@@ -5774,14 +5856,14 @@ create_window_espace_passager (void)
 
   labelVDetHeureDepart = gtk_label_new (_("<span size=\"large\" weight=\"bold\" foreground=\"#0F8B8D\">--:--</span>"));
   gtk_widget_show (labelVDetHeureDepart);
-  gtk_fixed_put (GTK_FIXED (fixedVDetail), labelVDetHeureDepart, 15, 106);
+  gtk_fixed_put (GTK_FIXED (fixedVDetail), labelVDetHeureDepart, 15, 126);
   gtk_widget_set_size_request (labelVDetHeureDepart, 200, 30);
   gtk_label_set_use_markup (GTK_LABEL (labelVDetHeureDepart), TRUE);
   gtk_misc_set_alignment (GTK_MISC (labelVDetHeureDepart), 0, 0.5);
 
   labelVDetHeureArrivee = gtk_label_new (_("<span size=\"large\" weight=\"bold\" foreground=\"#0F8B8D\">--:--</span>"));
   gtk_widget_show (labelVDetHeureArrivee);
-  gtk_fixed_put (GTK_FIXED (fixedVDetail), labelVDetHeureArrivee, 365, 106);
+  gtk_fixed_put (GTK_FIXED (fixedVDetail), labelVDetHeureArrivee, 365, 126);
   gtk_widget_set_size_request (labelVDetHeureArrivee, 200, 30);
   gtk_label_set_use_markup (GTK_LABEL (labelVDetHeureArrivee), TRUE);
   gtk_misc_set_alignment (GTK_MISC (labelVDetHeureArrivee), 1, 0.5);
@@ -5795,19 +5877,19 @@ create_window_espace_passager (void)
 
   hseparatorVDet = gtk_hseparator_new ();
   gtk_widget_show (hseparatorVDet);
-  gtk_fixed_put (GTK_FIXED (fixedVDetail), hseparatorVDet, 15, 150);
+  gtk_fixed_put (GTK_FIXED (fixedVDetail), hseparatorVDet, 15, 164);
   gtk_widget_set_size_request (hseparatorVDet, 550, 8);
 
   capVDetDuree = gtk_label_new (_("<span size=\"small\" weight=\"bold\" foreground=\"#526273\">DUR\303\211E DU VOL (CALCUL\303\211E AUTOMATIQUEMENT)</span>"));
   gtk_widget_show (capVDetDuree);
-  gtk_fixed_put (GTK_FIXED (fixedVDetail), capVDetDuree, 15, 164);
+  gtk_fixed_put (GTK_FIXED (fixedVDetail), capVDetDuree, 15, 176);
   gtk_widget_set_size_request (capVDetDuree, 400, 18);
   gtk_label_set_use_markup (GTK_LABEL (capVDetDuree), TRUE);
   gtk_misc_set_alignment (GTK_MISC (capVDetDuree), 0, 0.5);
 
   labelVDetDuree = gtk_label_new (_("<span size=\"large\" weight=\"bold\" foreground=\"#0F8B8D\">-- h -- min</span>"));
   gtk_widget_show (labelVDetDuree);
-  gtk_fixed_put (GTK_FIXED (fixedVDetail), labelVDetDuree, 15, 184);
+  gtk_fixed_put (GTK_FIXED (fixedVDetail), labelVDetDuree, 15, 196);
   gtk_widget_set_size_request (labelVDetDuree, 300, 30);
   gtk_label_set_use_markup (GTK_LABEL (labelVDetDuree), TRUE);
   gtk_misc_set_alignment (GTK_MISC (labelVDetDuree), 0, 0.5);
@@ -6620,6 +6702,9 @@ create_window_espace_passager (void)
   g_signal_connect ((gpointer) buttonVPassRechercher, "clicked",
                     G_CALLBACK (on_buttonVPassRechercher_clicked),
                     NULL);
+  g_signal_connect ((gpointer) buttonVPassToutAfficher, "clicked",
+                    G_CALLBACK (on_buttonVPassToutAfficher_clicked),
+                    NULL);
   g_signal_connect ((gpointer) treeviewVPassVols, "cursor_changed",
                     G_CALLBACK (on_treeviewVPassVols_cursor_changed),
                     NULL);
@@ -6692,6 +6777,11 @@ create_window_espace_passager (void)
   GLADE_HOOKUP_OBJECT (window_espace_passager, hboxBtnVPassRechercher, "hboxBtnVPassRechercher");
   GLADE_HOOKUP_OBJECT (window_espace_passager, imageBtnVPassRechercher, "imageBtnVPassRechercher");
   GLADE_HOOKUP_OBJECT (window_espace_passager, labelBtnVPassRechercher, "labelBtnVPassRechercher");
+  GLADE_HOOKUP_OBJECT (window_espace_passager, buttonVPassToutAfficher, "buttonVPassToutAfficher");
+  GLADE_HOOKUP_OBJECT (window_espace_passager, alignmentBtnVPassToutAfficher, "alignmentBtnVPassToutAfficher");
+  GLADE_HOOKUP_OBJECT (window_espace_passager, hboxBtnVPassToutAfficher, "hboxBtnVPassToutAfficher");
+  GLADE_HOOKUP_OBJECT (window_espace_passager, imageBtnVPassToutAfficher, "imageBtnVPassToutAfficher");
+  GLADE_HOOKUP_OBJECT (window_espace_passager, labelBtnVPassToutAfficher, "labelBtnVPassToutAfficher");
   GLADE_HOOKUP_OBJECT (window_espace_passager, labelFrameVCriteres, "labelFrameVCriteres");
   GLADE_HOOKUP_OBJECT (window_espace_passager, frameVResultats, "frameVResultats");
   GLADE_HOOKUP_OBJECT (window_espace_passager, fixedVResultats, "fixedVResultats");
@@ -6702,6 +6792,7 @@ create_window_espace_passager (void)
   GLADE_HOOKUP_OBJECT (window_espace_passager, fixedVDetail, "fixedVDetail");
   GLADE_HOOKUP_OBJECT (window_espace_passager, labelVDetNum, "labelVDetNum");
   GLADE_HOOKUP_OBJECT (window_espace_passager, labelVDetDate, "labelVDetDate");
+  GLADE_HOOKUP_OBJECT (window_espace_passager, labelVDetDateArr, "labelVDetDateArr");
   GLADE_HOOKUP_OBJECT (window_espace_passager, capVDetDepart, "capVDetDepart");
   GLADE_HOOKUP_OBJECT (window_espace_passager, capVDetArrivee, "capVDetArrivee");
   GLADE_HOOKUP_OBJECT (window_espace_passager, labelVDetVilleDepart, "labelVDetVilleDepart");

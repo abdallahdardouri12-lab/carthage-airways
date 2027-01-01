@@ -390,34 +390,33 @@ float calculer_prix(float prix_base, char *classe, int repas, int pmr, int nb_ba
 
 /* ============================================================
  *  10. LIEN AVEC LE MODULE VOLS
- *  Format de vols.txt (module Gestion des vols) :
- *  numero depart destination jj/mm/aaaa hh:mm hh:mm duree passagers avion statut
+ *  vols.txt est lu par lire_vol (vol.c, module Gestion des vols)
  *  vols.txt n'a pas de prix : prix de base = duree (min) x PRIX_PAR_MINUTE
  * ============================================================ */
-int lire_vol_reservation(FILE *f, Vol *v)
+int lire_vol_reservation(FILE *f, VolReservation *v)
 {
-    char avion[15], statut[15];
-    int duree, passagers;
+    Vol x;
 
-    while (fscanf(f, "%19s %29s %29s %d/%d/%d %d:%d %d:%d %d %d %14s %14s",
-                  v->id, v->ville_depart, v->destination,
-                  &v->date.jour, &v->date.mois, &v->date.annee,
-                  &v->heure_depart.heure, &v->heure_depart.minute,
-                  &v->heure_arrivee.heure, &v->heure_arrivee.minute,
-                  &duree, &passagers, avion, statut) == 14)
+    while (lire_vol(f, &x))
     {
-        if (strcmp(statut, "Annule") == 0)
+        if (strcmp(x.statut, "Annule") == 0)
             continue;
-        v->prix = duree * PRIX_PAR_MINUTE;
+        strcpy(v->id, x.numero);
+        strcpy(v->ville_depart, x.depart);
+        strcpy(v->destination, x.destination);
+        v->date = x.date;
+        v->heure_depart = x.heure_dep;
+        v->heure_arrivee = x.heure_arr;
+        v->prix = x.duree * PRIX_PAR_MINUTE;
         return 1;
     }
     return 0;
 }
 
-int chercher_vol(char *fichier_vols, char *id_vol, Vol *v)
+int chercher_vol_reservation(char *fichier_vols, char *id_vol, VolReservation *v)
 {
     FILE *f = fopen(fichier_vols, "r");
-    Vol x;
+    VolReservation x;
 
     if (f == NULL) return 0;
     while (lire_vol_reservation(f, &x))
@@ -436,8 +435,8 @@ int chercher_vol(char *fichier_vols, char *id_vol, Vol *v)
 /* copie la date, les horaires et le prix du vol dans la reservation */
 int charger_infos_vol(char *fichier_vols, Reservation *r)
 {
-    Vol v;
-    if (!chercher_vol(fichier_vols, r->id_vol, &v)) return 0;
+    VolReservation v;
+    if (!chercher_vol_reservation(fichier_vols, r->id_vol, &v)) return 0;
     r->date_vol      = v.date;
     r->heure_depart  = v.heure_depart;
     r->heure_arrivee = v.heure_arrivee;

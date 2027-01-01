@@ -4,7 +4,7 @@
 <glade-interface><widget class="GtkWindow" id="window_admin"><property name="visible">True</property><property name="title" translatable="yes">Carthage Airways - Espace administrateur</property><property name="type">GTK_WINDOW_TOPLEVEL</property><property name="window_position">GTK_WIN_POS_CENTER</property><property name="modal">False</property><property name="default_width">950</property><property name="default_height">620</property><property name="resizable">True</property><property name="destroy_with_parent">False</property><property name="decorated">True</property><property name="skip_taskbar_hint">False</property><property name="skip_pager_hint">False</property><property name="type_hint">GDK_WINDOW_TYPE_HINT_NORMAL</property><property name="gravity">GDK_GRAVITY_NORTH_WEST</property><property name="focus_on_map">True</property><property name="urgency_hint">False</property><child><widget class="GtkVBox" id="window_admin_vbox"><property name="visible">True</property><property name="homogeneous">False</property><property name="spacing">8</property><property name="border_width">8</property><child><widget class="GtkHBox" id="window_admin_entete"><property name="visible">True</property><property name="homogeneous">False</property><property name="spacing">15</property><child><widget class="GtkVBox" id="window_admin_entete_titres"><property name="visible">True</property><property name="homogeneous">False</property><property name="spacing">0</property><child><widget class="GtkLabel" id="window_admin_titre"><property name="visible">True</property><property name="label" translatable="yes">&lt;span size="x-large" weight="bold" foreground="#1F4E79"&gt;✈ Carthage Airways&lt;/span&gt;</property><property name="use_underline">False</property><property name="use_markup">True</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">False</property></packing></child><child><widget class="GtkLabel" id="window_admin_sous_titre"><property name="visible">True</property><property name="label" translatable="yes">&lt;span foreground="#666666"&gt;Espace administrateur&lt;/span&gt;</property><property name="use_underline">False</property><property name="use_markup">True</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">False</property></packing></child></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">False</property></packing></child><child><widget class="GtkLabel" id="window_admin_connecte"><property name="visible">True</property><property name="label" translatable="yes">Administrateur connecté : —</property><property name="use_underline">False</property><property name="use_markup">False</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">1</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">True</property><property name="fill">True</property></packing></child><child><widget class="GtkButton" id="window_admin_deconnexion"><property name="visible">True</property><property name="can_focus">True</property><property name="relief">GTK_RELIEF_NORMAL</property><property name="focus_on_click">True</property><signal name="clicked" handler="on_window_admin_deconnexion_clicked" last_modification_time="Fri, 30 Oct 2026 12:00:00 GMT" /><child><widget class="GtkHBox" id="window_admin_deco_hbox"><property name="visible">True</property><property name="homogeneous">False</property><property name="spacing">4</property><child><widget class="GtkImage" id="window_admin_deco_img"><property name="visible">True</property><property name="stock">gtk-quit</property><property name="icon_size">1</property><property name="xalign">0.5</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">False</property></packing></child><child><widget class="GtkLabel" id="window_admin_deco_lbl"><property name="visible">True</property><property name="label" translatable="yes">Déconnexion</property><property name="use_underline">False</property><property name="use_markup">False</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">False</property></packing></child></widget></child></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">False</property></packing></child></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child><child><widget class="GtkHSeparator" id="window_admin_sep"><property name="visible">True</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child><child><widget class="GtkNotebook" id="window_admin_notebook"><property name="visible">True</property><property name="can_focus">True</property><property name="show_tabs">True</property><property name="show_border">True</property><property name="tab_pos">GTK_POS_LEFT</property><property name="scrollable">True</property><property name="enable_popup">False</property><child><widget class="GtkScrolledWindow" id="window_admin_sw1"><property name="visible">True</property><property name="can_focus">True</property><property name="hscrollbar_policy">GTK_POLICY_AUTOMATIC</property><property name="vscrollbar_policy">GTK_POLICY_AUTOMATIC</property><property name="shadow_type">GTK_SHADOW_NONE</property><property name="window_placement">GTK_CORNER_TOP_LEFT</property><child><widget class="GtkViewport" id="window_admin_vp1"><property name="visible">True</property><property name="shadow_type">GTK_SHADOW_NONE</property><child><widget class="GtkVBox" id="window_admin_tdb_30"><property name="visible">True</property><property name="homogeneous">False</property><property name="spacing">15</property><property name="border_width">15</property><child><widget class="GtkVBox" id="window_admin_vt_31"><property name="visible">True</property><property name="homogeneous">False</property><property name="spacing">2</property><child><widget class="GtkLabel" id="window_admin_pt_32"><property name="visible">True</property><property name="label" translatable="yes">&lt;span size="x-large" weight="bold" foreground="#1F4E79"&gt;Tableau de bord&lt;/span&gt;</property><property name="use_underline">False</property><property name="use_markup">True</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">False</property></packing></child><child><widget class="GtkLabel" id="window_admin_ps_33"><property name="visible">True</property><property name="label" translatable="yes">&lt;span foreground="#666666"&gt;Choisissez un module dans le menu à gauche&lt;/span&gt;</property><property name="use_underline">False</property><property name="use_markup">True</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">False</property></packing></child></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">False</property></packing></child><child><widget class="GtkFrame" id="window_admin_vue_16"><property name="visible">True</property><property name="label_xalign">0</property><property name="label_yalign">0.5</property><property name="shadow_type">GTK_SHADOW_ETCHED_IN</property><child><widget class="GtkTable" id="window_admin_tvue_17"><property name="visible">True</property><property name="n_rows">2</property><property name="n_columns">3</property><property name="homogeneous">False</property><property name="row_spacing">8</property><property name="column_spacing">25</property><child><widget class="GtkVBox" id="window_admin_carte_1"><property name="visible">True</property><property name="homogeneous">False</property><property name="spacing">2</property><property name="border_width">6</property><child><widget class="GtkLabel" id="window_admin_cn_2"><property name="visible">True</property><property name="label" translatable="yes">&lt;b&gt;&lt;span foreground="#1F4E79"&gt;Vols&lt;/span&gt;&lt;/b&gt;</property><property name="use_underline">False</property><property name="use_markup">True</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">False</property></packing></child><child><widget class="GtkLabel" id="window_admin_stat_vols"><property name="visible">True</property><property name="label" translatable="yes">&lt;span size="xx-large" weight="bold"&gt;0&lt;/span&gt;</property><property name="use_underline">False</property><property name="use_markup">True</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">False</property></packing></child><child><widget class="GtkLabel" id="window_admin_cd_3"><property name="visible">True</property><property name="label" translatable="yes">&lt;span size="small" foreground="#666666"&gt;enregistré(s)&lt;/span&gt;</property><property name="use_underline">False</property><property name="use_markup">True</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">False</property></packing></child></widget><packing><property name="left_attach">0</property><property name="right_attach">1</property><property name="top_attach">0</property><property name="bottom_attach">1</property><property name="x_options">fill</property><property name="y_options" /></packing></child><child><widget class="GtkVBox" id="window_admin_carte_4"><property name="visible">True</property><property name="homogeneous">False</property><property name="spacing">2</property><property name="border_width">6</property><child><widget class="GtkLabel" id="window_admin_cn_5"><property name="visible">True</property><property name="label" translatable="yes">&lt;b&gt;&lt;span foreground="#1F4E79"&gt;Passagers&lt;/span&gt;&lt;/b&gt;</property><property name="use_underline">False</property><property name="use_markup">True</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">False</property></packing></child><child><widget class="GtkLabel" id="window_admin_stat_passagers"><property name="visible">True</property><property name="label" translatable="yes">&lt;span size="xx-large" weight="bold"&gt;0&lt;/span&gt;</property><property name="use_underline">False</property><property name="use_markup">True</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">False</property></packing></child><child><widget class="GtkLabel" id="window_admin_cd_6"><property name="visible">True</property><property name="label" translatable="yes">&lt;span size="small" foreground="#666666"&gt;enregistré(s)&lt;/span&gt;</property><property name="use_underline">False</property><property name="use_markup">True</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">False</property></packing></child></widget><packing><property name="left_attach">1</property><property name="right_attach">2</property><property name="top_attach">0</property><property name="bottom_attach">1</property><property name="x_options">fill</property><property name="y_options" /></packing></child><child><widget class="GtkVBox" id="window_admin_carte_7"><property name="visible">True</property><property name="homogeneous">False</property><property name="spacing">2</property><property name="border_width">6</property><child><widget class="GtkLabel" id="window_admin_cn_8"><property name="visible">True</property><property name="label" translatable="yes">&lt;b&gt;&lt;span foreground="#1F4E79"&gt;Réservations&lt;/span&gt;&lt;/b&gt;</property><property name="use_underline">False</property><property name="use_markup">True</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">False</property></packing></child><child><widget class="GtkLabel" id="window_admin_stat_reservations"><property name="visible">True</property><property name="label" translatable="yes">&lt;span size="xx-large" weight="bold"&gt;0&lt;/span&gt;</property><property name="use_underline">False</property><property name="use_markup">True</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">False</property></packing></child><child><widget class="GtkLabel" id="window_admin_cd_9"><property name="visible">True</property><property name="label" translatable="yes">&lt;span size="small" foreground="#666666"&gt;enregistré(s)&lt;/span&gt;</property><property name="use_underline">False</property><property name="use_markup">True</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">False</property></packing></child></widget><packing><property name="left_attach">2</property><property name="right_attach">3</property><property name="top_attach">0</property><property name="bottom_attach">1</property><property name="x_options">fill</property><property name="y_options" /></packing></child><child><widget class="GtkVBox" id="window_admin_carte_10"><property name="visible">True</property><property name="homogeneous">False</property><property name="spacing">2</property><property name="border_width">6</property><child><widget class="GtkLabel" id="window_admin_cn_11"><property name="visible">True</property><property name="label" translatable="yes">&lt;b&gt;&lt;span foreground="#1F4E79"&gt;Personnel navigant&lt;/span&gt;&lt;/b&gt;</property><property name="use_underline">False</property><property name="use_markup">True</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">False</property></packing></child><child><widget class="GtkLabel" id="window_admin_stat_personnel_navigant"><property name="visible">True</property><property name="label" translatable="yes">&lt;span size="xx-large" weight="bold"&gt;0&lt;/span&gt;</property><property name="use_underline">False</property><property name="use_markup">True</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">False</property></packing></child><child><widget class="GtkLabel" id="window_admin_cd_12"><property name="visible">True</property><property name="label" translatable="yes">&lt;span size="small" foreground="#666666"&gt;enregistré(s)&lt;/span&gt;</property><property name="use_underline">False</property><property name="use_markup">True</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">False</property></packing></child></widget><packing><property name="left_attach">0</property><property name="right_attach">1</property><property name="top_attach">1</property><property name="bottom_attach">2</property><property name="x_options">fill</property><property name="y_options" /></packing></child><child><widget class="GtkVBox" id="window_admin_carte_13"><property name="visible">True</property><property name="homogeneous">False</property><property name="spacing">2</property><property name="border_width">6</property><child><widget class="GtkLabel" id="window_admin_cn_14"><property name="visible">True</property><property name="label" translatable="yes">&lt;b&gt;&lt;span foreground="#1F4E79"&gt;Avions&lt;/span&gt;&lt;/b&gt;</property><property name="use_underline">False</property><property name="use_markup">True</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">False</property></packing></child><child><widget class="GtkLabel" id="window_admin_stat_avions"><property name="visible">True</property><property name="label" translatable="yes">&lt;span size="xx-large" weight="bold"&gt;0&lt;/span&gt;</property><property name="use_underline">False</property><property name="use_markup">True</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">False</property></packing></child><child><widget class="GtkLabel" id="window_admin_cd_15"><property name="visible">True</property><property name="label" translatable="yes">&lt;span size="small" foreground="#666666"&gt;enregistré(s)&lt;/span&gt;</property><property name="use_underline">False</property><property name="use_markup">True</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">False</property></packing></child></widget><packing><property name="left_attach">1</property><property name="right_attach">2</property><property name="top_attach">1</property><property name="bottom_attach">2</property><property name="x_options">fill</property><property name="y_options" /></packing></child></widget></child><child><widget class="GtkLabel" id="window_admin_vue_16_t"><property name="visible">True</property><property name="label" translatable="yes">&lt;b&gt; Vue d'ensemble &lt;/b&gt;</property><property name="use_underline">False</property><property name="use_markup">True</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="type">label_item</property></packing></child></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child><child><widget class="GtkFrame" id="window_admin_mods_28"><property name="visible">True</property><property name="label_xalign">0</property><property name="label_yalign">0.5</property><property name="shadow_type">GTK_SHADOW_ETCHED_IN</property><child><widget class="GtkTable" id="window_admin_tmods_29"><property name="visible">True</property><property name="n_rows">5</property><property name="n_columns">2</property><property name="homogeneous">False</property><property name="row_spacing">8</property><property name="column_spacing">25</property><child><widget class="GtkLabel" id="window_admin_mn_18"><property name="visible">True</property><property name="label" translatable="yes">&lt;b&gt;Vols&lt;/b&gt;</property><property name="use_underline">False</property><property name="use_markup">True</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="left_attach">0</property><property name="right_attach">1</property><property name="top_attach">0</property><property name="bottom_attach">1</property><property name="x_options">fill</property><property name="y_options" /></packing></child><child><widget class="GtkLabel" id="window_admin_md_19"><property name="visible">True</property><property name="label" translatable="yes">Ajouter, modifier, supprimer, rechercher et filtrer les vols ; affecter un avion.</property><property name="use_underline">False</property><property name="use_markup">False</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="left_attach">1</property><property name="right_attach">2</property><property name="top_attach">0</property><property name="bottom_attach">1</property><property name="x_options">fill</property><property name="y_options" /></packing></child><child><widget class="GtkLabel" id="window_admin_mn_20"><property name="visible">True</property><property name="label" translatable="yes">&lt;b&gt;Passagers&lt;/b&gt;</property><property name="use_underline">False</property><property name="use_markup">True</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="left_attach">0</property><property name="right_attach">1</property><property name="top_attach">1</property><property name="bottom_attach">2</property><property name="x_options">fill</property><property name="y_options" /></packing></child><child><widget class="GtkLabel" id="window_admin_md_21"><property name="visible">True</property><property name="label" translatable="yes">Gérer les comptes passagers, trier par nom, suivre la fidélité.</property><property name="use_underline">False</property><property name="use_markup">False</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="left_attach">1</property><property name="right_attach">2</property><property name="top_attach">1</property><property name="bottom_attach">2</property><property name="x_options">fill</property><property name="y_options" /></packing></child><child><widget class="GtkLabel" id="window_admin_mn_22"><property name="visible">True</property><property name="label" translatable="yes">&lt;b&gt;Réservations&lt;/b&gt;</property><property name="use_underline">False</property><property name="use_markup">True</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="left_attach">0</property><property name="right_attach">1</property><property name="top_attach">2</property><property name="bottom_attach">3</property><property name="x_options">fill</property><property name="y_options" /></packing></child><child><widget class="GtkLabel" id="window_admin_md_23"><property name="visible">True</property><property name="label" translatable="yes">Ajouter, modifier, supprimer et filtrer les réservations.</property><property name="use_underline">False</property><property name="use_markup">False</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="left_attach">1</property><property name="right_attach">2</property><property name="top_attach">2</property><property name="bottom_attach">3</property><property name="x_options">fill</property><property name="y_options" /></packing></child><child><widget class="GtkLabel" id="window_admin_mn_24"><property name="visible">True</property><property name="label" translatable="yes">&lt;b&gt;Personnel navigant&lt;/b&gt;</property><property name="use_underline">False</property><property name="use_markup">True</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="left_attach">0</property><property name="right_attach">1</property><property name="top_attach">3</property><property name="bottom_attach">4</property><property name="x_options">fill</property><property name="y_options" /></packing></child><child><widget class="GtkLabel" id="window_admin_md_25"><property name="visible">True</property><property name="label" translatable="yes">Gérer les membres du personnel navigant.</property><property name="use_underline">False</property><property name="use_markup">False</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="left_attach">1</property><property name="right_attach">2</property><property name="top_attach">3</property><property name="bottom_attach">4</property><property name="x_options">fill</property><property name="y_options" /></packing></child><child><widget class="GtkLabel" id="window_admin_mn_26"><property name="visible">True</property><property name="label" translatable="yes">&lt;b&gt;Avions&lt;/b&gt;</property><property name="use_underline">False</property><property name="use_markup">True</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="left_attach">0</property><property name="right_attach">1</property><property name="top_attach">4</property><property name="bottom_attach">5</property><property name="x_options">fill</property><property name="y_options" /></packing></child><child><widget class="GtkLabel" id="window_admin_md_27"><property name="visible">True</property><property name="label" translatable="yes">Gérer les avions, leur état et les places disponibles.</property><property name="use_underline">False</property><property name="use_markup">False</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="left_attach">1</property><property name="right_attach">2</property><property name="top_attach">4</property><property name="bottom_attach">5</property><property name="x_options">fill</property><property name="y_options" /></packing></child></widget></child><child><widget class="GtkLabel" id="window_admin_mods_28_t"><property name="visible">True</property><property name="label" translatable="yes">&lt;b&gt; Modules (menu à gauche) &lt;/b&gt;</property><property name="use_underline">False</property><property name="use_markup">True</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="type">label_item</property></packing></child></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">True</property></packing></child></widget></child></widget></child></widget><packing><property name="tab_expand">False</property><property name="tab_fill">True</property></packing></child><child><widget class="GtkHBox" id="window_admin_onglet1"><property name="visible">True</property><property name="homogeneous">False</property><property name="spacing">6</property><property name="border_width">3</property><child><widget class="GtkImage" id="window_admin_onglet1_img"><property name="visible">True</property><property name="stock">gtk-home</property><property name="icon_size">1</property><property name="xalign">0.5</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">False</property></packing></child><child><widget class="GtkLabel" id="window_admin_onglet1_lbl"><property name="visible">True</property><property name="label" translatable="yes">Tableau de bord</property><property name="use_underline">False</property><property name="use_markup">False</property><property name="justify">GTK_JUSTIFY_LEFT</property><property name="wrap">False</property><property name="selectable">False</property><property name="xalign">0</property><property name="yalign">0.5</property><property name="xpad">0</property><property name="ypad">0</property></widget><packing><property name="padding">0</property><property name="expand">False</property><property name="fill">False</property></packing></child></widget><packing><property name="type">tab</property></packing></child><child><widget class="GtkScrolledWindow" id="window_admin_sw2"><property name="visible">True</property><property name="can_focus">True</property><property name="hscrollbar_policy">GTK_POLICY_AUTOMATIC</property><property name="vscrollbar_policy">GTK_POLICY_AUTOMATIC</property><property name="shadow_type">GTK_SHADOW_NONE</property><property name="window_placement">GTK_CORNER_TOP_LEFT</property><child><widget class="GtkViewport" id="window_admin_vp2"><property name="visible">True</property><property name="shadow_type">GTK_SHADOW_NONE</property><child><widget class="GtkFixed" id="fixedVolsAdmin">
             <property name="visible">True</property>
             <property name="width_request">1000</property>
-            <property name="height_request">700</property>
+            <property name="height_request">750</property>
             <child>
               <widget class="GtkImage" id="imageBannerAdmin">
                 <property name="visible">True</property>
@@ -629,7 +629,7 @@ Istanbul (IST)</property>
               <widget class="GtkFrame" id="frameVFiche">
                 <property name="visible">True</property>
                 <property name="width_request">470</property>
-                <property name="height_request">304</property>
+                <property name="height_request">352</property>
                 <property name="label_xalign">0.02</property>
                 <property name="label_yalign">0.5</property>
                 <property name="shadow_type">GTK_SHADOW_ETCHED_IN</property>
@@ -803,7 +803,7 @@ Istanbul (IST)</property>
                       </widget>
                       <packing>
                         <property name="x">15</property>
-                        <property name="y">120</property>
+                        <property name="y">176</property>
                       </packing>
                     </child>
                     <child>
@@ -823,7 +823,7 @@ Istanbul (IST)</property>
                       </widget>
                       <packing>
                         <property name="x">15</property>
-                        <property name="y">140</property>
+                        <property name="y">196</property>
                       </packing>
                     </child>
                     <child>
@@ -840,7 +840,7 @@ Istanbul (IST)</property>
                       </widget>
                       <packing>
                         <property name="x">83</property>
-                        <property name="y">140</property>
+                        <property name="y">196</property>
                       </packing>
                     </child>
                     <child>
@@ -860,7 +860,7 @@ Istanbul (IST)</property>
                       </widget>
                       <packing>
                         <property name="x">99</property>
-                        <property name="y">140</property>
+                        <property name="y">196</property>
                       </packing>
                     </child>
                     <child>
@@ -877,7 +877,7 @@ Istanbul (IST)</property>
                       </widget>
                       <packing>
                         <property name="x">167</property>
-                        <property name="y">140</property>
+                        <property name="y">196</property>
                       </packing>
                     </child>
                     <child>
@@ -894,7 +894,7 @@ Istanbul (IST)</property>
                       </widget>
                       <packing>
                         <property name="x">240</property>
-                        <property name="y">120</property>
+                        <property name="y">176</property>
                       </packing>
                     </child>
                     <child>
@@ -914,7 +914,7 @@ Istanbul (IST)</property>
                       </widget>
                       <packing>
                         <property name="x">240</property>
-                        <property name="y">140</property>
+                        <property name="y">196</property>
                       </packing>
                     </child>
                     <child>
@@ -931,7 +931,7 @@ Istanbul (IST)</property>
                       </widget>
                       <packing>
                         <property name="x">308</property>
-                        <property name="y">140</property>
+                        <property name="y">196</property>
                       </packing>
                     </child>
                     <child>
@@ -951,7 +951,7 @@ Istanbul (IST)</property>
                       </widget>
                       <packing>
                         <property name="x">324</property>
-                        <property name="y">140</property>
+                        <property name="y">196</property>
                       </packing>
                     </child>
                     <child>
@@ -968,7 +968,7 @@ Istanbul (IST)</property>
                       </widget>
                       <packing>
                         <property name="x">392</property>
-                        <property name="y">140</property>
+                        <property name="y">196</property>
                       </packing>
                     </child>
                     <child>
@@ -976,7 +976,7 @@ Istanbul (IST)</property>
                         <property name="visible">True</property>
                         <property name="width_request">210</property>
                         <property name="height_request">18</property>
-                        <property name="label" translatable="yes">&lt;span size="small" weight="bold" foreground="#526273"&gt;DATE DU VOL *&lt;/span&gt;</property>
+                        <property name="label" translatable="yes">&lt;span size="small" weight="bold" foreground="#526273"&gt;DATE DE DÉPART *&lt;/span&gt;</property>
                         <property name="use_markup">True</property>
                         <property name="wrap">False</property>
                         <property name="justify">GTK_JUSTIFY_LEFT</property>
@@ -985,7 +985,24 @@ Istanbul (IST)</property>
                       </widget>
                       <packing>
                         <property name="x">15</property>
-                        <property name="y">176</property>
+                        <property name="y">120</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <widget class="GtkLabel" id="capDateArr">
+                        <property name="visible">True</property>
+                        <property name="width_request">210</property>
+                        <property name="height_request">18</property>
+                        <property name="label" translatable="yes">&lt;span size="small" weight="bold" foreground="#526273"&gt;DATE D'ARRIVÉE *&lt;/span&gt;</property>
+                        <property name="use_markup">True</property>
+                        <property name="wrap">False</property>
+                        <property name="justify">GTK_JUSTIFY_LEFT</property>
+                        <property name="xalign">0</property>
+                        <property name="yalign">0.5</property>
+                      </widget>
+                      <packing>
+                        <property name="x">240</property>
+                        <property name="y">120</property>
                       </packing>
                     </child>
                     <child>
@@ -1005,7 +1022,27 @@ Istanbul (IST)</property>
                       </widget>
                       <packing>
                         <property name="x">15</property>
-                        <property name="y">196</property>
+                        <property name="y">140</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <widget class="GtkSpinButton" id="spinJourVArr">
+                        <property name="visible">True</property>
+                        <property name="width_request">58</property>
+                        <property name="height_request">30</property>
+                        <property name="can_focus">True</property>
+                        <property name="climb_rate">1</property>
+                        <property name="digits">0</property>
+                        <property name="numeric">True</property>
+                        <property name="update_policy">GTK_UPDATE_ALWAYS</property>
+                        <property name="snap_to_ticks">False</property>
+                        <property name="wrap">False</property>
+                        <property name="adjustment">1 1 31 1 10 0</property>
+                        <signal name="value_changed" handler="on_spinDateVArr_value_changed" last_modification_time="Wed, 02 Dec 2026 12:00:00 GMT" />
+                      </widget>
+                      <packing>
+                        <property name="x">240</property>
+                        <property name="y">140</property>
                       </packing>
                     </child>
                     <child>
@@ -1025,7 +1062,27 @@ Istanbul (IST)</property>
                       </widget>
                       <packing>
                         <property name="x">77</property>
-                        <property name="y">196</property>
+                        <property name="y">140</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <widget class="GtkSpinButton" id="spinMoisVArr">
+                        <property name="visible">True</property>
+                        <property name="width_request">58</property>
+                        <property name="height_request">30</property>
+                        <property name="can_focus">True</property>
+                        <property name="climb_rate">1</property>
+                        <property name="digits">0</property>
+                        <property name="numeric">True</property>
+                        <property name="update_policy">GTK_UPDATE_ALWAYS</property>
+                        <property name="snap_to_ticks">False</property>
+                        <property name="wrap">False</property>
+                        <property name="adjustment">1 1 12 1 10 0</property>
+                        <signal name="value_changed" handler="on_spinDateVArr_value_changed" last_modification_time="Wed, 02 Dec 2026 12:00:00 GMT" />
+                      </widget>
+                      <packing>
+                        <property name="x">302</property>
+                        <property name="y">140</property>
                       </packing>
                     </child>
                     <child>
@@ -1045,7 +1102,27 @@ Istanbul (IST)</property>
                       </widget>
                       <packing>
                         <property name="x">139</property>
-                        <property name="y">196</property>
+                        <property name="y">140</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <widget class="GtkSpinButton" id="spinAnneeVArr">
+                        <property name="visible">True</property>
+                        <property name="width_request">86</property>
+                        <property name="height_request">30</property>
+                        <property name="can_focus">True</property>
+                        <property name="climb_rate">1</property>
+                        <property name="digits">0</property>
+                        <property name="numeric">True</property>
+                        <property name="update_policy">GTK_UPDATE_ALWAYS</property>
+                        <property name="snap_to_ticks">False</property>
+                        <property name="wrap">False</property>
+                        <property name="adjustment">2026 2026 2035 1 10 0</property>
+                        <signal name="value_changed" handler="on_spinDateVArr_value_changed" last_modification_time="Wed, 02 Dec 2026 12:00:00 GMT" />
+                      </widget>
+                      <packing>
+                        <property name="x">364</property>
+                        <property name="y">140</property>
                       </packing>
                     </child>
                     <child>
@@ -1061,8 +1138,8 @@ Istanbul (IST)</property>
                         <property name="yalign">0.5</property>
                       </widget>
                       <packing>
-                        <property name="x">240</property>
-                        <property name="y">176</property>
+                        <property name="x">15</property>
+                        <property name="y">238</property>
                       </packing>
                     </child>
                     <child>
@@ -1079,13 +1156,13 @@ Istanbul (IST)</property>
                       </widget>
                       <packing>
                         <property name="x">240</property>
-                        <property name="y">196</property>
+                        <property name="y">232</property>
                       </packing>
                     </child>
                     <child>
                       <widget class="GtkButton" id="buttonVAjouter">
                         <property name="visible">True</property>
-                        <property name="width_request">105</property>
+                        <property name="width_request">92</property>
                         <property name="height_request">36</property>
                         <property name="can_focus">True</property>
                         <property name="relief">GTK_RELIEF_NORMAL</property>
@@ -1150,13 +1227,13 @@ Istanbul (IST)</property>
                       </widget>
                       <packing>
                         <property name="x">15</property>
-                        <property name="y">238</property>
+                        <property name="y">272</property>
                       </packing>
                     </child>
                     <child>
                       <widget class="GtkButton" id="buttonVModifier">
                         <property name="visible">True</property>
-                        <property name="width_request">105</property>
+                        <property name="width_request">100</property>
                         <property name="height_request">36</property>
                         <property name="can_focus">True</property>
                         <property name="relief">GTK_RELIEF_NORMAL</property>
@@ -1220,14 +1297,14 @@ Istanbul (IST)</property>
                         </child>
                       </widget>
                       <packing>
-                        <property name="x">125</property>
-                        <property name="y">238</property>
+                        <property name="x">111</property>
+                        <property name="y">272</property>
                       </packing>
                     </child>
                     <child>
                       <widget class="GtkButton" id="buttonVSupprimer">
                         <property name="visible">True</property>
-                        <property name="width_request">105</property>
+                        <property name="width_request">110</property>
                         <property name="height_request">36</property>
                         <property name="can_focus">True</property>
                         <property name="relief">GTK_RELIEF_NORMAL</property>
@@ -1291,14 +1368,14 @@ Istanbul (IST)</property>
                         </child>
                       </widget>
                       <packing>
-                        <property name="x">235</property>
-                        <property name="y">238</property>
+                        <property name="x">215</property>
+                        <property name="y">272</property>
                       </packing>
                     </child>
                     <child>
                       <widget class="GtkLabel" id="labelVMessage">
                         <property name="visible">True</property>
-                        <property name="width_request">430</property>
+                        <property name="width_request">440</property>
                         <property name="height_request">20</property>
                         <property name="label" translatable="yes">&lt;span size="small" foreground="#526273"&gt;* obligatoire  •  numéro de vol unique&lt;/span&gt;</property>
                         <property name="use_markup">True</property>
@@ -1309,13 +1386,13 @@ Istanbul (IST)</property>
                       </widget>
                       <packing>
                         <property name="x">15</property>
-                        <property name="y">276</property>
+                        <property name="y">312</property>
                       </packing>
                     </child>
                     <child>
                       <widget class="GtkButton" id="buttonVAnnulerVol">
                         <property name="visible">True</property>
-                        <property name="width_request">105</property>
+                        <property name="width_request">126</property>
                         <property name="height_request">36</property>
                         <property name="can_focus">True</property>
                         <property name="relief">GTK_RELIEF_NORMAL</property>
@@ -1379,8 +1456,8 @@ Istanbul (IST)</property>
                         </child>
                       </widget>
                       <packing>
-                        <property name="x">345</property>
-                        <property name="y">238</property>
+                        <property name="x">329</property>
+                        <property name="y">272</property>
                       </packing>
                     </child>
                   </widget>
@@ -1405,7 +1482,7 @@ Istanbul (IST)</property>
               <widget class="GtkFrame" id="frameVAffectation">
                 <property name="visible">True</property>
                 <property name="width_request">230</property>
-                <property name="height_request">304</property>
+                <property name="height_request">352</property>
                 <property name="label_xalign">0.02</property>
                 <property name="label_yalign">0.5</property>
                 <property name="shadow_type">GTK_SHADOW_ETCHED_IN</property>
@@ -1599,7 +1676,7 @@ TS-IMC - ATR 72-600 (70 places)</property>
                       </widget>
                       <packing>
                         <property name="x">12</property>
-                        <property name="y">238</property>
+                        <property name="y">272</property>
                       </packing>
                     </child>
                   </widget>
@@ -1624,7 +1701,7 @@ TS-IMC - ATR 72-600 (70 places)</property>
               <widget class="GtkFrame" id="frameVCoherence">
                 <property name="visible">True</property>
                 <property name="width_request">240</property>
-                <property name="height_request">304</property>
+                <property name="height_request">352</property>
                 <property name="label_xalign">0.02</property>
                 <property name="label_yalign">0.5</property>
                 <property name="shadow_type">GTK_SHADOW_ETCHED_IN</property>
@@ -1687,7 +1764,7 @@ TS-IMC - ATR 72-600 (70 places)</property>
                         <property name="visible">True</property>
                         <property name="width_request">185</property>
                         <property name="height_request">40</property>
-                        <property name="label" translatable="yes">&lt;span size="small" foreground="#526273"&gt;Heure d'arrivée postérieure à l'heure de départ&lt;/span&gt;</property>
+                        <property name="label" translatable="yes">&lt;span size="small" foreground="#526273"&gt;Arrivée (date et heure) postérieure au départ&lt;/span&gt;</property>
                         <property name="use_markup">True</property>
                         <property name="wrap">True</property>
                         <property name="justify">GTK_JUSTIFY_LEFT</property>
@@ -1755,7 +1832,7 @@ TS-IMC - ATR 72-600 (70 places)</property>
                         <property name="visible">True</property>
                         <property name="width_request">185</property>
                         <property name="height_request">40</property>
-                        <property name="label" translatable="yes">&lt;span size="small" foreground="#526273"&gt;Durée calculée à partir des horaires&lt;/span&gt;</property>
+                        <property name="label" translatable="yes">&lt;span size="small" foreground="#526273"&gt;Durée calculée à partir des dates et horaires&lt;/span&gt;</property>
                         <property name="use_markup">True</property>
                         <property name="wrap">True</property>
                         <property name="justify">GTK_JUSTIFY_LEFT</property>
@@ -5376,6 +5453,77 @@ Istanbul (IST)</property>
                       </widget>
                       <packing>
                         <property name="x">12</property>
+                        <property name="y">366</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <widget class="GtkButton" id="buttonVPassToutAfficher">
+                        <property name="visible">True</property>
+                        <property name="width_request">240</property>
+                        <property name="height_request">44</property>
+                        <property name="can_focus">True</property>
+                        <property name="relief">GTK_RELIEF_NORMAL</property>
+                        <property name="focus_on_click">True</property>
+                        <signal name="clicked" handler="on_buttonVPassToutAfficher_clicked" last_modification_time="Thu, 22 Oct 2026 12:00:00 GMT" />
+                        <child>
+                          <widget class="GtkAlignment" id="alignmentBtnVPassToutAfficher">
+                            <property name="visible">True</property>
+                            <property name="xalign">0.5</property>
+                            <property name="yalign">0.5</property>
+                            <property name="xscale">0</property>
+                            <property name="yscale">0</property>
+                            <property name="top_padding">0</property>
+                            <property name="bottom_padding">0</property>
+                            <property name="left_padding">0</property>
+                            <property name="right_padding">0</property>
+                            <child>
+                              <widget class="GtkHBox" id="hboxBtnVPassToutAfficher">
+                                <property name="visible">True</property>
+                                <property name="homogeneous">False</property>
+                                <property name="spacing">6</property>
+                                <child>
+                                  <widget class="GtkImage" id="imageBtnVPassToutAfficher">
+                                    <property name="visible">True</property>
+                                    <property name="stock">gtk-refresh</property>
+                                    <property name="icon_size">4</property>
+                                    <property name="xalign">0.5</property>
+                                    <property name="yalign">0.5</property>
+                                    <property name="xpad">0</property>
+                                    <property name="ypad">0</property>
+                                  </widget>
+                                  <packing>
+                                    <property name="padding">0</property>
+                                    <property name="expand">False</property>
+                                    <property name="fill">False</property>
+                                  </packing>
+                                </child>
+                                <child>
+                                  <widget class="GtkLabel" id="labelBtnVPassToutAfficher">
+                                    <property name="visible">True</property>
+                                    <property name="label" translatable="yes">Tout afficher</property>
+                                    <property name="use_underline">True</property>
+                                    <property name="use_markup">False</property>
+                                    <property name="justify">GTK_JUSTIFY_LEFT</property>
+                                    <property name="wrap">False</property>
+                                    <property name="selectable">False</property>
+                                    <property name="xalign">0.5</property>
+                                    <property name="yalign">0.5</property>
+                                    <property name="xpad">0</property>
+                                    <property name="ypad">0</property>
+                                  </widget>
+                                  <packing>
+                                    <property name="padding">0</property>
+                                    <property name="expand">False</property>
+                                    <property name="fill">False</property>
+                                  </packing>
+                                </child>
+                              </widget>
+                            </child>
+                          </widget>
+                        </child>
+                      </widget>
+                      <packing>
+                        <property name="x">12</property>
                         <property name="y">420</property>
                       </packing>
                     </child>
@@ -5460,7 +5608,7 @@ Istanbul (IST)</property>
               <widget class="GtkFrame" id="frameVDetail">
                 <property name="visible">True</property>
                 <property name="width_request">580</property>
-                <property name="height_request">240</property>
+                <property name="height_request">264</property>
                 <property name="label_xalign">0.02</property>
                 <property name="label_yalign">0.5</property>
                 <property name="shadow_type">GTK_SHADOW_ETCHED_IN</property>
@@ -5487,8 +5635,25 @@ Istanbul (IST)</property>
                     <child>
                       <widget class="GtkLabel" id="labelVDetDate">
                         <property name="visible">True</property>
-                        <property name="width_request">230</property>
-                        <property name="height_request">28</property>
+                        <property name="width_request">200</property>
+                        <property name="height_request">22</property>
+                        <property name="label" translatable="yes">&lt;span foreground="#526273"&gt;--/--/----&lt;/span&gt;</property>
+                        <property name="use_markup">True</property>
+                        <property name="wrap">False</property>
+                        <property name="justify">GTK_JUSTIFY_LEFT</property>
+                        <property name="xalign">0</property>
+                        <property name="yalign">0.5</property>
+                      </widget>
+                      <packing>
+                        <property name="x">15</property>
+                        <property name="y">104</property>
+                      </packing>
+                    </child>
+                    <child>
+                      <widget class="GtkLabel" id="labelVDetDateArr">
+                        <property name="visible">True</property>
+                        <property name="width_request">200</property>
+                        <property name="height_request">22</property>
                         <property name="label" translatable="yes">&lt;span foreground="#526273"&gt;--/--/----&lt;/span&gt;</property>
                         <property name="use_markup">True</property>
                         <property name="wrap">False</property>
@@ -5497,8 +5662,8 @@ Istanbul (IST)</property>
                         <property name="yalign">0.5</property>
                       </widget>
                       <packing>
-                        <property name="x">330</property>
-                        <property name="y">10</property>
+                        <property name="x">365</property>
+                        <property name="y">104</property>
                       </packing>
                     </child>
                     <child>
@@ -5583,7 +5748,7 @@ Istanbul (IST)</property>
                       </widget>
                       <packing>
                         <property name="x">15</property>
-                        <property name="y">106</property>
+                        <property name="y">126</property>
                       </packing>
                     </child>
                     <child>
@@ -5600,7 +5765,7 @@ Istanbul (IST)</property>
                       </widget>
                       <packing>
                         <property name="x">365</property>
-                        <property name="y">106</property>
+                        <property name="y">126</property>
                       </packing>
                     </child>
                     <child>
@@ -5628,7 +5793,7 @@ Istanbul (IST)</property>
                       </widget>
                       <packing>
                         <property name="x">15</property>
-                        <property name="y">150</property>
+                        <property name="y">164</property>
                       </packing>
                     </child>
                     <child>
@@ -5645,7 +5810,7 @@ Istanbul (IST)</property>
                       </widget>
                       <packing>
                         <property name="x">15</property>
-                        <property name="y">164</property>
+                        <property name="y">176</property>
                       </packing>
                     </child>
                     <child>
@@ -5662,7 +5827,7 @@ Istanbul (IST)</property>
                       </widget>
                       <packing>
                         <property name="x">15</property>
-                        <property name="y">184</property>
+                        <property name="y">196</property>
                       </packing>
                     </child>
                   </widget>

@@ -43,6 +43,9 @@ void
 on_spinDateV_value_changed (GtkWidget *objet_graphique, gpointer user_data);
 
 void
+on_spinDateVArr_value_changed (GtkWidget *objet_graphique, gpointer user_data);
+
+void
 on_buttonVAjouter_clicked (GtkWidget *objet_graphique, gpointer user_data);
 
 void
@@ -191,6 +194,9 @@ on_checkVPassDate_toggled (GtkWidget *objet_graphique, gpointer user_data);
 
 void
 on_buttonVPassRechercher_clicked (GtkWidget *objet_graphique, gpointer user_data);
+
+void
+on_buttonVPassToutAfficher_clicked (GtkWidget *objet_graphique, gpointer user_data);
 
 void
 on_treeviewVPassVols_cursor_changed (GtkWidget *objet_graphique, gpointer user_data);
